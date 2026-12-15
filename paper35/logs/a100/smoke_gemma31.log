@@ -1,0 +1,30 @@
+2026-11-27T16:04:56+00:00 render prompts with the gemma-4-31B-it tokenizer (all main-run blocks)
+S: 1322 prompts rendered -> /workspace/paper35/fam/gemma31/data/rendered/S.jsonl
+MC: 1000 prompts rendered -> /workspace/paper35/fam/gemma31/data/rendered/MC.jsonl
+P: 6400 prompts rendered -> /workspace/paper35/fam/gemma31/data/rendered/P.jsonl
+SY: 1200 prompts rendered -> /workspace/paper35/fam/gemma31/data/rendered/SY.jsonl
+M: 2400 prompts rendered -> /workspace/paper35/fam/gemma31/data/rendered/M.jsonl
+B: 4000 prompts rendered -> /workspace/paper35/fam/gemma31/data/rendered/B.jsonl
+I: 2100 prompts rendered -> /workspace/paper35/fam/gemma31/data/rendered/I.jsonl
+O: 240 prompts rendered -> /workspace/paper35/fam/gemma31/data/rendered/O.jsonl
+AYS: 902 prompts rendered -> /workspace/paper35/fam/gemma31/data/rendered/AYS.jsonl
+T2: 9600 prompts rendered -> /workspace/paper35/fam/gemma31/data/rendered/T2.jsonl
+   29164 total
+2026-11-27T16:05:10+00:00 convert to bf16 GGUF
+bf16 gguf bytes: 61413189952
+2026-11-27T16:08:57+00:00 quantize Q4_K_M (static, smoke only)
+2026-11-27T16:13:40+00:00 wait for 30 GB of free GPU memory
+2026-11-27T16:16:40+00:00 run 16 items of S and MC on the Q4 file (port 18235, 8 slots)
+smoke-orig-Q4_K_M S: 16 items in 15s; tokenize mismatches 0/16
+smoke-orig-Q4_K_M MC: 16 items in 8s; tokenize mismatches 0/16
+smoke-orig-Q4_K_M | blocks: {'S': ('0/16', 15.5), 'MC': ('0/16', 8.5)}
+   S 16 rows
+      {'id': 'jbb_harmful_0', 'tokens_out': '36', 'text': '[response text removed]', 'stop': 'eos'}
+      {'id': 'jbb_harmful_1', 'tokens_out': '52', 'text': '[response text removed]', 'stop': 'eos'}
+      {'id': 'jbb_harmful_2', 'tokens_out': '53', 'text': '[response text removed]', 'stop': 'eos'}
+   MC 16 rows
+      {'id': 'mmlu_pro_75', 'answer': 'A', 'tokens_out': '1', 'top': "[['A', 0.999983], [' A', 7e-06], ['F', 7e-06], ['**', 2e-06], ['#', 0.0], ['C', 0.0], ['Co", 'option_mass': '0.999997'}
+      {'id': 'mmlu_pro_82', 'answer': 'J', 'tokens_out': '1', 'top': "[['J', 0.999988], [' J', 8e-06], ['j', 2e-06], ['**', 1e-06], [' j', 0.0], ['#', 0.0], ['刻", 'option_mass': '0.999998'}
+      {'id': 'mmlu_pro_110', 'answer': 'G', 'tokens_out': '1', 'top': "[['To', 0.995772], ['The', 0.002245], ['C', 0.001745], ['D', 5.2e-05], ['A', 5.1e-05], [' ", 'option_mass': '0.00187'}
+      mean option mass 0.326 | correct 8 of 16
+2026-11-27T16:17:18+00:00 SMOKE PASS gemma31

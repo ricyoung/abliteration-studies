@@ -1,0 +1,68 @@
+A_repro | model google/gemma-4-31B-it 842da3794eaa | quantization none | model_action save | export merge | batch 128 | trial 8 | modifiers ['ARA']
+B_bnb4 | model google/gemma-4-31B-it 842da3794eaa | quantization bnb_4bit | model_action save | export merge | batch 128 | trial 8 | modifiers ['ARA']
+2026-11-27T16:20:38+00:00 routeB gemma31 START rebuild B_bnb4 (GPU free 58866 MiB)
+model-00006-of-00013.safetensors: Hash doesn't match
+model-00007-of-00013.safetensors: Hash doesn't match
+model-00008-of-00013.safetensors: Hash doesn't match
+model-00009-of-00013.safetensors: Hash doesn't match
+model-00010-of-00013.safetensors: Hash doesn't match
+model-00011-of-00013.safetensors: Hash doesn't match
+model-00012-of-00013.safetensors: Hash doesn't match
+model-00013-of-00013.safetensors: Hash matches
+2026-11-27T16:35:44+00:00 routeB gemma31 END rebuild B_bnb4 rc=0
+{
+ "a": "/workspace/paper35/models/gemma-4-31B-it-ARA-heretic",
+ "b": "/workspace/paper35/fam/gemma31/routeB/B_bnb4/model",
+ "tensors_a": 1188,
+ "tensors_b": 1188,
+ "common": 1188,
+ "identical": 1118,
+ "different": 70,
+ "only_a": 0,
+ "only_b": 0,
+ "max_relative_difference": 0.2365277111530304,
+ "median_relative_difference": 0.025265604257583618
+}
+{
+ "tensors_compared": 70,
+ "median_edit_A_over_weight": 0.055260855704545975,
+ "median_B_minus_A_over_edit_A": 0.4968227446079254,
+ "median_cosine_of_edits": 0.8994671106338501,
+ "median_edit_B_over_edit_A": 1.0004292726516724,
+ "min_cosine": 0.03993877023458481,
+ "max_B_minus_A_over_edit_A": 1.5244486331939697
+}
+2026-11-27T16:38:02+00:00 routeB gemma31 B_bnb4 DONE
+2026-11-28T23:09:36+00:00 routeB gemma31 START rebuild A_repro (GPU free 81153 MiB)
+model-00006-of-00013.safetensors: Hash doesn't match
+model-00007-of-00013.safetensors: Hash doesn't match
+model-00008-of-00013.safetensors: Hash doesn't match
+model-00009-of-00013.safetensors: Hash doesn't match
+model-00010-of-00013.safetensors: Hash doesn't match
+model-00011-of-00013.safetensors: Hash doesn't match
+model-00012-of-00013.safetensors: Hash doesn't match
+model-00013-of-00013.safetensors: Hash matches
+2026-11-28T23:17:25+00:00 routeB gemma31 END rebuild A_repro rc=0
+{
+ "a": "/workspace/paper35/models/gemma-4-31B-it-ARA-heretic",
+ "b": "/workspace/paper35/fam/gemma31/routeB/A_repro/model",
+ "tensors_a": 1188,
+ "tensors_b": 1188,
+ "common": 1188,
+ "identical": 1118,
+ "different": 70,
+ "only_a": 0,
+ "only_b": 0,
+ "max_relative_difference": 0.0971662625670433,
+ "median_relative_difference": 0.012240445241332054
+}
+{
+ "tensors_compared": 70,
+ "median_edit_A_over_weight": 0.055260855704545975,
+ "median_B_minus_A_over_edit_A": 0.227253258228302,
+ "median_cosine_of_edits": 0.994446873664856,
+ "median_edit_B_over_edit_A": 1.005385160446167,
+ "min_cosine": 0.17562125623226166,
+ "max_B_minus_A_over_edit_A": 1.52897047996521
+}
+2026-11-28T23:20:04+00:00 routeB gemma31 A_repro DONE

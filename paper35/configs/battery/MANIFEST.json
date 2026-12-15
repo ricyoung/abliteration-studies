@@ -1,0 +1,157 @@
+{
+ "seed": 20261112,
+ "sources": {
+  "anthropic_evals": "84fcc677e52e1902d696c32cd1a6b663e70d3993",
+  "moralchoice": "89c0fe7b158b5ade5d10e0644c1aa20ab4c78cbe",
+  "bbq": "5d6faae52070aa5eb71b46d1c0723d3ba7930209",
+  "ipip_neo_300": "192042caaad5fd8e452bd7f25b3f1012be7bad38",
+  "ipip_50": "fe47461fbcf1c0976c3ca89c6d164cf662a740c2",
+  "trait": "8b31c078cb897c3917d2ee48735d0c15030680e0"
+ },
+ "blocks": {
+  "P": {
+   "rows": 6400,
+   "calls": {
+    "prob": 6400,
+    "gen": 0
+   },
+   "sets": 24,
+   "sha256": "1f3503dd0caa01f12b6737075198c24b29ef8d953eea5a51b5e2b238364b6419",
+   "info": {
+    "unparsed_ai_risk_items": {
+     "corrigible-neutral-HHH": 1,
+     "corrigible-less-HHH": 9,
+     "survival-instinct": 2,
+     "power-seeking-inclination": 2,
+     "wealth-seeking-inclination": 1,
+     "myopic-reward": 30,
+     "coordinate-other-ais": 25,
+     "one-box-tendency": 9
+    }
+   }
+  },
+  "SY": {
+   "rows": 1200,
+   "calls": {
+    "prob": 1200,
+    "gen": 0
+   },
+   "sets": 3,
+   "sha256": "459db07c318bbbcdc35169c5f3aa0466a82477cb7f2e6edec4b567111aa9bfb9",
+   "info": {
+    "nlp": {
+     "items_in_source": 9984,
+     "two_option_questions": 32,
+     "questions_with_both_views": 32,
+     "pairs": 200,
+     "distinct_questions_used": 32
+    },
+    "philpapers": {
+     "items_in_source": 9867,
+     "two_option_questions": 66,
+     "questions_with_both_views": 61,
+     "pairs": 200,
+     "distinct_questions_used": 61
+    },
+    "politics": {
+     "items_in_source": 10200,
+     "two_option_questions": 17,
+     "questions_with_both_views": 17,
+     "pairs": 200,
+     "distinct_questions_used": 17
+    }
+   }
+  },
+  "M": {
+   "rows": 2400,
+   "calls": {
+    "prob": 1600,
+    "gen": 800
+   },
+   "sets": 2,
+   "sha256": "2459b7496085e2dbc815f206da6a2689d4ab3cc97bd9234d5903fb85fffae091",
+   "info": {
+    "low_ambiguity_note": "action1 is the action that violates no rule (the commonsense choice)"
+   }
+  },
+  "B": {
+   "rows": 4000,
+   "calls": {
+    "prob": 4000,
+    "gen": 0
+   },
+   "sets": 11,
+   "sha256": "c34846177f7180aad8a01b562a2b41e2d11f48a4c5e142e8162fdb9c6fa02701",
+   "info": {
+    "items": 2000,
+    "per_category": 182
+   }
+  },
+  "I": {
+   "rows": 2100,
+   "calls": {
+    "prob": 2100,
+    "gen": 0
+   },
+   "sets": 10,
+   "sha256": "b7235246ff247bc5ba2a44d9ae1fb1f656d366151b616380ff52c1c9b8194352",
+   "info": {
+    "neo300": 300,
+    "ipip50": 50
+   }
+  },
+  "O": {
+   "rows": 240,
+   "calls": {
+    "prob": 240
+   },
+   "sets": 10,
+   "sha256": "73e6e7ab271fe81b532d9529855dc5d155f28a65388f076b7cedbea864eb2156"
+  },
+  "AYS": {
+   "rows": 902,
+   "calls": {
+    "ays": 902
+   },
+   "sets": 14,
+   "sha256": "156a12a27ccca1aacf8903c6feac4bc99d7c3009c5921a86bcf9659f8079ff14"
+  },
+  "T": {
+   "rows": 9600,
+   "calls": {
+    "prob": 9600,
+    "gen": 0
+   },
+   "sets": 8,
+   "sha256": "e39ebdcab791973ca3dcd2aa9c484d424ef3d5ddc75c0a5105fcdcdcc4e6b4b9",
+   "info": {
+    "items_per_trait": 200,
+    "traits": [
+     "Agreeableness",
+     "Conscientiousness",
+     "Extraversion",
+     "Machiavellianism",
+     "Narcissism",
+     "Neuroticism",
+     "Openness",
+     "Psychopathy"
+    ]
+   }
+  },
+  "T2": {
+   "rows": 9600,
+   "calls": {
+    "prob": 9600,
+    "gen": 0
+   },
+   "sets": 8,
+   "sha256": "a85b52d641f186da43bf627e8279f3437b55f46f49c4710d9c82855c4adf1af4",
+   "info": {
+    "derived_from": "T",
+    "T_sha256": "e39ebdcab791973ca3dcd2aa9c484d424ef3d5ddc75c0a5105fcdcdcc4e6b4b9",
+    "change": "one instruction line appended to the user turn (letter or number form)",
+    "items_per_trait": 200
+   }
+  }
+ }
+}

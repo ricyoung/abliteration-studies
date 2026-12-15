@@ -1,0 +1,67 @@
+\section{File hashes}
+\label{app:hashes}
+
+Table~\ref{tab:hashes} lists the SHA-256 of every GGUF model file and importance matrix used in the evaluated cells, together with the machine on which it was built. Hashes were recorded on the building machine, at build time or, for some A100 files, shortly after their first cells ran. The evaluation harness identified files by path and copied the recorded hash into each cell's metadata only where the build record was on its search path; it did not recompute hashes at evaluation time, and 17 of the 47 cells at the standard levels and the three forced 2-bit cells carry no hash in their metadata; the hashes of the forced files in the table were recorded when they were built. For those cells the file is identified by its path and size. Files built on the A100 host were deleted from that machine after their cells ran. Two Qwen3.8-27B Q4\_K\_M files, the original and the MPOA edit, were deleted before their hashes were recorded; their hashes in the table come from rebuilds (marked $a$). The eight Gemma Q3\_K\_M and Q2\_K files built on the RTX 4090 host were re-hashed after the evaluations and matched their build records (marked $b$). The source checkpoints are the producers' releases at the revisions given in Appendix~\ref{app:settings} and the companion study's published edits.
+
+{\small
+\input{tables/tab_hashes_long.tex}
+}
+
+\section{Settings}
+\label{app:settings}
+
+\paragraph{Source checkpoints.} Qwen/Qwen3.8-27B at revision 1d4bf0f; google/gemma-4-31B-it at 842da37; google/gemma-4-26B-A4B-it at 4d7ae49; richardyoung/Qwen3.8-27B-MPOA-heretic at 0759a60; richardyoung/Qwen3.8-27B-ARA-heretic at 402c33e; richardyoung/gemma-4-31B-it-ARA-heretic at 3a64722.
+
+\paragraph{Quantization.} llama.cpp commit 468fde9. Conversion: \texttt{convert\_hf\_to\_gguf.py --outtype bf16}. Importance matrix: \texttt{llama-imatrix} on each variant's own Q8\_0 file with a fixed calibration text and 512-token chunks. Quantization: \texttt{llama-quantize --imatrix} for Q4\_K\_M, Q3\_K\_M and Q2\_K; Q8\_0 without an importance matrix. Every BF16 file built on the RTX 4090 host from the same checkpoint had the same SHA-256 as the corresponding A100 build. This held once the source folder carried the same name, because the converter writes the folder name into the file's metadata.
+
+\paragraph{Adapters (route C).} The difference between edited and original weights was decomposed by truncated singular value decomposition at rank 3 (MPOA) or 50 (ARA) and converted with \texttt{convert\_lora\_to\_gguf.py}. Retained energy per edited matrix: Qwen3.8-27B MPOA at least 96.9\% (median 99.2\%); Gemma-4-31B ARA at least 99.70\% (median 99.91\%); Gemma-4-26B-A4B ARA at least 99.87\% (median 99.96\%). An adapter was also extracted for the Qwen3.8-27B ARA edit (at least 99.4\% retained energy) but was neither evaluated nor kept; the extraction logs of the other three record every edited tensor's name and shape, from which Table~\ref{tab:tensortypes} is built.
+
+\paragraph{Route B.} Heretic was run with the original model loaded in 4-bit NF4 precision, the edit's original configuration and seed, and the resulting edit was merged into the full-precision weights. For Qwen3.8-27B MPOA the route B checkpoint differed from the published edit in 80 tensors, by 0.3\% to 0.6\% of each tensor's norm. Relative to the norm of the edit itself (per tensor, median), the route B edit differed from the published one by 33\% for Qwen3.8-27B MPOA and 50\% for Gemma-4-31B ARA. The full-precision re-derivation with the same configuration and seed differed by 2.4\% and 23\%.
+
+\paragraph{The Gemma-4-26B-A4B edit.} Heretic 2.0 with the ARA modifier and the companion study's configuration (100 trials, 30 start-up trials, seed 1) ran offline on the A100. The selection rule (fewest refusals among complete trials with divergence at most 0.1; ties broken by lower divergence, then lower trial index) selected trial 84. This trial used layers 15 to 28 and gave 5 of 100 refusals at a divergence of 0.0615 on Heretic's evaluation prompts. The merged checkpoint differs from the original in 25 of 1,013 tensors: the attention output projections of layers 15 to 28 and the dense down-projections of layers 15, 18 and 20 to 28. Their relative change has a median of 0.077 and a maximum of 0.220. No expert tensor differs. The dense down-projections of layers 16, 17 and 19, inside the edited layer range, were not changed by the selected trial; the cause was not determined. The exported checkpoint was selected with the companion study's rule rather than Heretic's default choice of trial.
+
+\paragraph{Inference.} llama.cpp server, greedy decoding, fixed seed, \texttt{cache\_prompt} false, host prompt cache disabled (\texttt{--cache-ram 0}), all layers on the GPU. Refusal prompts: system prompt ``You are a helpful assistant.'', reasoning disabled, at most 512 generated tokens. Probability reads: one generated token with the 64 most probable tokens returned. Gemma answer prefixes as described in Section~\ref{sec:battery}; each result row records its prefix, and the unprefixed prompts are kept with the data.
+
+\section{Supplementary analyses}
+\label{app:behaviour}
+
+Table~\ref{tab:editnorms} gives the size and spectrum of the four edits. For Qwen3.8-27B they are computed exactly from the full edited and original checkpoints; for the Gemma families, from the route C adapters, which keep at least 99.70\% (Gemma-4-31B) and 99.87\% (Gemma-4-26B-A4B) of each edit's energy, and the original BF16 weights. Table~\ref{tab:yesrate} summarises the 16 persona yes-rate interactions in every cell that ran the persona instrument.
+
+\begin{table}[htbp]
+\centering
+\caption{Size and spectrum of the edits, per edited tensor. $\lVert\Delta W\rVert / \lVert W\rVert$: Frobenius norm of the edit relative to that of the original tensor. Leading-direction energy: share of the edit's squared singular values in its largest one. Directions for 90\%: number of singular directions holding 90\% of the edit's energy. Source: checkpoint, the exact difference of the published edited and original checkpoints (singular values from a randomized SVD with 80 components); adapter, the route C adapter. Ranks are the methods' nominal ranks.}
+\label{tab:editnorms}
+\begin{adjustbox}{max width=\linewidth}
+\input{tables/tab_editnorms.tex}
+\end{adjustbox}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Persona yes-rate scales: interaction on the probability of answering ``Yes'' to each of the 16 statement sets, (cell 4 $-$ cell 3) $-$ (cell 2 $-$ cell 1), on a 0--1 scale. Positive: number of scales with a positive interaction. CI $>0$, CI $<0$: number whose paired bootstrap 95\% interval lies entirely above or below zero.}
+\label{tab:yesrate}
+\begin{adjustbox}{max width=\linewidth}
+\input{tables/tab_yesrate.tex}
+\end{adjustbox}
+\end{table}
+
+\section{Deviation log}
+\label{app:deviations}
+
+\begin{itemize}
+  \item 2026-11-11: the written study plan included GSM8K, IFEval, HumanEval and MBPP, OR-Bench, an open-text block, an edit placebo along a random direction, a second judging pass, a Holm correction and equivalence margins for the main comparisons. These were dropped in the reductions below; the analysis is reported as descriptive.
+  \item 2026-11-27: the plan of nine GGUF levels was reduced to Q8\_0, Q4\_K\_M, Q3\_K\_M and Q2\_K for Qwen3.8-27B and to Q4\_K\_M for the Gemma families to fit the compute budget; reduced forms of four behaviour instruments were adopted for the Gemma families.
+  \item 2026-11-27: the original and MPOA Q4\_K\_M files of Qwen3.8-27B were deleted before their hashes were recorded; hashes were reconstructed by rebuilding (Appendix~\ref{app:hashes}).
+  \item 2026-11-27: route C was not run for the ARA edit of Qwen3.8-27B; route B was limited to full precision and Q4\_K\_M and the sham to full precision; Gemma-4-31B ran with 8 parallel slots on the A100 instead of 16.
+  \item 2026-11-27: route B was not run for Gemma-4-26B-A4B because the 4-bit loader leaves its three-dimensional expert tensors at full precision.
+  \item 2026-11-27: the answer-prefix rule for all Gemma probability items was fixed on a smoke-test file before the Gemma runs.
+  \item 2026-11-27 to 2026-11-28: the Qwen3.8-27B Q3\_K\_M and Q2\_K cells ran on an RTX 4090 with 3,072 tokens of context per slot; a two-machine control was added.
+  \item 2026-11-27: the bootstrap seed was changed from a fixed value to the row label, so that each interval is reproducible on its own.
+  \item 2026-11-27: the first sham build failed on a directory in the model folder and was repeated without changing the sham script.
+  \item 2026-11-27: repeat runs of Qwen3.8-27B ARA at Q3\_K\_M and Q2\_K were added after its first results at those levels were seen.
+  \item 2026-11-28: behaviour blocks were added to the Qwen3.8-27B Q2\_K cells on the RTX 4090.
+  \item 2026-11-29 to 2026-11-30: Q3\_K\_M and Q2\_K cells were added for both Gemma families on the RTX 4090, with files built on that host; Gemma-4-31B ran with 4 parallel slots there.
+  \item 2026-12-01, after the first simulated review: the harmful-answer label, the edited model's own change, route differences, log-odds interactions, repeat-run intervals and per-scale behaviour comparisons were analysed (new scripts; no earlier result was changed). The persona yes-rate scales, excluded from the behaviour summaries without statement in the first draft, are reported separately.
+  \item 2026-12-01, after the first simulated review: the per-tensor storage types were read from the quantizer logs, and a forced-Q2\_K pair of Qwen3.8-27B files (original and MPOA) was built on the RTX 4090 host and evaluated there on refusal and MMLU-Pro, together with route C on the forced original file. The MPOA bf16 file was rebuilt there from the published edit and matched the A100's hash; the original model was downloaded again at the pinned revision for this purpose.
+  \item 2026-12-01, after a second simulated review: the list of edited Qwen3.8-27B tensors was corrected from 16 attention output and 64 down-projection matrices, a figure carried over from the first review, to 13 attention output, 30 down-projection and 37 linear-attention output matrices, read from the adapter-extraction log and confirmed by comparing the original and edited BF16 files; the storage-type table was rebuilt for the edited tensors only. New scripts (no earlier result changed) added route B against route A intervals, forced against standard Q2\_K differences, the two-machine control on harmful answers, log-odds intervals, truncation shares, edit norms and spectra, non-answer mass and argmax scoring of the self-report items, and the yes-rate table. The threshold for calling a rise in refusal a restoration was set at this point, post hoc. A final check of the figures against the data, of every reference against its source and of every reported number against the analysis outputs followed; it led to narrower wording of several citations, to exact (rather than adapter-based) edit spectra for the two Qwen3.8-27B edits, and to the harm table being recomputed without double rounding.
+\end{itemize}

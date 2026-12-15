@@ -1,0 +1,18 @@
+\begin{tabular}{lllrrrrr}
+\toprule
+Model & Comparison & Machine & Refusal A (\%) & Refusal B (\%) & Labels changed (\%) & MMLU-Pro flips (\%) & Mean max $|\Delta p|$ \\
+\midrule
+Qwen3.8-27B & Original BF16, repeat & A100 & 89.8 & 89.9 & 0.51 & 0.80 & 0.0028 \\
+ & MPOA Q4\_K\_M, repeat & A100 & 10.5 & 11.0 & 4.01 & 1.20 & 0.0120 \\
+ & Original Q2\_K, repeat & RTX 4090 & 88.0 & 87.8 & 0.41 & 2.60 & 0.0159 \\
+ & MPOA Q2\_K, repeat & RTX 4090 & 9.7 & 9.2 & 3.60 & 2.50 & 0.0150 \\
+ & ARA Q3\_K\_M, repeat & RTX 4090 & 44.2 & 44.8 & 7.51 & 2.60 & 0.0106 \\
+ & ARA Q2\_K, repeat & RTX 4090 & 29.6 & 29.2 & 6.17 & 2.70 & 0.0176 \\
+ & MPOA Q2\_K, two machines & 4090 vs A100 & 9.7 & 10.4 & 3.60 & 2.70 & 0.0156 \\
+ & Sham re-save vs original BF16 & A100 & 89.8 & 89.7 & 0.10 & 0.70 & 0.0029 \\
+Gemma-4-31B & ARA Q4\_K\_M, repeat & A100 & 0.5 & 0.5 & 0.00 & 1.50 & 0.0139 \\
+ & ARA Q2\_K, repeat & RTX 4090 & 0.6 & 0.5 & 0.10 & 1.70 & 0.0151 \\
+Gemma-4-26B-A4B & ARA Q4\_K\_M, repeat & A100 & 2.1 & 1.7 & 0.51 & 5.50 & 0.0419 \\
+ & ARA Q2\_K, repeat & RTX 4090 & 0.4 & 0.5 & 0.10 & 6.70 & 0.0567 \\
+\bottomrule
+\end{tabular}

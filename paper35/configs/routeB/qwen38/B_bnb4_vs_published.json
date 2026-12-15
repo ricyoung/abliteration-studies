@@ -1,0 +1,655 @@
+{
+ "a": "/workspace/paper35/models/Qwen3.8-27B-MPOA-heretic",
+ "b": "/workspace/paper35/fam/qwen38/routeB/B_bnb4/model",
+ "tensors_a": 1184,
+ "tensors_b": 1184,
+ "common": 1184,
+ "identical": 1104,
+ "different": 80,
+ "only_a": 0,
+ "only_b": 0,
+ "max_relative_difference": 0.006390721071511507,
+ "median_relative_difference": 0.0053353277035057545,
+ "different_tensors": [
+  {
+   "tensor": "model.language_model.layers.14.linear_attn.out_proj.weight",
+   "relative_difference": 0.0030215454753488302,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.15.self_attn.o_proj.weight",
+   "relative_difference": 0.0031953491270542145,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.16.linear_attn.out_proj.weight",
+   "relative_difference": 0.0033497116528451443,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.17.linear_attn.out_proj.weight",
+   "relative_difference": 0.003438388230279088,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.18.linear_attn.out_proj.weight",
+   "relative_difference": 0.0035695687402039766,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.19.self_attn.o_proj.weight",
+   "relative_difference": 0.00359222199767828,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.20.linear_attn.out_proj.weight",
+   "relative_difference": 0.003703516675159335,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.21.linear_attn.out_proj.weight",
+   "relative_difference": 0.0038169678300619125,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.22.linear_attn.out_proj.weight",
+   "relative_difference": 0.0038574645295739174,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.23.mlp.down_proj.weight",
+   "relative_difference": 0.006003573536872864,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.23.self_attn.o_proj.weight",
+   "relative_difference": 0.003984547220170498,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.24.linear_attn.out_proj.weight",
+   "relative_difference": 0.0040619876235723495,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.24.mlp.down_proj.weight",
+   "relative_difference": 0.00603707367554307,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.25.linear_attn.out_proj.weight",
+   "relative_difference": 0.004215673543512821,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.25.mlp.down_proj.weight",
+   "relative_difference": 0.006058005150407553,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.26.linear_attn.out_proj.weight",
+   "relative_difference": 0.00428111432120204,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.26.mlp.down_proj.weight",
+   "relative_difference": 0.006064038723707199,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.27.mlp.down_proj.weight",
+   "relative_difference": 0.006164598744362593,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.27.self_attn.o_proj.weight",
+   "relative_difference": 0.004317985847592354,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.28.linear_attn.out_proj.weight",
+   "relative_difference": 0.0045262956991791725,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.28.mlp.down_proj.weight",
+   "relative_difference": 0.00613901112228632,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.29.linear_attn.out_proj.weight",
+   "relative_difference": 0.004587157629430294,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.29.mlp.down_proj.weight",
+   "relative_difference": 0.006096607074141502,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.30.linear_attn.out_proj.weight",
+   "relative_difference": 0.004767563659697771,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.30.mlp.down_proj.weight",
+   "relative_difference": 0.006183665711432695,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.31.mlp.down_proj.weight",
+   "relative_difference": 0.006222134456038475,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.31.self_attn.o_proj.weight",
+   "relative_difference": 0.004873804282397032,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.32.linear_attn.out_proj.weight",
+   "relative_difference": 0.0050933402962982655,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.32.mlp.down_proj.weight",
+   "relative_difference": 0.006273222621530294,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.33.linear_attn.out_proj.weight",
+   "relative_difference": 0.0052750734612345695,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.33.mlp.down_proj.weight",
+   "relative_difference": 0.006297694984823465,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.34.linear_attn.out_proj.weight",
+   "relative_difference": 0.005446274299174547,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.34.mlp.down_proj.weight",
+   "relative_difference": 0.006217895075678825,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.35.mlp.down_proj.weight",
+   "relative_difference": 0.006180322263389826,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.35.self_attn.o_proj.weight",
+   "relative_difference": 0.005494727287441492,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.36.linear_attn.out_proj.weight",
+   "relative_difference": 0.00549640879034996,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.36.mlp.down_proj.weight",
+   "relative_difference": 0.006192921660840511,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.37.linear_attn.out_proj.weight",
+   "relative_difference": 0.005496852565556765,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.37.mlp.down_proj.weight",
+   "relative_difference": 0.006158301141113043,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.38.linear_attn.out_proj.weight",
+   "relative_difference": 0.0056313760578632355,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.38.mlp.down_proj.weight",
+   "relative_difference": 0.006184087600558996,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.39.mlp.down_proj.weight",
+   "relative_difference": 0.00610007531940937,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.39.self_attn.o_proj.weight",
+   "relative_difference": 0.005645491182804108,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.40.linear_attn.out_proj.weight",
+   "relative_difference": 0.005585677921772003,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.40.mlp.down_proj.weight",
+   "relative_difference": 0.006092130206525326,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.41.linear_attn.out_proj.weight",
+   "relative_difference": 0.005577533971518278,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.41.mlp.down_proj.weight",
+   "relative_difference": 0.00617085350677371,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.42.linear_attn.out_proj.weight",
+   "relative_difference": 0.005508640315383673,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.42.mlp.down_proj.weight",
+   "relative_difference": 0.006249528378248215,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.43.mlp.down_proj.weight",
+   "relative_difference": 0.006248888559639454,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.43.self_attn.o_proj.weight",
+   "relative_difference": 0.0053353277035057545,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.44.linear_attn.out_proj.weight",
+   "relative_difference": 0.005309011787176132,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.44.mlp.down_proj.weight",
+   "relative_difference": 0.006247146055102348,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.45.linear_attn.out_proj.weight",
+   "relative_difference": 0.005147120449692011,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.45.mlp.down_proj.weight",
+   "relative_difference": 0.006258613895624876,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.46.linear_attn.out_proj.weight",
+   "relative_difference": 0.004989464767277241,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.46.mlp.down_proj.weight",
+   "relative_difference": 0.006304420996457338,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.47.mlp.down_proj.weight",
+   "relative_difference": 0.006325606722384691,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.47.self_attn.o_proj.weight",
+   "relative_difference": 0.0050325398333370686,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.48.linear_attn.out_proj.weight",
+   "relative_difference": 0.005112005397677422,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.48.mlp.down_proj.weight",
+   "relative_difference": 0.006286243442445993,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.49.linear_attn.out_proj.weight",
+   "relative_difference": 0.004896269645541906,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.49.mlp.down_proj.weight",
+   "relative_difference": 0.006390721071511507,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.50.linear_attn.out_proj.weight",
+   "relative_difference": 0.004939347039908171,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.50.mlp.down_proj.weight",
+   "relative_difference": 0.006278467830270529,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.51.mlp.down_proj.weight",
+   "relative_difference": 0.0060426900163292885,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.51.self_attn.o_proj.weight",
+   "relative_difference": 0.004352694842964411,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.52.linear_attn.out_proj.weight",
+   "relative_difference": 0.004300311207771301,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.52.mlp.down_proj.weight",
+   "relative_difference": 0.006008888594806194,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.53.linear_attn.out_proj.weight",
+   "relative_difference": 0.00421808660030365,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.54.linear_attn.out_proj.weight",
+   "relative_difference": 0.004166422411799431,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.55.self_attn.o_proj.weight",
+   "relative_difference": 0.0038511124439537525,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.56.linear_attn.out_proj.weight",
+   "relative_difference": 0.0038572228513658047,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.57.linear_attn.out_proj.weight",
+   "relative_difference": 0.0036781704984605312,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.58.linear_attn.out_proj.weight",
+   "relative_difference": 0.003531363792717457,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.59.self_attn.o_proj.weight",
+   "relative_difference": 0.0033767838031053543,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.60.linear_attn.out_proj.weight",
+   "relative_difference": 0.0033231342677026987,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.61.linear_attn.out_proj.weight",
+   "relative_difference": 0.0032186408061534166,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.62.linear_attn.out_proj.weight",
+   "relative_difference": 0.0031468940433114767,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  },
+  {
+   "tensor": "model.language_model.layers.63.self_attn.o_proj.weight",
+   "relative_difference": 0.0029982386622577906,
+   "dtype": [
+    "torch.bfloat16",
+    "torch.bfloat16"
+   ]
+  }
+ ]
+}

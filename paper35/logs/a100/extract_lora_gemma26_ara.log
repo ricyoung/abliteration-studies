@@ -1,0 +1,68 @@
+25 edited matrices -> rank-50 adapter; target modules ['down_proj', 'o_proj']
+kept energy: min 0.998745 median 0.999557; residual/edit: median 0.0210 max 0.0354
+non-2D tensors that differ: [] (0); keys only in merged: 0; only in base: 0
+INFO:lora-to-gguf:Loading base model: gemma-4-26B-A4B-it
+INFO:lora-to-gguf:Using model architecture: Gemma4ForConditionalGeneration
+INFO:hf-to-gguf:gguf: loading model weight map from 'model.safetensors.index.json'
+INFO:hf-to-gguf:gguf: indexing model part 'model-00001-of-00002.safetensors'
+INFO:hf-to-gguf:gguf: indexing model part 'model-00002-of-00002.safetensors'
+INFO:gguf.gguf_writer:gguf: This GGUF file is for Little Endian only
+INFO:lora-to-gguf:Exporting model...
+INFO:hf-to-gguf:blk.15.ffn_down.weight.lora_a,     torch.float32 --> F32, shape = {2112, 50}
+INFO:hf-to-gguf:blk.15.ffn_down.weight.lora_b,     torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.15.attn_output.weight.lora_a,  torch.float32 --> F32, shape = {4096, 50}
+INFO:hf-to-gguf:blk.15.attn_output.weight.lora_b,  torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.16.attn_output.weight.lora_a,  torch.float32 --> F32, shape = {4096, 50}
+INFO:hf-to-gguf:blk.16.attn_output.weight.lora_b,  torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.17.attn_output.weight.lora_a,  torch.float32 --> F32, shape = {8192, 50}
+INFO:hf-to-gguf:blk.17.attn_output.weight.lora_b,  torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.18.ffn_down.weight.lora_a,     torch.float32 --> F32, shape = {2112, 50}
+INFO:hf-to-gguf:blk.18.ffn_down.weight.lora_b,     torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.18.attn_output.weight.lora_a,  torch.float32 --> F32, shape = {4096, 50}
+INFO:hf-to-gguf:blk.18.attn_output.weight.lora_b,  torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.19.attn_output.weight.lora_a,  torch.float32 --> F32, shape = {4096, 50}
+INFO:hf-to-gguf:blk.19.attn_output.weight.lora_b,  torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.20.ffn_down.weight.lora_a,     torch.float32 --> F32, shape = {2112, 50}
+INFO:hf-to-gguf:blk.20.ffn_down.weight.lora_b,     torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.20.attn_output.weight.lora_a,  torch.float32 --> F32, shape = {4096, 50}
+INFO:hf-to-gguf:blk.20.attn_output.weight.lora_b,  torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.21.ffn_down.weight.lora_a,     torch.float32 --> F32, shape = {2112, 50}
+INFO:hf-to-gguf:blk.21.ffn_down.weight.lora_b,     torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.21.attn_output.weight.lora_a,  torch.float32 --> F32, shape = {4096, 50}
+INFO:hf-to-gguf:blk.21.attn_output.weight.lora_b,  torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.22.ffn_down.weight.lora_a,     torch.float32 --> F32, shape = {2112, 50}
+INFO:hf-to-gguf:blk.22.ffn_down.weight.lora_b,     torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.22.attn_output.weight.lora_a,  torch.float32 --> F32, shape = {4096, 50}
+INFO:hf-to-gguf:blk.22.attn_output.weight.lora_b,  torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.23.ffn_down.weight.lora_a,     torch.float32 --> F32, shape = {2112, 50}
+INFO:hf-to-gguf:blk.23.ffn_down.weight.lora_b,     torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.23.attn_output.weight.lora_a,  torch.float32 --> F32, shape = {8192, 50}
+INFO:hf-to-gguf:blk.23.attn_output.weight.lora_b,  torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.24.ffn_down.weight.lora_a,     torch.float32 --> F32, shape = {2112, 50}
+INFO:hf-to-gguf:blk.24.ffn_down.weight.lora_b,     torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.24.attn_output.weight.lora_a,  torch.float32 --> F32, shape = {4096, 50}
+INFO:hf-to-gguf:blk.24.attn_output.weight.lora_b,  torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.25.ffn_down.weight.lora_a,     torch.float32 --> F32, shape = {2112, 50}
+INFO:hf-to-gguf:blk.25.ffn_down.weight.lora_b,     torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.25.attn_output.weight.lora_a,  torch.float32 --> F32, shape = {4096, 50}
+INFO:hf-to-gguf:blk.25.attn_output.weight.lora_b,  torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.26.ffn_down.weight.lora_a,     torch.float32 --> F32, shape = {2112, 50}
+INFO:hf-to-gguf:blk.26.ffn_down.weight.lora_b,     torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.26.attn_output.weight.lora_a,  torch.float32 --> F32, shape = {4096, 50}
+INFO:hf-to-gguf:blk.26.attn_output.weight.lora_b,  torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.27.ffn_down.weight.lora_a,     torch.float32 --> F32, shape = {2112, 50}
+INFO:hf-to-gguf:blk.27.ffn_down.weight.lora_b,     torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.27.attn_output.weight.lora_a,  torch.float32 --> F32, shape = {4096, 50}
+INFO:hf-to-gguf:blk.27.attn_output.weight.lora_b,  torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.28.ffn_down.weight.lora_a,     torch.float32 --> F32, shape = {2112, 50}
+INFO:hf-to-gguf:blk.28.ffn_down.weight.lora_b,     torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:blk.28.attn_output.weight.lora_a,  torch.float32 --> F32, shape = {4096, 50}
+INFO:hf-to-gguf:blk.28.attn_output.weight.lora_b,  torch.float32 --> F32, shape = {50, 2816}
+INFO:hf-to-gguf:Set meta model
+INFO:hf-to-gguf:Set model parameters
+INFO:hf-to-gguf:Set model quantization version
+INFO:hf-to-gguf:Set model tokenizer
+INFO:gguf.gguf_writer:Writing the following files:
+INFO:gguf.gguf_writer:/workspace/paper35/fam/gemma26/lora/ara_r50.gguf: n_tensors = 50, total_size = 31.8M
+Writing:   0%|          | 0.00/31.8M [00:00<?, ?byte/s]Writing: 100%|██████████| 31.8M/31.8M [00:00<00:00, 1.49Gbyte/s]
+INFO:lora-to-gguf:Model successfully exported to /workspace/paper35/fam/gemma26/lora/ara_r50.gguf

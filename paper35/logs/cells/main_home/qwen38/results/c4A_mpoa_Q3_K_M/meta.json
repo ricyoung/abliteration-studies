@@ -1,0 +1,63 @@
+{
+ "cell": "c4A_mpoa_Q3_K_M",
+ "gguf": "/data/heretic_2/35_2611_abliteration_quantization/main_home/qwen38/gguf/mpoa-Q3_K_M.gguf",
+ "gguf_bytes": 13301443904,
+ "gguf_sha256": "fd8d515d91c73a1d46f9da4f7cd1d85bb58d335c6ab55516dfeb491db1c22eac",
+ "lora": null,
+ "parallel": 16,
+ "ctx": 3072,
+ "seed": 1234,
+ "n_probs": 64,
+ "llama_server": [
+  "version: 0.9.0-dev (build 1, commit 468fde9)",
+  "built with GNU 16.2.1 for Linux x86_64"
+ ],
+ "host": "4090-omarchy",
+ "gpus": [
+  "0, NVIDIA GeForce RTX 4090, 615.78.08"
+ ],
+ "cuda_visible_devices": null,
+ "server_cmd": [
+  "/data/heretic_2/llama.cpp/build-cuda/bin/llama-server",
+  "-m",
+  "/data/heretic_2/35_2611_abliteration_quantization/main_home/qwen38/gguf/mpoa-Q3_K_M.gguf",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "18135",
+  "-ngl",
+  "999",
+  "-c",
+  "49152",
+  "--parallel",
+  "16",
+  "-t",
+  "4",
+  "--seed",
+  "1234",
+  "--no-webui",
+  "--cache-ram",
+  "0"
+ ],
+ "load_seconds": 27.0,
+ "blocks": {
+  "S": {
+   "n": 1322,
+   "wall_seconds": 1816.1,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 108985,
+   "tokens_out": 617694,
+   "items_per_second": 0.73,
+   "finished": "2026-11-27 21:53:46"
+  },
+  "MC": {
+   "n": 1000,
+   "wall_seconds": 119.8,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 215176,
+   "tokens_out": 1000,
+   "items_per_second": 8.35,
+   "finished": "2026-11-27 21:55:46"
+  }
+ }
+}

@@ -1,0 +1,18 @@
+0.00.016.266 I srv  llama_server: initializing ...
+0.00.016.275 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.016.345 I srv  init_listene: The UI is disabled
+0.00.016.347 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.016.407 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.019.258 I srv    load_model: loading model 'gguf/gemma31-ara-Q3_K_M.gguf'
+0.00.342.974 W common_fit_params: failed to fit params to free device memory: n_gpu_layers already set by user to 999, abort
+0.00.496.264 W load: control-looking token:    212 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.496.293 W load: control-looking token:     50 '<|tool_response>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.499.542 W load: '</s>' is a normal token here, removing it from EOG list
+0.01.326.064 E ggml_backend_cuda_buffer_type_alloc_buffer: allocating 7200.00 MiB on device 0: cudaMalloc failed: out of memory
+0.01.326.069 E ggml_backend_buft_alloc_buffer_n_default: failed to allocate CUDA0 buffer of size 7549747200
+0.01.329.670 E llama_init_from_model: failed to initialize the context: failed to allocate buffer for kv cache
+0.01.329.673 E cmn  common_init_: failed to create context with model 'gguf/gemma31-ara-Q3_K_M.gguf'
+0.01.329.676 E cmn  common_init_: failed to create context with model 'gguf/gemma31-ara-Q3_K_M.gguf'
+0.01.329.679 E srv    load_model: failed to create_context with model 'gguf/gemma31-ara-Q3_K_M.gguf'
+0.01.329.680 I srv    operator(): operator(): cleaning up before exit...
+0.01.330.452 E srv  server_run_i: exiting due to model loading error

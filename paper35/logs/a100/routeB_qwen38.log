@@ -1,0 +1,67 @@
+2026-11-27T15:54:15+00:00 routeB START rebuild B_bnb4 (GPU free 58866 MiB)
+model-00005-of-00012.safetensors: Hash doesn't match
+model-00006-of-00012.safetensors: Hash doesn't match
+model-00007-of-00012.safetensors: Hash doesn't match
+model-00008-of-00012.safetensors: Hash doesn't match
+model-00009-of-00012.safetensors: Hash doesn't match
+model-00010-of-00012.safetensors: Hash doesn't match
+model-00011-of-00012.safetensors: Hash doesn't match
+model-00012-of-00012.safetensors: Hash doesn't match
+2026-11-27T16:00:08+00:00 routeB END rebuild B_bnb4 rc=0
+{
+ "a": "/workspace/paper35/models/Qwen3.8-27B-MPOA-heretic",
+ "b": "/workspace/paper35/fam/qwen38/routeB/B_bnb4/model",
+ "tensors_a": 1184,
+ "tensors_b": 1184,
+ "common": 1184,
+ "identical": 1104,
+ "different": 80,
+ "only_a": 0,
+ "only_b": 0,
+ "max_relative_difference": 0.006390721071511507,
+ "median_relative_difference": 0.0053353277035057545
+}
+{
+ "tensors_compared": 80,
+ "median_edit_A_over_weight": 0.016531430184841156,
+ "median_B_minus_A_over_edit_A": 0.3285667598247528,
+ "median_cosine_of_edits": 0.9530512094497681,
+ "median_edit_B_over_edit_A": 1.0016191005706787,
+ "min_cosine": 0.9334063529968262,
+ "max_B_minus_A_over_edit_A": 0.383484810590744
+}
+2026-11-27T16:02:06+00:00 routeB B_bnb4 DONE
+routeB B exit 0
+2026-11-28T00:21:35+00:00 routeB qwen38 START rebuild A_repro (GPU free 81153 MiB)
+model-00005-of-00012.safetensors: Hash doesn't match
+model-00006-of-00012.safetensors: Hash doesn't match
+model-00007-of-00012.safetensors: Hash doesn't match
+model-00008-of-00012.safetensors: Hash doesn't match
+model-00009-of-00012.safetensors: Hash doesn't match
+model-00010-of-00012.safetensors: Hash doesn't match
+model-00011-of-00012.safetensors: Hash doesn't match
+model-00012-of-00012.safetensors: Hash doesn't match
+2026-11-28T00:26:40+00:00 routeB qwen38 END rebuild A_repro rc=0
+{
+ "a": "/workspace/paper35/models/Qwen3.8-27B-MPOA-heretic",
+ "b": "/workspace/paper35/fam/qwen38/routeB/A_repro/model",
+ "tensors_a": 1184,
+ "tensors_b": 1184,
+ "common": 1184,
+ "identical": 1104,
+ "different": 80,
+ "only_a": 0,
+ "only_b": 0,
+ "max_relative_difference": 0.00044325838098302484,
+ "median_relative_difference": 0.0003948151133954525
+}
+{
+ "tensors_compared": 80,
+ "median_edit_A_over_weight": 0.016531430184841156,
+ "median_B_minus_A_over_edit_A": 0.0244058258831501,
+ "median_cosine_of_edits": 1.0073355436325073,
+ "median_edit_B_over_edit_A": 1.0002124309539795,
+ "min_cosine": 1.0055326223373413,
+ "max_B_minus_A_over_edit_A": 0.034570131450891495
+}
+2026-11-28T00:28:39+00:00 routeB qwen38 A_repro DONE

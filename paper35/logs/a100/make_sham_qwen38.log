@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/data/heretic_2/35_2611_abliteration_quantization/pilot_4b/scripts/make_sham.py", line 37, in <module>
+    shutil.copy2(os.path.join(a.merged, f), os.path.join(a.out, f))
+  File "/home/Ubuntu/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/shutil.py", line 448, in copy2
+    copyfile(src, dst, follow_symlinks=follow_symlinks)
+  File "/home/Ubuntu/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/shutil.py", line 256, in copyfile
+    with open(src, 'rb') as fsrc:
+         ^^^^^^^^^^^^^^^
+IsADirectoryError: [Errno 21] Is a directory: '/workspace/paper35/models/Qwen3.8-27B-MPOA-heretic/reproduce'

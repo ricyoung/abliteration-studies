@@ -1,0 +1,16 @@
+\begin{tabular}{lllllr}
+\toprule
+Family & Level & Attention output & Down-projection & Linear-attention output & File BPW \\
+\midrule
+Qwen3.8-27B & Q4\_K\_M & 13$\times$\texttt{q4\_K} & 20$\times$\texttt{q4\_K}, 10$\times$\texttt{q6\_K} & 37$\times$\texttt{q4\_K} & 4.92 \\
+ & Q3\_K\_M & 13$\times$\texttt{q4\_K} & 30$\times$\texttt{q4\_K} & 37$\times$\texttt{q3\_K} & 3.95 \\
+ & Q2\_K & 13$\times$\texttt{q3\_K} & 30$\times$\texttt{q3\_K} & 37$\times$\texttt{q2\_K} & 3.18 \\
+ & Q2\_K, forced & 13$\times$\texttt{q2\_K} & 30$\times$\texttt{q2\_K} & 37$\times$\texttt{q2\_K} & 3.00 \\
+Gemma-4-31B & Q4\_K\_M & 35$\times$\texttt{q4\_K} & 20$\times$\texttt{q4\_K}, 15$\times$\texttt{q6\_K} & -- & 4.87 \\
+ & Q3\_K\_M & 35$\times$\texttt{q4\_K} & 35$\times$\texttt{q4\_K} & -- & 3.98 \\
+ & Q2\_K & 35$\times$\texttt{q3\_K} & 35$\times$\texttt{q3\_K} & -- & 3.10 \\
+Gemma-4-26B-A4B & Q4\_K\_M & 14$\times$\texttt{q4\_K} & 6$\times$\texttt{q5\_0}, 5$\times$\texttt{q8\_0} & -- & 5.32 \\
+ & Q3\_K\_M & 14$\times$\texttt{q4\_K} & 11$\times$\texttt{q5\_0} & -- & 4.21 \\
+ & Q2\_K & 14$\times$\texttt{q3\_K} & 11$\times$\texttt{q4\_0} & -- & 3.35 \\
+\bottomrule
+\end{tabular}

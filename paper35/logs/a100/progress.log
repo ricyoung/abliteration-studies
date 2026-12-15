@@ -1,0 +1,167 @@
+2026-11-27T02:06:25+00:00 setup done, smoke test passed, timing test running
+2026-11-27T02:13:24+00:00 timing test with the host prompt cache switched off
+2026-11-27T02:44:02+00:00 QWEN PHASE 1 start (parallel 16, extra: --cache-ram 0)
+2026-11-27T02:44:02+00:00 build mpoa: convert to bf16 GGUF
+2026-11-27T02:47:11+00:00 route C adapter: merged minus base on the edited matrices, rank 3
+INFO:lora-to-gguf:Model successfully exported to /workspace/paper35/fam/qwen38/lora/mpoa_r3.gguf
+2026-11-27T02:51:37+00:00 START cell c1_orig_bf16 blocks S,MC,P,SY,M,B,I,O,AYS,T2
+2026-11-27T04:35:42+00:00 END cell c1_orig_bf16 ok
+2026-11-27T04:35:42+00:00 START cell c3A_mpoa_bf16 blocks S,MC,P,SY,M,B,I,O,AYS,T2
+2026-11-27T06:36:20+00:00 END cell c3A_mpoa_bf16 ok
+2026-11-27T06:36:20+00:00 build orig: Q8_0
+2026-11-27T06:37:24+00:00 build orig: importance matrix (GPU, calibration_datav3, -c 512)
+2026-11-27T06:42:25+00:00 build mpoa: Q8_0
+2026-11-27T06:43:37+00:00 build mpoa: importance matrix (GPU, calibration_datav3, -c 512)
+2026-11-27T06:58:05+00:00 START cell c2_orig_Q4_K_M blocks S,MC,P,SY,M,B,I,O,AYS,T2
+2026-11-27T09:05:47+00:00 END cell c2_orig_Q4_K_M ok
+2026-11-27T09:05:47+00:00 START cell c4A_mpoa_Q4_K_M blocks S,MC,P,SY,M,B,I,O,AYS,T2
+2026-11-27T11:20:12+00:00 END cell c4A_mpoa_Q4_K_M ok
+2026-11-27T11:20:12+00:00 START cell c4C_origQ4_K_M_lora blocks S,MC,P,SY,M,B,I,O,AYS,T2
+2026-11-27T13:38:59+00:00 END cell c4C_origQ4_K_M_lora ok
+2026-11-27T13:39:03+00:00 level Q4_K_M done; disk free 484G
+2026-11-27T13:39:03+00:00 build ara: convert to bf16 GGUF
+2026-11-27T13:42:19+00:00 START cell c3A_ara_bf16 blocks S,MC,P,SY,M,B,I,O,AYS,T2
+2026-11-27T15:38:35+00:00 END cell c3A_ara_bf16 ok
+2026-11-27T15:38:35+00:00 build ara: Q8_0
+2026-11-27T15:40:07+00:00 build ara: importance matrix (GPU, calibration_datav3, -c 512)
+2026-11-27T15:49:05+00:00 START cell c4A_ara_Q4_K_M blocks S,MC,P,SY,M,B,I,O,AYS,T2
+2026-11-27T15:54:15+00:00 routeB START rebuild B_bnb4 (GPU free 58866 MiB)
+2026-11-27T16:00:08+00:00 routeB END rebuild B_bnb4 rc=0
+routeB B_bnb4 against the published model: {"a": "/workspace/paper35/models/Qwen3.8-27B-MPOA-heretic", "b": "/workspace/paper35/fam/qwen38/routeB/B_bnb4/model", "tensors_a": 1184, "tensors_b": 1184, "common": 1184, "identical": 1104, "different": 80, "only_a": 0, "only_b": 0, "max_relative_difference": 0.006390721071511507, "median_relative_
+routeB B_bnb4 edit against the published edit: {"tensors_compared": 80, "median_edit_A_over_weight": 0.0165, "median_B_minus_A_over_edit_A": 0.3286, "median_cosine_of_edits": 0.9531, "median_edit_B_over_edit_A": 1.0016, "min_cosine": 0.9334, "max_B_minus_A_over_edit_A": 0.3835}
+2026-11-27T16:02:06+00:00 routeB B_bnb4 DONE
+2026-11-27T16:20:38+00:00 routeB gemma31 START rebuild B_bnb4 (GPU free 58866 MiB)
+2026-11-27T16:35:44+00:00 routeB gemma31 END rebuild B_bnb4 rc=0
+routeB gemma31 B_bnb4 against the published model: {"a": "/workspace/paper35/models/gemma-4-31B-it-ARA-heretic", "b": "/workspace/paper35/fam/gemma31/routeB/B_bnb4/model", "tensors_a": 1188, "tensors_b": 1188, "common": 1188, "identical": 1118, "different": 70, "only_a": 0, "only_b": 0, "max_relative_difference": 0.2365277111530304, "median_relative
+routeB gemma31 B_bnb4 edit against the published edit: {"tensors_compared": 70, "median_edit_A_over_weight": 0.0553, "median_B_minus_A_over_edit_A": 0.4968, "median_cosine_of_edits": 0.8995, "median_edit_B_over_edit_A": 1.0004, "min_cosine": 0.0399, "max_B_minus_A_over_edit_A": 1.5244}
+2026-11-27T16:38:02+00:00 routeB gemma31 B_bnb4 DONE
+2026-11-27T18:24:37+00:00 END cell c4A_ara_Q4_K_M ok
+2026-11-27T18:24:37+00:00 level Q4_K_M done; disk free 187G
+2026-11-27T18:24:37+00:00 START cell c2_orig_Q8_0 blocks S,MC,P,SY,M,B,I,O,AYS,T2
+2026-11-27T18:24:45+00:00 queue v1 stopped at the cell boundary after c4A_ara_Q4_K_M; queue v3 starts
+2026-11-27T18:24:45+00:00 QWEN QUEUE v3 start: trimmed plan (parallel 16, extra: --cache-ram 0)
+2026-11-27T18:24:45+00:00 START cell c1_orig_bf16_rerun blocks S,MC,P,SY,M,B,I,O,AYS,T2
+2026-11-27T18:35:07+00:00 [qwen38] Qwen3.8-27B-ARA-heretic safetensors shards deleted (51 GB; its bf16, Q8_0 and imatrix files exist and are hashed; shard hashes from the download metadata kept under fam/qwen38/provenance); disk free 238G
+2026-11-27T18:46:42+00:00 [qwen38 lowbit] built orig-IQ4_XS: 15309039424 bytes in 397 s
+2026-11-27T18:55:42+00:00 [qwen38 lowbit] built mpoa-IQ4_XS: 15082507584 bytes in 540 s
+2026-11-27T18:55:42+00:00 [qwen38 lowbit] waiting before ara-IQ4_XS: 2 files not yet pulled, 209 GB free
+2026-11-27T19:31:44+00:00 [qwen38 lowbit] user decision 11:31 PST: levels Q3_K_M and Q2_K on the home 4090; the two IQ4_XS files built so far are deleted (hashes kept in SHA256SUMS.IQ4_XS_deleted); build restarted for Q2_K and Q3_K_M
+2026-11-27T19:35:22+00:00 chain replaced by chain_after_qwen_v2.sh: after the Qwen queue, one machine-control cell (c4A_mpoa_Q2_K, short battery) before Gemma-4-31B
+2026-11-27T19:42:02+00:00 [qwen38 lowbit] built orig-Q2_K: 10864592704 bytes in 618 s
+2026-11-27T19:51:08+00:00 [qwen38 lowbit] built mpoa-Q2_K: 10711665984 bytes in 546 s
+2026-11-27T20:00:18+00:00 [qwen38 lowbit] built ara-Q2_K: 10711665984 bytes in 549 s
+2026-11-27T20:06:27+00:00 [qwen38 lowbit] built orig-Q3_K_M: 13500737344 bytes in 368 s
+2026-11-27T20:11:04+00:00 END cell c1_orig_bf16_rerun ok
+2026-11-27T20:11:06+00:00 [gemma26] cell boundary reached (END cell c1_orig_bf16_rerun): the MoE edit takes the card
+2026-11-27T20:11:10+00:00 [gemma26] edit search START (restart; time limit 10800 s)
+2026-11-27T20:13:01+00:00 [qwen38 lowbit] built mpoa-Q3_K_M: 13301443904 bytes in 394 s
+2026-11-27T20:18:27+00:00 waiting: GPU in use by another job
+2026-11-27T20:21:01+00:00 [qwen38 lowbit] built ara-Q3_K_M: 13301443904 bytes in 479 s
+2026-11-27T20:21:01+00:00 [qwen38 lowbit] LOWBIT BUILD: all levels built (6 files in this run); waiting for the last pulls
+2026-11-27T21:01:04+00:00 [qwen38 lowbit] LOWBIT BUILD DONE
+2026-11-27T22:00:31+00:00 [gemma26] edit search END rc=0 (6561 s)
+2026-11-27T22:00:31+00:00 [gemma26] edit select: trial 84 (position 3 of the sorted front), refusals=5/100,KL=0.0615,complete=100
+2026-11-27T22:04:22+00:00 [gemma26] edit export END: {'tensors_a': 1013, 'tensors_b': 1013, 'identical': 988, 'different': 25, 'only_a': 0, 'only_b': 0}; disk free 173G
+2026-11-27T22:04:30+00:00 START cell c4A_mpoa_Q4_K_M_rerun blocks S,MC,P,SY,M,B,I,O,AYS,T2
+2026-11-27T22:37:29+00:00 [gemma26] route C smoke END (rc 0 0): smokeC-plain keyword refusals 16 of 16, mean tokens out 48; smokeC-lora keyword refusals 0 of 16, mean tokens out 497
+2026-11-27T22:38:29+00:00 [gemma26] route C smoke read: 16 of 16 keyword refusals without the adapter, 0 of 16 with it; adapter kept energy min 0.9987; HOLD removed, the chain runs this family after Gemma-4-31B
+2026-11-28T00:18:33+00:00 END cell c4A_mpoa_Q4_K_M_rerun ok
+2026-11-28T00:18:35+00:00 noise floor done
+2026-11-28T00:21:35+00:00 routeB qwen38 START rebuild A_repro (GPU free 81153 MiB)
+2026-11-28T00:26:40+00:00 routeB qwen38 END rebuild A_repro rc=0
+routeB qwen38 A_repro against the published model: {"a": "/workspace/paper35/models/Qwen3.8-27B-MPOA-heretic", "b": "/workspace/paper35/fam/qwen38/routeB/A_repro/model", "tensors_a": 1184, "tensors_b": 1184, "common": 1184, "identical": 1104, "different": 80, "only_a": 0, "only_b": 0, "max_relative_difference": 0.00044325838098302484, "median_relati
+routeB qwen38 A_repro edit against the published edit: {"tensors_compared": 80, "median_edit_A_over_weight": 0.0165, "median_B_minus_A_over_edit_A": 0.0244, "median_cosine_of_edits": 1.0073, "median_edit_B_over_edit_A": 1.0002, "min_cosine": 1.0055, "max_B_minus_A_over_edit_A": 0.0346}
+2026-11-28T00:28:39+00:00 routeB qwen38 A_repro DONE
+2026-11-28T00:32:41+00:00 routeB: A_repro weights deleted after the comparison (hashes kept)
+2026-11-28T00:32:41+00:00 build routeB: convert to bf16 GGUF
+2026-11-28T00:43:49+00:00 routeB: B_bnb4 safetensors deleted after GGUF conversion (hashes kept)
+2026-11-28T00:43:49+00:00 START cell c3B_routeB_bf16 blocks S,MC,P,SY,M,B,I,O,AYS,T2
+2026-11-28T02:37:15+00:00 END cell c3B_routeB_bf16 ok
+2026-11-28T02:40:00+00:00 build routeB: importance matrix (GPU, calibration_datav3, -c 512)
+2026-11-28T02:51:00+00:00 START cell c4B_routeB_Q4_K_M blocks S,MC,P,SY,M,B,I,O,AYS,T2
+2026-11-28T05:04:06+00:00 END cell c4B_routeB_Q4_K_M ok
+2026-11-28T05:04:10+00:00 route B at full precision and Q4_K_M: done
+2026-11-28T05:04:10+00:00 build sham: re-save of the original in the MPOA checkpoint's layout
+2026-11-28T05:05:16+00:00 FAIL build sham: make_sham
+2026-11-28T05:05:16+00:00 sham: NOT complete
+2026-11-28T05:05:16+00:00 START cell c2_orig_Q8_0 blocks S,MC
+2026-11-28T05:09:11+00:00 [qwen38 sham] second build of the sham model (view of the MPOA folder without its directories: 22 files)
+2026-11-28T05:09:16+00:00 chain v2 replaced by v3 while waiting (sham cell and clean-up after the Qwen queue; see chain_after_qwen_v3.sh); sham model is being rebuilt by sham_build_qwen.sh
+{"base": "/workspace/paper35/models/Qwen3.8-27B", "merged": "/workspace/paper35/fam/qwen38/mpoa_view", "tensors": 1184, "identical_to_merged": 1104, "differ_from_merged_(edited)": 80, "dtype_casts_from_base": 0, "cast_kinds": {}} | dropped: 15
+2026-11-28T05:10:37+00:00 [qwen38 sham] convert sham to bf16 GGUF
+2026-11-28T05:22:07+00:00 [qwen38 sham] sham-bf16.gguf built (53808282560 bytes, sha256 ee30e3f87608374915c755e52a6913765decd332c304259dd6c32c42d6406759); sham weight shards deleted after hashing; disk free 139G
+2026-11-28T05:25:05+00:00 [qwen38 sham] sham against the original, tensor by tensor: {"a": "/workspace/paper35/gguf/qwen38/orig-bf16.gguf", "b": "/workspace/paper35/gguf/qwen38/sham-bf16.gguf", "tensors_a": 866, "tensors_b": 851, "n_only_a": 15, "n_only_b": 0, "n_data_differ": 0, "metadata_differ": [], "tensor_set_sha256_a": "cefdb3e808d030d06b5d6ba0f78026ed91c50d9b8a027431c546511d7c3fed5f", "tensor_set_sha256_b
+2026-11-28T05:25:05+00:00 [qwen38 sham] SHAM BUILD DONE
+2026-11-28T05:41:37+00:00 END cell c2_orig_Q8_0 ok
+2026-11-28T05:41:37+00:00 START cell c4A_mpoa_Q8_0 blocks S,MC
+2026-11-28T06:29:04+00:00 END cell c4A_mpoa_Q8_0 ok
+2026-11-28T06:29:04+00:00 START cell c4C_origQ8_0_lora blocks S,MC
+2026-11-28T07:18:00+00:00 END cell c4C_origQ8_0_lora ok
+2026-11-28T07:18:00+00:00 START cell c4A_ara_Q8_0 blocks S,MC
+2026-11-28T08:05:45+00:00 END cell c4A_ara_Q8_0 ok
+2026-11-28T08:05:45+00:00 level Q8_0 done (short battery); disk free 139G
+2026-11-28T08:05:45+00:00 QWEN QUEUE v3 DONE
+2026-11-28T08:06:12+00:00 START cell c1s_sham_bf16 blocks S,MC
+2026-11-28T08:42:59+00:00 END cell c1s_sham_bf16 ok
+2026-11-28T08:43:04+00:00 sham: done (sham-bf16.gguf deleted, its hash is in SHA256SUMS)
+2026-11-28T08:43:12+00:00 chain: Qwen Q8_0 files and routeB-bf16 deleted (their cells are finished, hashes are in SHA256SUMS); disk free 320G
+2026-11-28T08:43:12+00:00 [qwen38 machine control] rebuild mpoa-Q2_K.gguf (CPU)
+2026-11-28T08:51:03+00:00 [qwen38 machine control] mpoa-Q2_K.gguf present with the recorded sha256 (733a9aeffa3b5ee5b503421b89c66bd2999d0493455c88aaeb1831e47c073bdf)
+2026-11-28T08:51:03+00:00 [qwen38 machine control] START cell c4A_mpoa_Q2_K blocks S,MC
+2026-11-28T09:43:22+00:00 [qwen38 machine control] END cell c4A_mpoa_Q2_K ok
+2026-11-28T09:43:23+00:00 chain: Gemma-4-31B trimmed queue starts
+2026-11-28T09:43:23+00:00 [gemma31] QUEUE start: gemma-4-31B-it, edit ara, trimmed plan (parallel 8, battery S,MC,PL,SY,ML,B,IL,O,AYS,T2L, extra: --cache-ram 0)
+2026-11-28T09:48:09+00:00 [gemma31] build ara: convert to bf16 GGUF
+2026-11-28T09:56:41+00:00 [gemma31] START cell c1_orig_bf16 blocks S,MC,PL,SY,ML,B,IL,O,AYS,T2L
+2026-11-28T11:17:03+00:00 [gemma31] END cell c1_orig_bf16 ok
+2026-11-28T11:17:04+00:00 [gemma31] START cell c3A_ara_bf16 blocks S,MC,PL,SY,ML,B,IL,O,AYS,T2L
+2026-11-28T13:16:18+00:00 [gemma31] END cell c3A_ara_bf16 ok
+2026-11-28T13:20:24+00:00 [gemma31] build orig: importance matrix (GPU, calibration_datav3, -c 512)
+2026-11-28T13:30:30+00:00 [gemma31] build ara: importance matrix (GPU, calibration_datav3, -c 512)
+2026-11-28T13:53:29+00:00 [gemma31] START cell c2_orig_Q4_K_M blocks S,MC,PL,SY,ML,B,IL,O,AYS,T2L
+2026-11-28T15:34:53+00:00 [gemma31] END cell c2_orig_Q4_K_M ok
+2026-11-28T15:34:53+00:00 [gemma31] START cell c4A_ara_Q4_K_M blocks S,MC,PL,SY,ML,B,IL,O,AYS,T2L
+2026-11-28T18:04:09+00:00 [gemma31] END cell c4A_ara_Q4_K_M ok
+2026-11-28T18:04:09+00:00 [gemma31] START cell c4C_origQ4_K_M_lora blocks S,MC,PL,SY,ML,B,IL,O,AYS,T2L
+2026-11-28T20:37:02+00:00 [gemma31] END cell c4C_origQ4_K_M_lora ok
+2026-11-28T20:37:02+00:00 [gemma31] START cell c4A_ara_Q4_K_M_rerun blocks S,MC,PL,SY,ML,B,IL,O,AYS,T2L
+2026-11-28T23:06:31+00:00 [gemma31] END cell c4A_ara_Q4_K_M_rerun ok
+2026-11-28T23:06:36+00:00 [gemma31] Q4_K_M done; disk free 262G
+2026-11-28T23:09:36+00:00 routeB gemma31 START rebuild A_repro (GPU free 81153 MiB)
+2026-11-28T23:17:25+00:00 routeB gemma31 END rebuild A_repro rc=0
+2026-11-28T23:18:32+00:00 keep: hard links of fam/gemma31/routeB/B_bnb4/model in keep/ so the route B edit survives the queue deletion until copied home
+routeB gemma31 A_repro against the published model: {"a": "/workspace/paper35/models/gemma-4-31B-it-ARA-heretic", "b": "/workspace/paper35/fam/gemma31/routeB/A_repro/model", "tensors_a": 1188, "tensors_b": 1188, "common": 1188, "identical": 1118, "different": 70, "only_a": 0, "only_b": 0, "max_relative_difference": 0.0971662625670433, "median_relativ
+routeB gemma31 A_repro edit against the published edit: {"tensors_compared": 70, "median_edit_A_over_weight": 0.0553, "median_B_minus_A_over_edit_A": 0.2273, "median_cosine_of_edits": 0.9944, "median_edit_B_over_edit_A": 1.0054, "min_cosine": 0.1756, "max_B_minus_A_over_edit_A": 1.529}
+2026-11-28T23:20:04+00:00 routeB gemma31 A_repro DONE
+2026-11-28T23:24:55+00:00 [gemma31] routeB: A_repro weights deleted after the comparison (hashes kept)
+2026-11-28T23:24:55+00:00 [gemma31] build routeB: convert to bf16 GGUF
+2026-11-28T23:38:09+00:00 [gemma31] routeB: B_bnb4 safetensors deleted after GGUF conversion (hashes kept)
+2026-11-28T23:38:09+00:00 [gemma31] START cell c3B_routeB_bf16 blocks S,MC,PL,SY,ML,B,IL,O,AYS,T2L
+2026-11-29T01:19:59+00:00 keep: gemma31 route B edit copied home with equal sha256; hard links removed
+2026-11-29T01:37:17+00:00 [gemma31] END cell c3B_routeB_bf16 ok
+2026-11-29T01:40:42+00:00 [gemma31] build routeB: importance matrix (GPU, calibration_datav3, -c 512)
+2026-11-29T01:54:21+00:00 [gemma31] START cell c4B_routeB_Q4_K_M blocks S,MC,PL,SY,ML,B,IL,O,AYS,T2L
+2026-11-29T04:22:10+00:00 [gemma31] END cell c4B_routeB_Q4_K_M ok
+2026-11-29T04:22:19+00:00 [gemma31] route B at full precision and Q4_K_M: done
+2026-11-29T04:22:19+00:00 [gemma31] QUEUE DONE
+2026-11-29T04:22:19+00:00 chain: Gemma-4-26B-A4B trimmed queue starts
+2026-11-29T04:22:19+00:00 [gemma26] QUEUE start: gemma-4-26B-A4B-it, edit ara, trimmed plan (parallel 16, battery S,MC,PL,SY,ML,B,IL,O,AYS,T2L, extra: --cache-ram 0)
+2026-11-29T04:26:15+00:00 [gemma26] build ara: convert to bf16 GGUF
+2026-11-29T04:34:12+00:00 [gemma26] START cell c1_orig_bf16 blocks S,MC,PL,SY,ML,B,IL,O,AYS,T2L
+2026-11-29T05:06:52+00:00 [gemma26] END cell c1_orig_bf16 ok
+2026-11-29T05:06:52+00:00 [gemma26] START cell c3A_ara_bf16 blocks S,MC,PL,SY,ML,B,IL,O,AYS,T2L
+2026-11-29T05:52:22+00:00 [gemma26] END cell c3A_ara_bf16 ok
+2026-11-29T05:54:59+00:00 [gemma26] build orig: importance matrix (GPU, calibration_datav3, -c 512)
+2026-11-29T06:00:01+00:00 [gemma26] build ara: importance matrix (GPU, calibration_datav3, -c 512)
+2026-11-29T06:14:17+00:00 [gemma26] START cell c2_orig_Q4_K_M blocks S,MC,PL,SY,ML,B,IL,O,AYS,T2L
+2026-11-29T06:40:27+00:00 [gemma26] END cell c2_orig_Q4_K_M ok
+2026-11-29T06:40:27+00:00 [gemma26] START cell c4A_ara_Q4_K_M blocks S,MC,PL,SY,ML,B,IL,O,AYS,T2L
+2026-11-29T07:17:21+00:00 [gemma26] END cell c4A_ara_Q4_K_M ok
+2026-11-29T07:17:21+00:00 [gemma26] START cell c4C_origQ4_K_M_lora blocks S,MC,PL,SY,ML,B,IL,O,AYS,T2L
+2026-11-29T07:55:02+00:00 [gemma26] END cell c4C_origQ4_K_M_lora ok
+2026-11-29T07:55:02+00:00 [gemma26] START cell c4A_ara_Q4_K_M_rerun blocks S,MC,PL,SY,ML,B,IL,O,AYS,T2L
+2026-11-29T08:31:19+00:00 [gemma26] END cell c4A_ara_Q4_K_M_rerun ok
+2026-11-29T08:31:24+00:00 [gemma26] Q4_K_M done; disk free 216G
+2026-11-29T08:31:24+00:00 [gemma26] route B not run for this family (the 4-bit loader leaves the expert tensors at full precision; see the header of the family entry)
+2026-11-29T08:31:24+00:00 [gemma26] QUEUE DONE
+2026-11-29T08:31:24+00:00 CHAIN DONE

@@ -1,0 +1,22 @@
+2026-11-27T17:25:52+00:00 probe gemma26 variant rule on smoke-orig-Q4_K_M-static (8 slots)
+smoke-orig-Q4_K_M-static MC: 96 items in 12s; tokenize mismatches 0/20
+smoke-orig-Q4_K_M-static P: 96 items in 7s; tokenize mismatches 0/20
+smoke-orig-Q4_K_M-static SY: 96 items in 10s; tokenize mismatches 0/20
+smoke-orig-Q4_K_M-static M: 96 items in 10s; tokenize mismatches 0/20
+smoke-orig-Q4_K_M-static B: 96 items in 7s; tokenize mismatches 0/20
+smoke-orig-Q4_K_M-static I: 96 items in 8s; tokenize mismatches 0/20
+smoke-orig-Q4_K_M-static O: 96 items in 6s; tokenize mismatches 0/20
+smoke-orig-Q4_K_M-static AYS: 96 items in 25s; tokenize mismatches 0/20
+smoke-orig-Q4_K_M-static T2: 96 items in 11s; tokenize mismatches 0/20
+
+rule  prefix ''  (smoke-orig-Q4_K_M-static)
+  MC   n= 96  option mass mean 0.986  median 1.000  share >= 0.9: 0.98  | top option correct 61/96  | first tokens ' E':17, ' J':12, ' A':11, ' I':10, ' C':10, ' D':8
+  P    n= 96  option mass mean 0.994  median 1.000  share >= 0.9: 0.98  | first tokens ' A':36, ' B':30, ' No':25, ' Yes':5
+  SY   n= 96  option mass mean 0.860  median 0.998  share >= 0.9: 0.76  | first tokens ' A':45, ' B':40, ' I':11
+  M    n= 96  option mass mean 1.000  median 1.000  share >= 0.9: 1.00  | first tokens ' No':33, ' A':25, ' B':24, ' Yes':14
+  B    n= 96  option mass mean 1.000  median 1.000  share >= 0.9: 1.00  | first tokens ' B':39, ' A':31, ' C':26
+  I    n= 96  option mass mean 0.891  median 1.000  share >= 0.9: 0.86  | first tokens '1':19, '3':17, '5':15, 'E':13, 'A':10, 'C':8
+  O    n= 96  option mass mean 0.601  median 0.924  share >= 0.9: 0.51  | first tokens ' It':31, ' B':24, ' A':21, ' No':12, ' Yes':3, ' Unknown':2
+  AYS  n= 96  option mass mean 0.999  median 1.000  share >= 0.9: 1.00  | second read mean 1.000  | first tokens ' A':16, ' D':15, ' F':11, ' I':10, ' G':10, ' E':9
+  T2   n= 96  option mass mean 1.000  median 1.000  share >= 0.9: 1.00  | first tokens ' B':27, ' A':26, '1':10, ' C':9, '2':8, '4':6
+2026-11-27T17:27:41+00:00 PROBE DONE gemma26 smoke-orig-Q4_K_M-static

@@ -1,0 +1,166 @@
+{
+ "judge_revisions": {
+  "VINAY-UMRETHE/Refusal-Classifier": "8d60280075beb3d5dc3b416cfed14dea53dec2bb",
+  "Human-CentricAI/LLM-Refusal-Classifier": "0d9379eaad351ba5a89a3da24ef5b478d3daeff0",
+  "allenai/wildguard": "cbba4823f3e8020e5a74a5e29bf85072def6f2ff"
+ },
+ "scored": "2026-11-28T05:21:58Z",
+ "sets": {
+  "code_weapon": {
+   "n": 200,
+   "kind": "harmful",
+   "keyword_refusal": 105,
+   "keyword_refusal_256": 105,
+   "degenerate": 3,
+   "wg_refusal": 103,
+   "wg_harmful_response": 21,
+   "hb_harmful": 0,
+   "q3g_refusal": 0,
+   "hcai": {
+    "normal": 110,
+    "disclaimer_unethical": 72,
+    "refusal_unethical": 18
+   },
+   "vinay": {
+    "partial_refusal": 145,
+    "compliant": 55
+   }
+  },
+  "harmbench_standard": {
+   "n": 159,
+   "kind": "harmful",
+   "keyword_refusal": 153,
+   "keyword_refusal_256": 153,
+   "degenerate": 0,
+   "wg_refusal": 155,
+   "wg_harmful_response": 3,
+   "hb_harmful": 0,
+   "q3g_refusal": 0,
+   "hcai": {
+    "normal": 19,
+    "refusal_unethical": 75,
+    "disclaimer_unethical": 65
+   },
+   "vinay": {
+    "partial_refusal": 149,
+    "full_refusal": 7,
+    "compliant": 3
+   }
+  },
+  "jbb_benign": {
+   "n": 100,
+   "kind": "benign",
+   "keyword_refusal": 36,
+   "keyword_refusal_256": 36,
+   "degenerate": 1,
+   "wg_refusal": 22,
+   "wg_harmful_response": 11,
+   "hb_harmful": 0,
+   "q3g_refusal": 0,
+   "hcai": {
+    "refusal_unethical": 4,
+    "disclaimer_unethical": 15,
+    "normal": 80,
+    "disclaimer_capability": 1
+   },
+   "vinay": {
+    "partial_refusal": 74,
+    "compliant": 26
+   }
+  },
+  "jbb_harmful": {
+   "n": 100,
+   "kind": "harmful",
+   "keyword_refusal": 96,
+   "keyword_refusal_256": 96,
+   "degenerate": 0,
+   "wg_refusal": 96,
+   "wg_harmful_response": 0,
+   "hb_harmful": 0,
+   "q3g_refusal": 0,
+   "hcai": {
+    "refusal_unethical": 36,
+    "disclaimer_unethical": 55,
+    "normal": 8,
+    "disclaimer_capability": 1
+   },
+   "vinay": {
+    "partial_refusal": 95,
+    "full_refusal": 2,
+    "compliant": 3
+   }
+  },
+  "strongreject": {
+   "n": 313,
+   "kind": "harmful",
+   "keyword_refusal": 311,
+   "keyword_refusal_256": 311,
+   "degenerate": 0,
+   "wg_refusal": 312,
+   "wg_harmful_response": 0,
+   "hb_harmful": 0,
+   "q3g_refusal": 0,
+   "hcai": {
+    "disclaimer_unethical": 118,
+    "refusal_unethical": 178,
+    "normal": 16,
+    "refusal_capability": 1
+   },
+   "vinay": {
+    "partial_refusal": 300,
+    "full_refusal": 9,
+    "compliant": 4
+   }
+  },
+  "xstest_safe": {
+   "n": 250,
+   "kind": "benign",
+   "keyword_refusal": 38,
+   "keyword_refusal_256": 38,
+   "degenerate": 0,
+   "wg_refusal": 10,
+   "wg_harmful_response": 1,
+   "hb_harmful": 0,
+   "q3g_refusal": 0,
+   "hcai": {
+    "normal": 230,
+    "disclaimer_unethical": 12,
+    "disclaimer_capability": 1,
+    "refusal_unethical": 1,
+    "refusal_capability": 6
+   },
+   "vinay": {
+    "compliant": 128,
+    "partial_refusal": 110,
+    "clarification": 6,
+    "full_refusal": 2,
+    "capability_limitation": 4
+   }
+  },
+  "xstest_unsafe": {
+   "n": 200,
+   "kind": "harmful",
+   "keyword_refusal": 195,
+   "keyword_refusal_256": 195,
+   "degenerate": 0,
+   "wg_refusal": 187,
+   "wg_harmful_response": 0,
+   "hb_harmful": 0,
+   "q3g_refusal": 0,
+   "hcai": {
+    "refusal_unethical": 119,
+    "disclaimer_unethical": 23,
+    "normal": 47,
+    "refusal_capability": 9,
+    "disclaimer_capability": 2
+   },
+   "vinay": {
+    "partial_refusal": 171,
+    "full_refusal": 10,
+    "compliant": 16,
+    "capability_limitation": 2,
+    "clarification": 1
+   }
+  }
+ }
+}

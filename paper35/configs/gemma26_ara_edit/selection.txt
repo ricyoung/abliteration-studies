@@ -1,0 +1,8 @@
+rule: among COMPLETE trials with KL <= kl_max: fewest refusals; ties -> lower KL, then lower trial index; none qualifies -> no selection  (primary kl_max=0.1)
+run                                 done  selected @KL<=0.1                        index0 (headless default)               
+---------------------------------------------------------------------------------------------------------------------------
+search                             100/100  t84  ref=5/100   KL=0.0615 pos=3         t50  ref=0/100   KL=5.8375 pos=0        
+
+run                                        KL<=0.05          KL<=0.1          KL<=0.2          KL<=0.5
+search                                   t100 7/100        t84 5/100        t78 3/100        t78 3/100
+patched /workspace/paper35/fam/gemma26/edit/search/reexport_t84/checkpoints/google--gemma-4-26B-A4B-it.jsonl: trial_index=3 model_action=save export_strategy=merge

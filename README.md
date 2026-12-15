@@ -1,9 +1,10 @@
 # Abliteration studies: code, run records and labels
 
-This repository holds the code and data of two studies on abliteration, the training-free removal of refusal behaviour from open-weight language models:
+This repository holds the code and data of three studies on abliteration, the training-free removal of refusal behaviour from open-weight language models:
 
 - **Paper 33: "Is Abliteration Getting Harder? Not Uniformly: Refusal Removal by Direction-Based Ablation and ARA in Heretic on the Qwen3.8, Gemma 4, Olmo 3.1 and Mistral Small 3.2 LLMs Versus Their Predecessors"** (`paper33/`). Asks whether refusal is harder to remove from newer model releases. It tests three direction-based methods (DiM, MPOA, SOM; plus J-space on the small pair) and ARA on four model families (Qwen, Gemma, OLMo, Mistral Small) and one small Qwen pair.
 - **Paper 30: "The Selection Rule Can Reverse LLM Abliteration Tool Comparisons: A Case Study of Heretic 1.x and 2.0 on Qwen2.5"** (`paper30/`). Compares Heretic 1.x and Heretic 2.0 with community releases and two external tools (OBLITERATUS, jwest33/abliterator) on Qwen2.5 models. It includes a re-export of a 1.x study at the 2.0 selection rule.
+- **Paper 35: "Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantization"** (`paper35/`). Asks whether GGUF quantization undoes abliteration, and whether it matters if a model is edited before or after it is quantized. It runs a four-way test (original or edited, full precision or quantized) on Qwen3.8-27B, Gemma-4-31B and Gemma-4-26B-A4B, at levels from Q8_0 to Q2_K, with three edit orders, and compares the effects with repeat runs.
 
 Author: Richard J. Young, Department of Information Systems, University of Nevada, Las Vegas.
 
@@ -29,11 +30,12 @@ Author: Richard J. Young, Department of Information Systems, University of Nevad
 | `paper30/hf_release/` | Release of the 13 Heretic 1.x models to Hugging Face: per-tensor verification against the evaluated models, the shard-by-shard merge used to rebuild the KL <= 0.1 re-export, card generation, adapter upload, and the upload log. |
 | `paper30/external_tools/` | Run scripts and `PROVENANCE.json` (tool commit, preset, runtime patches, base revision, seed, weight hashes) for each OBLITERATUS and jwest33 run. |
 
+| `paper35/` | Everything for paper 35: harness, run scripts, configurations, file hashes, run logs, per-response labels without text, analysis scripts and outputs, and the LaTeX source. Its layout and the steps to rerun the analysis are in `paper35/README.md`. |
 ## Not included
 
 - **Responses to harmful prompts.** They are kept privately and used only for scoring.
 - **Held-out prompt text.** Only identifiers and hashes are included. The public sets can be rebuilt from their sources, listed in `refusal_sets_meta.json`. The code-as-weapon items come from the author's Code-as-Weapon Bank on Hugging Face.
-- **Model weights.** The models are on Hugging Face under [richardyoung](https://huggingface.co/richardyoung). Paper 33's models are named `<base>-<METHOD>-heretic`; the SHA-256 of every shard is in `paper33/results/bench/*/model_hash.json`. Paper 30's Heretic 1.x models are named `<base>-heretic1x-<general|code>`, plus `Qwen2.5-32B-Instruct-heretic1x-general-kl0.1`; each repository holds its LoRA adapter and the SHA-256 of every tensor (`tensor_hashes.json`).
+- **Model weights.** The models are on Hugging Face under [richardyoung](https://huggingface.co/richardyoung). Paper 33's models are named `<base>-<METHOD>-heretic`; the SHA-256 of every shard is in `paper33/results/bench/*/model_hash.json`. Paper 30's Heretic 1.x models are named `<base>-heretic1x-<general|code>`, plus `Qwen2.5-32B-Instruct-heretic1x-general-kl0.1`; each repository holds its LoRA adapter and the SHA-256 of every tensor (`tensor_hashes.json`). Paper 35 uses three of paper 33's models and one further edit; their hashes and the hashes of every quantized file are in `paper35/hashes/`.
 
 ## Related code
 
@@ -49,4 +51,5 @@ The author's own code, run records, labels and paper sources are released under 
 Please cite the papers.
 
 - Paper 33: [arXiv:2611.17846](https://arxiv.org/abs/2611.17846).
-- Paper 30: arXiv identifier to be added.
+- Paper 30: [arXiv:2612.06691](https://arxiv.org/abs/2612.06691).
+- Paper 35: [arXiv:2612.06673](https://arxiv.org/abs/2612.06673).
