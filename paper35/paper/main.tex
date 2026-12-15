@@ -1,0 +1,75 @@
+\documentclass{article}
+
+\usepackage{PRIMEarxiv}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+\usepackage{url}
+\def\UrlBreaks{\do\/\do-}
+
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{float}
+\graphicspath{{figures/}}
+
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{adjustbox}
+\usepackage{longtable}
+\usepackage{placeins}
+
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue, citecolor=blue, urlcolor=blue}
+
+\raggedbottom
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+
+\pagestyle{fancy}
+\thispagestyle{empty}
+\rhead{\textit{ }}
+\fancyhead[LO]{Shall I Uncensor Thee Now or Later?}
+
+\title{Shall I Uncensor Thee Now or Later?\\ A Tale of Abliteration and Quantization}
+
+\author{
+  Richard J. Young \\
+  University of Nevada Las Vegas \\
+  Department of Information Systems \\
+  Las Vegas, NV, USA \\
+  \texttt{ryoung@unlv.edu} \\
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\input{sections/01_abstract}
+\end{abstract}
+
+\keywords{Abliteration \and Refusal Removal \and Quantization \and GGUF \and LoRA Adapters \and LLM Safety \and Model Editing \and Evaluation Noise}
+
+\input{sections/02_introduction}
+\input{sections/03_related_work}
+\input{sections/04_methods}
+\input{sections/05_results}
+\input{sections/06_discussion}
+\input{sections/07_limitations}
+\input{sections/08_conclusion}
+\FloatBarrier
+\input{sections/09_statements}
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+
+\clearpage
+\appendix
+\input{sections/10_appendix}
+
+\end{document}

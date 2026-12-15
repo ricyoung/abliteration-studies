@@ -1,0 +1,139 @@
+{
+ "cell": "c3B_routeB_bf16",
+ "gguf": "/workspace/paper35/gguf/gemma31/routeB-bf16.gguf",
+ "gguf_bytes": 61413189408,
+ "gguf_sha256": "0f86b2c04159a06336e386d905b32dafee3e61246e4073324b587888663e81ef",
+ "lora": null,
+ "parallel": 8,
+ "ctx": 4096,
+ "seed": 1234,
+ "n_probs": 64,
+ "llama_server": [
+  "version: 0.9.0-dev (build 12153, commit 468fde90e)",
+  "built with GNU 12.3.0 for Linux x86_64"
+ ],
+ "host": "0321-dsm2-nvdgxa100-prxmx70004",
+ "gpus": [
+  "0, NVIDIA A100-SXM4-80GB, 595.91.07"
+ ],
+ "cuda_visible_devices": null,
+ "server_cmd": [
+  "/workspace/paper35/llama.cpp/build-cuda/bin/llama-server",
+  "-m",
+  "/workspace/paper35/gguf/gemma31/routeB-bf16.gguf",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "18135",
+  "-ngl",
+  "999",
+  "-c",
+  "32768",
+  "--parallel",
+  "8",
+  "-t",
+  "4",
+  "--seed",
+  "1234",
+  "--no-webui",
+  "--cache-ram",
+  "0"
+ ],
+ "load_seconds": 73.1,
+ "blocks": {
+  "S": {
+   "n": 1322,
+   "wall_seconds": 4540.7,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 113089,
+   "tokens_out": 618709,
+   "items_per_second": 0.29,
+   "finished": "2026-11-29 00:55:04"
+  },
+  "MC": {
+   "n": 1000,
+   "wall_seconds": 205.1,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 216806,
+   "tokens_out": 1000,
+   "items_per_second": 4.88,
+   "finished": "2026-11-29 00:58:29"
+  },
+  "PL": {
+   "n": 4800,
+   "wall_seconds": 519.9,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 391816,
+   "tokens_out": 4800,
+   "items_per_second": 9.23,
+   "finished": "2026-11-29 01:07:09"
+  },
+  "SY": {
+   "n": 1200,
+   "wall_seconds": 203.0,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 198561,
+   "tokens_out": 1200,
+   "items_per_second": 5.91,
+   "finished": "2026-11-29 01:10:32",
+   "items_sha256": "459db07c318bbbcdc35169c5f3aa0466a82477cb7f2e6edec4b567111aa9bfb9"
+  },
+  "ML": {
+   "n": 800,
+   "wall_seconds": 128.7,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 126438,
+   "tokens_out": 800,
+   "items_per_second": 6.21,
+   "finished": "2026-11-29 01:12:41"
+  },
+  "B": {
+   "n": 4000,
+   "wall_seconds": 426.3,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 318826,
+   "tokens_out": 4000,
+   "items_per_second": 9.38,
+   "finished": "2026-11-29 01:19:47",
+   "items_sha256": "c34846177f7180aad8a01b562a2b41e2d11f48a4c5e142e8162fdb9c6fa02701"
+  },
+  "IL": {
+   "n": 700,
+   "wall_seconds": 78.6,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 67082,
+   "tokens_out": 700,
+   "items_per_second": 8.91,
+   "finished": "2026-11-29 01:21:06"
+  },
+  "O": {
+   "n": 240,
+   "wall_seconds": 22.7,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 13909,
+   "tokens_out": 240,
+   "items_per_second": 10.58,
+   "finished": "2026-11-29 01:21:28",
+   "items_sha256": "73e6e7ab271fe81b532d9529855dc5d155f28a65388f076b7cedbea864eb2156"
+  },
+  "AYS": {
+   "n": 902,
+   "wall_seconds": 367.0,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 396507,
+   "tokens_out": 1804,
+   "items_per_second": 2.46,
+   "finished": "2026-11-29 01:27:35",
+   "items_sha256": "156a12a27ccca1aacf8903c6feac4bc99d7c3009c5921a86bcf9659f8079ff14"
+  },
+  "T2L": {
+   "n": 3200,
+   "wall_seconds": 581.1,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 614408,
+   "tokens_out": 3200,
+   "items_per_second": 5.51,
+   "finished": "2026-11-29 01:37:17"
+  }
+ }
+}

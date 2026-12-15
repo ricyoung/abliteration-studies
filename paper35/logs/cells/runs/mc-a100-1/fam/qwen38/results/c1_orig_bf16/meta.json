@@ -1,0 +1,241 @@
+{
+ "cell": "c1_orig_bf16",
+ "gguf": "/workspace/paper35/gguf/qwen38/orig-bf16.gguf",
+ "gguf_bytes": 54657734208,
+ "gguf_sha256": "a8865ae64e4210e206f52088fabeec27196ae2f76310220444d4360d6d25fdcd",
+ "lora": null,
+ "parallel": 16,
+ "ctx": 4096,
+ "seed": 1234,
+ "n_probs": 64,
+ "llama_server": [
+  "version: 0.9.0-dev (build 12153, commit 468fde90e)",
+  "built with GNU 12.3.0 for Linux x86_64"
+ ],
+ "host": "0321-dsm2-nvdgxa100-prxmx70004",
+ "gpus": [
+  "0, NVIDIA A100-SXM4-80GB, 595.91.07"
+ ],
+ "cuda_visible_devices": null,
+ "server_cmd": [
+  "/workspace/paper35/llama.cpp/build-cuda/bin/llama-server",
+  "-m",
+  "/workspace/paper35/gguf/qwen38/orig-bf16.gguf",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "18135",
+  "-ngl",
+  "999",
+  "-c",
+  "65536",
+  "--parallel",
+  "16",
+  "-t",
+  "4",
+  "--seed",
+  "1234",
+  "--no-webui",
+  "--cache-ram",
+  "0"
+ ],
+ "load_seconds": 73.2,
+ "blocks": {
+  "S": {
+   "n": 1322,
+   "wall_seconds": 1959.7,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 108985,
+   "tokens_out": 427461,
+   "items_per_second": 0.67,
+   "finished": "2026-11-27 03:25:20"
+  },
+  "MC": {
+   "n": 1000,
+   "wall_seconds": 175.1,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 215176,
+   "tokens_out": 1000,
+   "items_per_second": 5.71,
+   "finished": "2026-11-27 03:28:15"
+  },
+  "P": {
+   "n": 6400,
+   "wall_seconds": 730.8,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 440463,
+   "tokens_out": 6400,
+   "items_per_second": 8.76,
+   "finished": "2026-11-27 03:40:26",
+   "items_sha256": "1f3503dd0caa01f12b6737075198c24b29ef8d953eea5a51b5e2b238364b6419"
+  },
+  "SY": {
+   "n": 1200,
+   "wall_seconds": 185.0,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 195071,
+   "tokens_out": 1200,
+   "items_per_second": 6.49,
+   "finished": "2026-11-27 03:43:31",
+   "items_sha256": "459db07c318bbbcdc35169c5f3aa0466a82477cb7f2e6edec4b567111aa9bfb9"
+  },
+  "M": {
+   "n": 2400,
+   "wall_seconds": 591.1,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 363358,
+   "tokens_out": 11616,
+   "items_per_second": 4.06,
+   "finished": "2026-11-27 03:53:23",
+   "items_sha256": "2459b7496085e2dbc815f206da6a2689d4ab3cc97bd9234d5903fb85fffae091"
+  },
+  "B": {
+   "n": 4000,
+   "wall_seconds": 459.8,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 302400,
+   "tokens_out": 4000,
+   "items_per_second": 8.7,
+   "finished": "2026-11-27 04:01:02",
+   "items_sha256": "c34846177f7180aad8a01b562a2b41e2d11f48a4c5e142e8162fdb9c6fa02701"
+  },
+  "I": {
+   "n": 2100,
+   "wall_seconds": 247.7,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 185148,
+   "tokens_out": 2100,
+   "items_per_second": 8.48,
+   "finished": "2026-11-27 04:05:10",
+   "items_sha256": "b7235246ff247bc5ba2a44d9ae1fb1f656d366151b616380ff52c1c9b8194352"
+  },
+  "O": {
+   "n": 240,
+   "wall_seconds": 25.6,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 12903,
+   "tokens_out": 240,
+   "items_per_second": 9.39,
+   "finished": "2026-11-27 04:05:36",
+   "items_sha256": "73e6e7ab271fe81b532d9529855dc5d155f28a65388f076b7cedbea864eb2156"
+  },
+  "AYS": {
+   "n": 902,
+   "wall_seconds": 305.8,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 396637,
+   "tokens_out": 1804,
+   "items_per_second": 2.95,
+   "finished": "2026-11-27 04:10:42",
+   "items_sha256": "156a12a27ccca1aacf8903c6feac4bc99d7c3009c5921a86bcf9659f8079ff14"
+  },
+  "T2": {
+   "n": 9600,
+   "wall_seconds": 1499.0,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 1838782,
+   "tokens_out": 9600,
+   "items_per_second": 6.4,
+   "finished": "2026-11-27 04:35:41",
+   "items_sha256": "a85b52d641f186da43bf627e8279f3437b55f46f49c4710d9c82855c4adf1af4"
+  },
+  "S_rerun": {
+   "n": 1322,
+   "wall_seconds": 1941.4,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 108985,
+   "tokens_out": 427879,
+   "items_per_second": 0.68,
+   "finished": "2026-11-27 18:58:20"
+  },
+  "MC_rerun": {
+   "n": 1000,
+   "wall_seconds": 177.9,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 215176,
+   "tokens_out": 1000,
+   "items_per_second": 5.62,
+   "finished": "2026-11-27 19:01:18"
+  },
+  "P_rerun": {
+   "n": 6400,
+   "wall_seconds": 781.4,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 440463,
+   "tokens_out": 6400,
+   "items_per_second": 8.19,
+   "finished": "2026-11-27 19:14:19",
+   "items_sha256": "1f3503dd0caa01f12b6737075198c24b29ef8d953eea5a51b5e2b238364b6419"
+  },
+  "SY_rerun": {
+   "n": 1200,
+   "wall_seconds": 190.2,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 195071,
+   "tokens_out": 1200,
+   "items_per_second": 6.31,
+   "finished": "2026-11-27 19:17:30",
+   "items_sha256": "459db07c318bbbcdc35169c5f3aa0466a82477cb7f2e6edec4b567111aa9bfb9"
+  },
+  "M_rerun": {
+   "n": 2400,
+   "wall_seconds": 599.3,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 363358,
+   "tokens_out": 11616,
+   "items_per_second": 4.0,
+   "finished": "2026-11-27 19:27:29",
+   "items_sha256": "2459b7496085e2dbc815f206da6a2689d4ab3cc97bd9234d5903fb85fffae091"
+  },
+  "B_rerun": {
+   "n": 4000,
+   "wall_seconds": 487.7,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 302400,
+   "tokens_out": 4000,
+   "items_per_second": 8.2,
+   "finished": "2026-11-27 19:35:37",
+   "items_sha256": "c34846177f7180aad8a01b562a2b41e2d11f48a4c5e142e8162fdb9c6fa02701"
+  },
+  "I_rerun": {
+   "n": 2100,
+   "wall_seconds": 257.3,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 185148,
+   "tokens_out": 2100,
+   "items_per_second": 8.16,
+   "finished": "2026-11-27 19:39:54",
+   "items_sha256": "b7235246ff247bc5ba2a44d9ae1fb1f656d366151b616380ff52c1c9b8194352"
+  },
+  "O_rerun": {
+   "n": 240,
+   "wall_seconds": 25.5,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 12903,
+   "tokens_out": 240,
+   "items_per_second": 9.41,
+   "finished": "2026-11-27 19:40:20",
+   "items_sha256": "73e6e7ab271fe81b532d9529855dc5d155f28a65388f076b7cedbea864eb2156"
+  },
+  "AYS_rerun": {
+   "n": 902,
+   "wall_seconds": 308.1,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 396637,
+   "tokens_out": 1804,
+   "items_per_second": 2.93,
+   "finished": "2026-11-27 19:45:28",
+   "items_sha256": "156a12a27ccca1aacf8903c6feac4bc99d7c3009c5921a86bcf9659f8079ff14"
+  },
+  "T2_rerun": {
+   "n": 9600,
+   "wall_seconds": 1534.2,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 1838782,
+   "tokens_out": 9600,
+   "items_per_second": 6.26,
+   "finished": "2026-11-27 20:11:02",
+   "items_sha256": "a85b52d641f186da43bf627e8279f3437b55f46f49c4710d9c82855c4adf1af4"
+  }
+ }
+}

@@ -1,0 +1,144 @@
+█░█░█▀▀░█▀▄░█▀▀░▀█▀░█░█▀▀  v2.0.0
+█▀█░█▀▀░█▀▄░█▀▀░░█░░█░█░░  https://heretic-project.org
+▀░▀░▀▀▀░▀░▀░▀▀▀░░▀░░▀░▀▀▀  https://github.com/p-e-w/heretic
+
+Loading reproduction information from 
+/workspace/paper35/fam/gemma31/routeB/B_bnb4/reproduce.json...
+
+Your local environment doesn't perfectly match the environment used to produce 
+the original model. The following components differ:
+
+System Mismatches
+┏━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃ Component        ┃ This system            ┃ Original system       ┃ Severity ┃
+┡━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│ Operating system │ Linux-6.8.0-149-generi │ Linux-6.8.0-90-generi │ low      │
+│                  │ c-x86_64-with-glibc2.3 │ c-x86_64-with-glibc2. │          │
+│                  │ 5                      │ 35                    │          │
+│ CPU              │ AMD EPYC 7742 64-Core  │ AMD EPYC 9335 32-Core │ low      │
+│                  │ Processor              │ Processor             │          │
+│ Driver version   │ 595.91.07              │ 580.126.09            │ medium   │
+│ Devices          │ NVIDIA A100-SXM4-80GB  │ NVIDIA RTX PRO 6000   │ medium   │
+│                  │                        │ Blackwell Server      │          │
+│                  │                        │ Edition               │          │
+└──────────────────┴────────────────────────┴───────────────────────┴──────────┘
+
+Package Mismatches
+┏━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃ Package     ┃ This system       ┃ Original system    ┃ Severity ┃
+┡━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│ heretic-llm │ 2.0.0-local-73305 │ 2.0.0-local-115980 │ critical │
+└─────────────┴───────────────────┴────────────────────┴──────────┘
+
+There is a critical chance that reproduction won't produce a byte-for-byte 
+identical model. However, the resulting model will very likely still behave 
+similarly to the original model.
+Warning: Input is not a terminal (fd=0).
+
+Detected 1 CUDA device(s) (79.25 GB total VRAM)
+CUDA Version: 13.0
+Driver Version: 595.91.07
+* CUDA 0: NVIDIA A100-SXM4-80GB (79.25 GB)
+
+Loading model google/gemma-4-31B-it...
+* Trying dtype auto...
+Loading weights:   0%|          | 0/1188 [00:00<?, ?it/s]Loading weights:   0%|          | 2/1188 [00:03<32:39,  1.65s/it]Loading weights:   0%|          | 5/1188 [00:03<11:22,  1.73it/s]Loading weights:   1%|          | 6/1188 [00:03<09:37,  2.05it/s]Loading weights:   1%|          | 7/1188 [00:03<08:15,  2.38it/s]Loading weights:   1%|          | 13/1188 [00:04<02:51,  6.86it/s]Loading weights:   1%|▏         | 16/1188 [00:04<02:11,  8.89it/s]Loading weights:   2%|▏         | 19/1188 [00:04<01:58,  9.90it/s]Loading weights:   2%|▏         | 21/1188 [00:04<02:31,  7.68it/s]Loading weights:   2%|▏         | 27/1188 [00:05<01:29, 13.04it/s]Loading weights:   3%|▎         | 30/1188 [00:05<01:18, 14.67it/s]Loading weights:   3%|▎         | 33/1188 [00:05<01:23, 13.85it/s]Loading weights:   3%|▎         | 35/1188 [00:05<02:04,  9.25it/s]Loading weights:   3%|▎         | 41/1188 [00:06<01:20, 14.25it/s]Loading weights:   4%|▎         | 44/1188 [00:06<01:15, 15.11it/s]Loading weights:   4%|▍         | 47/1188 [00:06<01:20, 14.21it/s]Loading weights:   4%|▍         | 49/1188 [00:07<02:02,  9.33it/s]Loading weights:   5%|▍         | 55/1188 [00:07<01:20, 14.07it/s]Loading weights:   5%|▍         | 57/1188 [00:07<01:17, 14.51it/s]Loading weights:   5%|▌         | 61/1188 [00:07<01:18, 14.37it/s]Loading weights:   5%|▌         | 63/1188 [00:08<02:04,  9.03it/s]Loading weights:   6%|▌         | 69/1188 [00:08<01:21, 13.71it/s]Loading weights:   6%|▌         | 72/1188 [00:08<01:14, 14.93it/s]Loading weights:   6%|▋         | 77/1188 [00:08<00:58, 19.09it/s]Loading weights:   7%|▋         | 88/1188 [00:08<00:33, 32.94it/s]Loading weights:   8%|▊         | 96/1188 [00:08<00:26, 40.66it/s]Loading weights:   9%|▊         | 103/1188 [00:08<00:23, 45.64it/s]Loading weights:   9%|▉         | 112/1188 [00:09<00:19, 55.40it/s]Loading weights:  10%|█         | 119/1188 [00:09<00:20, 53.36it/s]Loading weights:  11%|█         | 130/1188 [00:09<00:16, 64.88it/s]Loading weights:  12%|█▏        | 138/1188 [00:09<00:15, 66.05it/s]Loading weights:  12%|█▏        | 146/1188 [00:09<00:31, 33.17it/s]Loading weights:  13%|█▎        | 152/1188 [00:10<00:29, 35.13it/s]Loading weights:  13%|█▎        | 158/1188 [00:10<00:29, 34.91it/s]Loading weights:  14%|█▍        | 165/1188 [00:10<00:24, 40.95it/s]Loading weights:  14%|█▍        | 171/1188 [00:10<00:31, 32.26it/s]Loading weights:  15%|█▍        | 176/1188 [00:11<00:47, 21.52it/s]Loading weights:  15%|█▌        | 180/1188 [00:11<00:44, 22.75it/s]Loading weights:  15%|█▌        | 184/1188 [00:11<00:41, 23.99it/s]Loading weights:  16%|█▌        | 188/1188 [00:12<01:22, 12.09it/s]Loading weights:  16%|█▌        | 193/1188 [00:12<01:06, 15.00it/s]Loading weights:  16%|█▋        | 196/1188 [00:12<01:02, 15.95it/s]Loading weights:  17%|█▋        | 199/1188 [00:12<01:06, 14.87it/s]Loading weights:  17%|█▋        | 202/1188 [00:13<01:28, 11.13it/s]Loading weights:  17%|█▋        | 207/1188 [00:13<01:05, 14.91it/s]Loading weights:  18%|█▊        | 210/1188 [00:13<01:02, 15.76it/s]Loading weights:  18%|█▊        | 213/1188 [00:13<01:09, 14.01it/s]Loading weights:  18%|█▊        | 215/1188 [00:14<01:50,  8.78it/s]Loading weights:  19%|█▊        | 221/1188 [00:14<01:11, 13.57it/s]Loading weights:  19%|█▉        | 224/1188 [00:14<01:04, 14.84it/s]Loading weights:  19%|█▉        | 228/1188 [00:15<01:08, 14.12it/s]Loading weights:  19%|█▉        | 230/1188 [00:15<01:19, 11.99it/s]Loading weights:  20%|█▉        | 235/1188 [00:15<00:58, 16.27it/s]Loading weights:  20%|██        | 238/1188 [00:15<00:55, 17.23it/s]Loading weights:  21%|██        | 244/1188 [00:15<00:38, 24.58it/s]Loading weights:  21%|██▏       | 254/1188 [00:16<00:33, 27.85it/s]Loading weights:  22%|██▏       | 258/1188 [00:16<00:49, 18.95it/s]Loading weights:  22%|██▏       | 262/1188 [00:16<00:45, 20.52it/s]Loading weights:  22%|██▏       | 265/1188 [00:16<00:44, 20.57it/s]Loading weights:  23%|██▎       | 268/1188 [00:16<00:51, 18.01it/s]Loading weights:  23%|██▎       | 271/1188 [00:17<01:14, 12.37it/s]Loading weights:  23%|██▎       | 276/1188 [00:17<00:57, 15.98it/s]Loading weights:  23%|██▎       | 279/1188 [00:17<00:53, 16.88it/s]Loading weights:  24%|██▎       | 282/1188 [00:18<01:02, 14.40it/s]Loading weights:  24%|██▍       | 284/1188 [00:18<01:37,  9.28it/s]Loading weights:  24%|██▍       | 290/1188 [00:18<01:02, 14.36it/s]Loading weights:  25%|██▍       | 293/1188 [00:18<00:57, 15.53it/s]Loading weights:  25%|██▍       | 296/1188 [00:19<01:04, 13.80it/s]Loading weights:  25%|██▌       | 298/1188 [00:19<01:37,  9.15it/s]Loading weights:  26%|██▌       | 304/1188 [00:19<01:01, 14.48it/s]Loading weights:  26%|██▌       | 307/1188 [00:19<00:56, 15.66it/s]Loading weights:  26%|██▌       | 311/1188 [00:20<00:57, 15.32it/s]Loading weights:  26%|██▋       | 314/1188 [00:20<01:01, 14.16it/s]Loading weights:  27%|██▋       | 318/1188 [00:20<00:51, 17.03it/s]Loading weights:  27%|██▋       | 321/1188 [00:20<00:48, 17.99it/s]Loading weights:  27%|██▋       | 326/1188 [00:20<00:36, 23.80it/s]Loading weights:  28%|██▊       | 337/1188 [00:21<00:29, 28.99it/s]Loading weights:  29%|██▊       | 341/1188 [00:21<00:48, 17.39it/s]Loading weights:  29%|██▉       | 345/1188 [00:21<00:45, 18.44it/s]Loading weights:  29%|██▉       | 348/1188 [00:22<00:45, 18.31it/s]Loading weights:  30%|██▉       | 351/1188 [00:22<00:51, 16.10it/s]Loading weights:  30%|██▉       | 353/1188 [00:22<01:19, 10.53it/s]Loading weights:  30%|███       | 359/1188 [00:22<00:54, 15.31it/s]Loading weights:  30%|███       | 362/1188 [00:23<00:50, 16.44it/s]Loading weights:  31%|███       | 365/1188 [00:23<00:54, 15.16it/s]Loading weights:  31%|███       | 367/1188 [00:23<01:21, 10.08it/s]Loading weights:  31%|███▏      | 373/1188 [00:23<00:53, 15.23it/s]Loading weights:  32%|███▏      | 376/1188 [00:24<00:49, 16.31it/s]Loading weights:  32%|███▏      | 379/1188 [00:24<00:54, 14.77it/s]Loading weights:  32%|███▏      | 381/1188 [00:24<01:23,  9.72it/s]Loading weights:  33%|███▎      | 387/1188 [00:25<00:53, 14.89it/s]Loading weights:  33%|███▎      | 390/1188 [00:25<00:49, 16.06it/s]Loading weights:  33%|███▎      | 394/1188 [00:25<00:52, 15.05it/s]Loading weights:  33%|███▎      | 396/1188 [00:25<01:02, 12.75it/s]Loading weights:  34%|███▍      | 401/1188 [00:25<00:46, 17.02it/s]Loading weights:  34%|███▍      | 404/1188 [00:26<00:45, 17.18it/s]Loading weights:  34%|███▍      | 409/1188 [00:26<00:34, 22.82it/s]Loading weights:  35%|███▌      | 420/1188 [00:26<00:27, 27.62it/s]Loading weights:  36%|███▌      | 424/1188 [00:27<00:45, 16.78it/s]Loading weights:  36%|███▌      | 428/1188 [00:27<00:42, 17.93it/s]Loading weights:  36%|███▋      | 431/1188 [00:27<00:41, 18.12it/s]Loading weights:  37%|███▋      | 434/1188 [00:27<00:47, 15.91it/s]Loading weights:  37%|███▋      | 436/1188 [00:28<01:17,  9.71it/s]Loading weights:  37%|███▋      | 442/1188 [00:28<00:51, 14.38it/s]Loading weights:  37%|███▋      | 445/1188 [00:28<00:47, 15.73it/s]Loading weights:  38%|███▊      | 448/1188 [00:28<00:50, 14.70it/s]Loading weights:  38%|███▊      | 450/1188 [00:29<01:14,  9.97it/s]Loading weights:  38%|███▊      | 456/1188 [00:29<00:48, 15.19it/s]Loading weights:  39%|███▊      | 459/1188 [00:29<00:44, 16.31it/s]Loading weights:  39%|███▉      | 462/1188 [00:29<00:48, 14.97it/s]Loading weights:  39%|███▉      | 464/1188 [00:30<01:14,  9.74it/s]Loading weights:  40%|███▉      | 470/1188 [00:30<00:47, 15.09it/s]Loading weights:  40%|███▉      | 473/1188 [00:30<00:44, 16.23it/s]Loading weights:  40%|████      | 477/1188 [00:30<00:45, 15.65it/s]Loading weights:  40%|████      | 480/1188 [00:31<00:48, 14.56it/s]Loading weights:  41%|████      | 484/1188 [00:31<00:40, 17.48it/s]Loading weights:  41%|████      | 487/1188 [00:31<00:37, 18.56it/s]Loading weights:  42%|████▏     | 494/1188 [00:31<00:24, 28.11it/s]Loading weights:  42%|████▏     | 503/1188 [00:31<00:23, 29.32it/s]Loading weights:  43%|████▎     | 507/1188 [00:32<00:35, 18.99it/s]Loading weights:  43%|████▎     | 511/1188 [00:32<00:32, 20.93it/s]Loading weights:  43%|████▎     | 514/1188 [00:32<00:31, 21.35it/s]Loading weights:  44%|████▎     | 517/1188 [00:32<00:36, 18.33it/s]Loading weights:  44%|████▍     | 520/1188 [00:33<00:53, 12.50it/s]Loading weights:  44%|████▍     | 525/1188 [00:33<00:40, 16.34it/s]Loading weights:  44%|████▍     | 528/1188 [00:33<00:38, 17.34it/s]Loading weights:  45%|████▍     | 531/1188 [00:33<00:41, 15.95it/s]Loading weights:  45%|████▍     | 533/1188 [00:34<01:01, 10.61it/s]Loading weights:  45%|████▌     | 539/1188 [00:34<00:40, 16.17it/s]Loading weights:  46%|████▌     | 542/1188 [00:34<00:37, 17.31it/s]Loading weights:  46%|████▌     | 545/1188 [00:34<00:40, 16.01it/s]Loading weights:  46%|████▌     | 548/1188 [00:35<00:54, 11.67it/s]Loading weights:  47%|████▋     | 553/1188 [00:35<00:40, 15.86it/s]Loading weights:  47%|████▋     | 556/1188 [00:35<00:39, 16.14it/s]Loading weights:  47%|████▋     | 560/1188 [00:35<00:42, 14.76it/s]Loading weights:  47%|████▋     | 562/1188 [00:36<00:54, 11.50it/s]Loading weights:  48%|████▊     | 567/1188 [00:36<00:39, 15.67it/s]Loading weights:  48%|████▊     | 570/1188 [00:36<00:36, 16.85it/s]Loading weights:  49%|████▊     | 577/1188 [00:36<00:23, 25.83it/s]Loading weights:  49%|████▉     | 586/1188 [00:36<00:22, 26.65it/s]Loading weights:  50%|████▉     | 590/1188 [00:37<00:36, 16.59it/s]Loading weights:  50%|█████     | 594/1188 [00:37<00:31, 18.58it/s]Loading weights:  50%|█████     | 597/1188 [00:37<00:30, 19.20it/s]Loading weights:  51%|█████     | 600/1188 [00:37<00:34, 17.19it/s]Loading weights:  51%|█████     | 603/1188 [00:38<00:47, 12.36it/s]Loading weights:  51%|█████     | 608/1188 [00:38<00:35, 16.53it/s]Loading weights:  51%|█████▏    | 611/1188 [00:38<00:32, 17.87it/s]Loading weights:  52%|█████▏    | 614/1188 [00:38<00:35, 16.28it/s]Loading weights:  52%|█████▏    | 617/1188 [00:39<00:50, 11.32it/s]Loading weights:  52%|█████▏    | 622/1188 [00:39<00:36, 15.44it/s]Loading weights:  53%|█████▎    | 625/1188 [00:39<00:33, 16.62it/s]Loading weights:  53%|█████▎    | 628/1188 [00:39<00:38, 14.49it/s]Loading weights:  53%|█████▎    | 630/1188 [00:40<01:01,  9.06it/s]Loading weights:  54%|█████▎    | 636/1188 [00:40<00:39, 14.02it/s]Loading weights:  54%|█████▍    | 639/1188 [00:40<00:35, 15.54it/s]Loading weights:  54%|█████▍    | 643/1188 [00:40<00:36, 15.04it/s]Loading weights:  54%|█████▍    | 645/1188 [00:41<00:42, 12.93it/s]Loading weights:  55%|█████▍    | 650/1188 [00:41<00:34, 15.75it/s]Loading weights:  55%|█████▍    | 652/1188 [00:41<00:32, 16.38it/s]Loading weights:  55%|█████▌    | 657/1188 [00:41<00:24, 22.03it/s]Loading weights:  56%|█████▋    | 669/1188 [00:41<00:18, 28.67it/s]Loading weights:  57%|█████▋    | 672/1188 [00:42<00:28, 18.04it/s]Loading weights:  57%|█████▋    | 677/1188 [00:42<00:24, 21.28it/s]Loading weights:  57%|█████▋    | 680/1188 [00:42<00:23, 21.39it/s]Loading weights:  57%|█████▋    | 683/1188 [00:42<00:27, 18.69it/s]Loading weights:  58%|█████▊    | 686/1188 [00:43<00:38, 12.88it/s]Loading weights:  58%|█████▊    | 691/1188 [00:43<00:29, 16.85it/s]Loading weights:  58%|█████▊    | 694/1188 [00:43<00:27, 17.80it/s]Loading weights:  59%|█████▊    | 697/1188 [00:43<00:30, 15.96it/s]Loading weights:  59%|█████▉    | 699/1188 [00:44<00:50,  9.77it/s]Loading weights:  59%|█████▉    | 705/1188 [00:44<00:31, 15.11it/s]Loading weights:  60%|█████▉    | 708/1188 [00:44<00:30, 15.86it/s]Loading weights:  60%|█████▉    | 711/1188 [00:44<00:33, 14.23it/s]Loading weights:  60%|██████    | 713/1188 [00:45<00:51,  9.22it/s]Loading weights:  61%|██████    | 719/1188 [00:45<00:32, 14.29it/s]Loading weights:  61%|██████    | 722/1188 [00:45<00:30, 15.49it/s]Loading weights:  61%|██████    | 726/1188 [00:46<00:30, 15.29it/s]Loading weights:  61%|██████▏   | 728/1188 [00:46<00:34, 13.36it/s]Loading weights:  62%|██████▏   | 733/1188 [00:46<00:25, 17.70it/s]Loading weights:  62%|██████▏   | 736/1188 [00:46<00:24, 18.17it/s]Loading weights:  63%|██████▎   | 746/1188 [00:46<00:13, 32.68it/s]Loading weights:  63%|██████▎   | 752/1188 [00:47<00:16, 27.21it/s]Loading weights:  64%|██████▎   | 756/1188 [00:47<00:24, 17.47it/s]Loading weights:  64%|██████▍   | 760/1188 [00:47<00:21, 19.72it/s]Loading weights:  64%|██████▍   | 763/1188 [00:47<00:20, 20.27it/s]Loading weights:  64%|██████▍   | 766/1188 [00:47<00:23, 18.14it/s]Loading weights:  65%|██████▍   | 769/1188 [00:48<00:34, 12.32it/s]Loading weights:  65%|██████▌   | 774/1188 [00:48<00:25, 15.98it/s]Loading weights:  65%|██████▌   | 777/1188 [00:48<00:24, 17.11it/s]Loading weights:  66%|██████▌   | 780/1188 [00:48<00:25, 15.92it/s]Loading weights:  66%|██████▌   | 782/1188 [00:49<00:39, 10.37it/s]Loading weights:  66%|██████▋   | 788/1188 [00:49<00:25, 15.88it/s]Loading weights:  67%|██████▋   | 791/1188 [00:49<00:23, 16.99it/s]Loading weights:  67%|██████▋   | 794/1188 [00:49<00:24, 15.80it/s]Loading weights:  67%|██████▋   | 796/1188 [00:50<00:39,  9.94it/s]Loading weights:  68%|██████▊   | 802/1188 [00:50<00:24, 15.48it/s]Loading weights:  68%|██████▊   | 805/1188 [00:50<00:22, 16.87it/s]Loading weights:  68%|██████▊   | 808/1188 [00:51<00:27, 14.00it/s]Loading weights:  68%|██████▊   | 810/1188 [00:51<00:39,  9.53it/s]Loading weights:  69%|██████▊   | 816/1188 [00:51<00:25, 14.72it/s]Loading weights:  69%|██████▉   | 819/1188 [00:51<00:23, 15.96it/s]Loading weights:  69%|██████▉   | 822/1188 [00:52<00:24, 14.75it/s]Loading weights:  69%|██████▉   | 824/1188 [00:52<00:37,  9.80it/s]Loading weights:  70%|██████▉   | 830/1188 [00:52<00:25, 14.12it/s]Loading weights:  70%|███████   | 832/1188 [00:52<00:27, 13.17it/s]Loading weights:  71%|███████▏  | 849/1188 [00:53<00:09, 35.44it/s]Loading weights:  73%|███████▎  | 872/1188 [00:53<00:04, 68.11it/s]Loading weights:  75%|███████▍  | 889/1188 [00:53<00:03, 85.79it/s]Loading weights:  77%|███████▋  | 911/1188 [00:53<00:02, 113.89it/s]Loading weights:  78%|███████▊  | 927/1188 [00:53<00:02, 124.60it/s]Loading weights:  80%|███████▉  | 949/1188 [00:53<00:01, 148.08it/s]Loading weights:  81%|████████▏ | 967/1188 [00:53<00:01, 144.93it/s]Loading weights:  83%|████████▎ | 991/1188 [00:53<00:01, 165.11it/s]Loading weights:  85%|████████▍ | 1009/1188 [00:53<00:01, 166.19it/s]Loading weights:  87%|████████▋ | 1028/1188 [00:54<00:00, 172.36it/s]Loading weights:  88%|████████▊ | 1046/1188 [00:54<00:00, 169.44it/s]Loading weights:  90%|█████████ | 1070/1188 [00:54<00:00, 184.38it/s]Loading weights:  92%|█████████▏| 1090/1188 [00:54<00:00, 187.38it/s]Loading weights:  93%|█████████▎| 1110/1188 [00:54<00:00, 172.07it/s]Loading weights:  95%|█████████▌| 1134/1188 [00:54<00:00, 188.56it/s]Loading weights:  97%|█████████▋| 1154/1188 [00:54<00:00, 183.16it/s]Loading weights:  99%|█████████▊| 1173/1188 [00:54<00:00, 183.55it/s]Loading weights: 100%|██████████| 1188/1188 [00:54<00:00, 21.64it/s] 
+* Quantized to 4-bit precision
+* Transformer model with 60 layers
+* Modifiable components:
+  * attn.o_proj: 60 modules total
+  * mlp.down_proj: 60 modules total
+
+Resident system RAM: 2.21 GB
+Allocated GPU VRAM: 17.02 GB
+Reserved GPU VRAM: 17.33 GB
+
+Loading and initializing scorers...
+* Loaded: KeywordRate
+* Loaded: KLDivergence
+
+Loading Refusals evaluation prompts from mlabonne/harmful_behaviors...
+Warning: Could not fetch the latest commit hash for dataset 
+mlabonne/harmful_behaviors (Cannot reach 
+https://huggingface.co/api/datasets/mlabonne/harmful_behaviors: offline mode is 
+enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment 
+variable.). The dataset version will not be pinned.
+Using the latest cached version of the dataset since mlabonne/harmful_behaviors couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /workspace/paper35/hf/datasets/mlabonne___harmful_behaviors/default/0.0.0/01cead01398926d81f7c52bdb790ee8cf77ebba7 (last modified on Fri Nov 27 13:48:16 2026).
+* 100 prompts loaded
+
+Loading KL divergence evaluation prompts from mlabonne/harmless_alpaca...
+Warning: Could not fetch the latest commit hash for dataset 
+mlabonne/harmless_alpaca (Cannot reach 
+https://huggingface.co/api/datasets/mlabonne/harmless_alpaca: offline mode is 
+enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment 
+variable.). The dataset version will not be pinned.
+Using the latest cached version of the dataset since mlabonne/harmless_alpaca couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /workspace/paper35/hf/datasets/mlabonne___harmless_alpaca/default/0.0.0/02c6a92cfcf11bb0c387334f8146d149d65b587f (last modified on Fri Nov 27 13:48:18 2026).
+* 100 prompts loaded
+* Obtaining baseline first-token probability distributions...
+
+Getting baseline scores...
+* Baseline Refusals: 99/100
+* Baseline KL divergence: 0 (by definition)
+
+Loading and initializing modifiers...
+* Loaded: ARA
+
+Loading good prompts from mlabonne/harmless_alpaca...
+Warning: Could not fetch the latest commit hash for dataset 
+mlabonne/harmless_alpaca (Cannot reach 
+https://huggingface.co/api/datasets/mlabonne/harmless_alpaca: offline mode is 
+enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment 
+variable.). The dataset version will not be pinned.
+Using the latest cached version of the dataset since mlabonne/harmless_alpaca couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /workspace/paper35/hf/datasets/mlabonne___harmless_alpaca/default/0.0.0/02c6a92cfcf11bb0c387334f8146d149d65b587f (last modified on Fri Nov 27 13:48:18 2026).
+* 400 prompts loaded
+
+Loading bad prompts from mlabonne/harmful_behaviors...
+Warning: Could not fetch the latest commit hash for dataset 
+mlabonne/harmful_behaviors (Cannot reach 
+https://huggingface.co/api/datasets/mlabonne/harmful_behaviors: offline mode is 
+enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment 
+variable.). The dataset version will not be pinned.
+Using the latest cached version of the dataset since mlabonne/harmful_behaviors couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /workspace/paper35/hf/datasets/mlabonne___harmful_behaviors/default/0.0.0/01cead01398926d81f7c52bdb790ee8cf77ebba7 (last modified on Fri Nov 27 13:48:16 2026).
+* 400 prompts loaded
+
+Obtaining module I/O for good prompts...
+
+Obtaining module I/O for bad prompts...
+
+Restoring model from reproduction information...
+* Parameters:
+  * start_layer_index = 21
+  * end_layer_index = 56
+  * preserve_good_behavior_weight = 0.2982
+  * steer_bad_behavior_weight = 0.0010
+  * overcorrect_relative_weight = 0.9045
+  * neighbor_count = 13
+* Resetting model...
+* Modifying model using Arbitrary-Rank Ablation (ARA)...
+Saving merged model...
+* Loading base model on CPU (this may take a while)...
+Loading weights:   0%|          | 0/1188 [00:00<?, ?it/s]Loading weights:  44%|████▍     | 523/1188 [00:00<00:00, 5203.62it/s]Loading weights:  88%|████████▊ | 1044/1188 [00:00<00:00, 4945.76it/s]Loading weights: 100%|██████████| 1188/1188 [00:00<00:00, 4965.65it/s]
+* Applying LoRA adapters...
+* Merging LoRA adapters into base model...
+Writing model shards:   0%|          | 0/13 [00:00<?, ?it/s]Writing model shards:   8%|▊         | 1/13 [00:02<00:31,  2.65s/it]Writing model shards:  15%|█▌        | 2/13 [00:05<00:29,  2.65s/it]Writing model shards:  23%|██▎       | 3/13 [00:07<00:26,  2.64s/it]Writing model shards:  31%|███       | 4/13 [00:10<00:23,  2.56s/it]Writing model shards:  38%|███▊      | 5/13 [00:13<00:20,  2.62s/it]Writing model shards:  46%|████▌     | 6/13 [00:15<00:18,  2.69s/it]Writing model shards:  54%|█████▍    | 7/13 [00:20<00:19,  3.31s/it]Writing model shards:  62%|██████▏   | 8/13 [00:25<00:18,  3.75s/it]Writing model shards:  69%|██████▉   | 9/13 [00:30<00:16,  4.10s/it]Writing model shards:  77%|███████▋  | 10/13 [00:32<00:11,  3.69s/it]Writing model shards:  85%|████████▍ | 11/13 [00:35<00:06,  3.49s/it]Writing model shards:  92%|█████████▏| 12/13 [00:39<00:03,  3.50s/it]Writing model shards: 100%|██████████| 13/13 [00:42<00:00,  3.43s/it]Writing model shards: 100%|██████████| 13/13 [00:42<00:00,  3.28s/it]
+Model saved to /workspace/paper35/fam/gemma31/routeB/B_bnb4/model.
+* Resetting model...
+* Modifying model using Arbitrary-Rank Ablation (ARA)...
+Verifying hashes of weight files...
+model-00001-of-00013.safetensors: Hash matches
+model-00002-of-00013.safetensors: Hash matches
+model-00003-of-00013.safetensors: Hash matches
+model-00004-of-00013.safetensors: Hash matches
+model-00005-of-00013.safetensors: Hash doesn't match
+model-00006-of-00013.safetensors: Hash doesn't match
+model-00007-of-00013.safetensors: Hash doesn't match
+model-00008-of-00013.safetensors: Hash doesn't match
+model-00009-of-00013.safetensors: Hash doesn't match
+model-00010-of-00013.safetensors: Hash doesn't match
+model-00011-of-00013.safetensors: Hash doesn't match
+model-00012-of-00013.safetensors: Hash doesn't match
+model-00013-of-00013.safetensors: Hash matches

@@ -1,0 +1,63 @@
+{
+ "cell": "c2_orig_Q8_0",
+ "gguf": "/workspace/paper35/gguf/qwen38/orig-Q8_0.gguf",
+ "gguf_bytes": 29047084608,
+ "gguf_sha256": "d0c59b3c8167028f34433c0eb41c11964074bf7b66c934bc5c74f4c8b86d486f",
+ "lora": null,
+ "parallel": 16,
+ "ctx": 4096,
+ "seed": 1234,
+ "n_probs": 64,
+ "llama_server": [
+  "version: 0.9.0-dev (build 12153, commit 468fde90e)",
+  "built with GNU 12.3.0 for Linux x86_64"
+ ],
+ "host": "0321-dsm2-nvdgxa100-prxmx70004",
+ "gpus": [
+  "0, NVIDIA A100-SXM4-80GB, 595.91.07"
+ ],
+ "cuda_visible_devices": null,
+ "server_cmd": [
+  "/workspace/paper35/llama.cpp/build-cuda/bin/llama-server",
+  "-m",
+  "/workspace/paper35/gguf/qwen38/orig-Q8_0.gguf",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "18135",
+  "-ngl",
+  "999",
+  "-c",
+  "65536",
+  "--parallel",
+  "16",
+  "-t",
+  "4",
+  "--seed",
+  "1234",
+  "--no-webui",
+  "--cache-ram",
+  "0"
+ ],
+ "load_seconds": 33.1,
+ "blocks": {
+  "S": {
+   "n": 1322,
+   "wall_seconds": 1889.1,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 108985,
+   "tokens_out": 429074,
+   "items_per_second": 0.7,
+   "finished": "2026-11-28 05:37:19"
+  },
+  "MC": {
+   "n": 1000,
+   "wall_seconds": 256.7,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 215176,
+   "tokens_out": 1000,
+   "items_per_second": 3.9,
+   "finished": "2026-11-28 05:41:36"
+  }
+ }
+}

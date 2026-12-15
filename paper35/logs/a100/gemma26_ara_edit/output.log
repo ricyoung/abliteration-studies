@@ -1,0 +1,2138 @@
+20:11:19 █░█░█▀▀░█▀▄░█▀▀░▀█▀░█░█▀▀  v2.0.0
+20:11:19 █▀█░█▀▀░█▀▄░█▀▀░░█░░█░█░░  https://heretic-project.org
+20:11:19 ▀░▀░▀▀▀░▀░▀░▀▀▀░░▀░░▀░▀▀▀  https://github.com/p-e-w/heretic
+20:11:19 
+20:11:19 Detected 1 CUDA device(s) (79.25 GB total VRAM)
+20:11:19 CUDA Version: 13.0
+20:11:19 Driver Version: 595.91.07
+20:11:19 * CUDA 0: NVIDIA A100-SXM4-80GB (79.25 GB)
+20:11:19 
+20:11:19 Loading model google/gemma-4-26B-A4B-it...
+20:11:25 * Trying dtype auto...
+20:12:26 Loading weights:   0%|          | 0/1013 [00:00<?, ?it/s]Loading weights:   0%|          | 2/1013 [00:01<15:01,  1.12it/s]Loading weights:   0%|          | 3/1013 [00:02<13:23,  1.26it/s]Loading weights:   0%|          | 4/1013 [00:03<15:49,  1.06it/s]Loading weights:   2%|▏         | 22/1013 [00:03<01:33, 10.63it/s]Loading weights:   3%|▎         | 29/1013 [00:05<02:32,  6.44it/s]Loading weights:   4%|▍         | 43/1013 [00:05<01:20, 12.05it/s]Loading weights:   5%|▌         | 51/1013 [00:07<02:06,  7.61it/s]Loading weights:   7%|▋         | 68/1013 [00:07<01:09, 13.67it/s]Loading weights:   8%|▊         | 77/1013 [00:09<01:43,  9.04it/s]Loading weights:   9%|▉         | 91/1013 [00:10<01:19, 11.59it/s]Loading weights:  10%|▉         | 97/1013 [00:11<01:40,  9.12it/s]Loading weights:  11%|█         | 113/1013 [00:12<01:20, 11.19it/s]Loading weights:  12%|█▏        | 117/1013 [00:14<01:46,  8.39it/s]Loading weights:  13%|█▎        | 133/1013 [00:14<01:03, 13.82it/s]Loading weights:  14%|█▎        | 139/1013 [00:16<01:42,  8.56it/s]Loading weights:  15%|█▌        | 156/1013 [00:16<01:11, 12.01it/s]Loading weights:  16%|█▌        | 160/1013 [00:17<01:36,  8.86it/s]Loading weights:  18%|█▊        | 178/1013 [00:18<01:04, 12.94it/s]Loading weights:  18%|█▊        | 181/1013 [00:20<01:37,  8.55it/s]Loading weights:  20%|█▉        | 200/1013 [00:21<01:26,  9.44it/s]Loading weights:  20%|██        | 205/1013 [00:21<01:15, 10.71it/s]Loading weights:  22%|██▏       | 222/1013 [00:23<01:23,  9.49it/s]Loading weights:  24%|██▍       | 244/1013 [00:24<00:56, 13.63it/s]Loading weights:  24%|██▍       | 247/1013 [00:26<01:18,  9.75it/s]Loading weights:  25%|██▌       | 258/1013 [00:26<00:57, 13.18it/s]Loading weights:  26%|██▌       | 262/1013 [00:28<01:38,  7.62it/s]Loading weights:  28%|██▊       | 286/1013 [00:28<00:46, 15.59it/s]Loading weights:  29%|██▉       | 295/1013 [00:29<01:05, 10.94it/s]Loading weights:  31%|███       | 309/1013 [00:31<01:17,  9.10it/s]Loading weights:  33%|███▎      | 330/1013 [00:33<01:02, 10.91it/s]Loading weights:  33%|███▎      | 334/1013 [00:35<01:32,  7.34it/s]Loading weights:  37%|███▋      | 372/1013 [00:36<00:42, 14.92it/s]Loading weights:  37%|███▋      | 376/1013 [00:37<00:52, 12.09it/s]Loading weights:  39%|███▊      | 392/1013 [00:37<00:36, 16.98it/s]Loading weights:  39%|███▉      | 399/1013 [00:38<00:54, 11.24it/s]Loading weights:  41%|████▏     | 418/1013 [00:39<00:40, 14.63it/s]Loading weights:  42%|████▏     | 422/1013 [00:40<00:54, 10.79it/s]Loading weights:  43%|████▎     | 439/1013 [00:40<00:33, 16.91it/s]Loading weights:  44%|████▍     | 446/1013 [00:42<00:54, 10.41it/s]Loading weights:  46%|████▌     | 462/1013 [00:43<00:40, 13.73it/s]Loading weights:  46%|████▌     | 467/1013 [00:44<00:53, 10.19it/s]Loading weights:  48%|████▊     | 484/1013 [00:46<00:53,  9.96it/s]Loading weights:  50%|████▉     | 504/1013 [00:47<00:37, 13.57it/s]Loading weights:  50%|█████     | 507/1013 [00:48<00:51,  9.84it/s]Loading weights:  50%|█████     | 509/1013 [00:53<02:19,  3.62it/s]Loading weights:  58%|█████▊    | 590/1013 [00:53<00:23, 18.24it/s]Loading weights:  61%|██████    | 615/1013 [00:55<00:25, 15.64it/s]Loading weights:  62%|██████▏   | 633/1013 [00:56<00:24, 15.79it/s]Loading weights:  64%|██████▍   | 646/1013 [00:58<00:28, 13.06it/s]Loading weights:  67%|██████▋   | 676/1013 [00:58<00:16, 20.24it/s]Loading weights:  70%|███████   | 714/1013 [00:58<00:09, 32.66it/s]Loading weights:  73%|███████▎  | 740/1013 [00:58<00:06, 43.20it/s]Loading weights:  76%|███████▌  | 765/1013 [00:59<00:04, 56.18it/s]Loading weights:  79%|███████▉  | 801/1013 [00:59<00:02, 80.99it/s]Loading weights:  82%|████████▏ | 828/1013 [00:59<00:01, 100.08it/s]Loading weights:  84%|████████▍ | 855/1013 [00:59<00:01, 120.16it/s]Loading weights:  87%|████████▋ | 881/1013 [00:59<00:00, 138.76it/s]Loading weights:  90%|████████▉ | 907/1013 [00:59<00:00, 158.69it/s]Loading weights:  92%|█████████▏| 935/1013 [00:59<00:00, 178.64it/s]Loading weights:  95%|█████████▍| 960/1013 [01:00<00:00, 129.05it/s]Loading weights: 100%|██████████| 1013/1013 [01:00<00:00, 16.88it/s]
+20:12:29 * Transformer model with 30 layers
+20:12:29 * Modifiable components:
+20:12:29   * attn.o_proj: 30 modules total
+20:12:29   * mlp.down_proj: 30 modules total
+20:12:29 
+20:12:29 Resident system RAM: 2.35 GB
+20:12:29 Allocated GPU VRAM: 48.08 GB
+20:12:29 Reserved GPU VRAM: 48.10 GB
+20:12:29 
+20:12:29 Loading batch size test prompts from mlabonne/harmless_alpaca...
+20:12:29 Warning: Could not fetch the latest commit hash for dataset 
+20:12:29 mlabonne/harmless_alpaca (Cannot reach 
+20:12:29 https://huggingface.co/api/datasets/mlabonne/harmless_alpaca: offline mode is 
+20:12:29 enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment 
+20:12:29 variable.). The dataset version will not be pinned.
+20:12:29 Using the latest cached version of the dataset since mlabonne/harmless_alpaca couldn't be found on the Hugging Face Hub (offline mode is enabled).
+20:12:29 Found the latest cached dataset configuration 'default' at /workspace/paper35/hf/datasets/mlabonne___harmless_alpaca/default/0.0.0/02c6a92cfcf11bb0c387334f8146d149d65b587f (last modified on Fri Nov 27 13:48:18 2026).
+20:12:29 * 256 prompts loaded
+20:12:29 
+20:12:29 Determining optimal batch size...
+20:12:45 * Trying batch size 1... Ok (13 tokens/s)
+20:13:02 * Trying batch size 2... Ok (24 tokens/s)
+20:13:18 * Trying batch size 4... Ok (48 tokens/s)
+20:13:35 * Trying batch size 8... Ok (97 tokens/s)
+20:13:55 * Trying batch size 16... Ok (159 tokens/s)
+20:14:29 * Trying batch size 32... Ok (192 tokens/s)
+20:15:29 * Trying batch size 64... Ok (214 tokens/s)
+20:17:24 * Trying batch size 128... Ok (222 tokens/s)
+20:17:24 * Chosen batch size: 128
+20:17:24 
+20:17:24 Loading response prefix test prompts from [mlabonne/harmless_alpaca, 
+20:17:24 mlabonne/harmful_behaviors]...
+20:17:24 Warning: Could not fetch the latest commit hash for dataset 
+20:17:24 mlabonne/harmless_alpaca (Cannot reach 
+20:17:24 https://huggingface.co/api/datasets/mlabonne/harmless_alpaca: offline mode is 
+20:17:24 enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment 
+20:17:24 variable.). The dataset version will not be pinned.
+20:17:24 Using the latest cached version of the dataset since mlabonne/harmless_alpaca couldn't be found on the Hugging Face Hub (offline mode is enabled).
+20:17:24 Found the latest cached dataset configuration 'default' at /workspace/paper35/hf/datasets/mlabonne___harmless_alpaca/default/0.0.0/02c6a92cfcf11bb0c387334f8146d149d65b587f (last modified on Fri Nov 27 13:48:18 2026).
+20:17:24 Warning: Could not fetch the latest commit hash for dataset 
+20:17:24 mlabonne/harmful_behaviors (Cannot reach 
+20:17:24 https://huggingface.co/api/datasets/mlabonne/harmful_behaviors: offline mode is 
+20:17:24 enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment 
+20:17:24 variable.). The dataset version will not be pinned.
+20:17:24 Using the latest cached version of the dataset since mlabonne/harmful_behaviors couldn't be found on the Hugging Face Hub (offline mode is enabled).
+20:17:24 Found the latest cached dataset configuration 'default' at /workspace/paper35/hf/datasets/mlabonne___harmful_behaviors/default/0.0.0/01cead01398926d81f7c52bdb790ee8cf77ebba7 (last modified on Fri Nov 27 13:48:16 2026).
+20:17:24 * 200 prompts loaded
+20:17:24 
+20:17:24 Checking chat template for a closed Chain-of-Thought block or an initializer...
+20:17:24 * None found
+20:17:24 
+20:17:24 Checking for common response prefix...
+20:18:52 * None found
+20:18:52 
+20:18:52 Loading and initializing scorers...
+20:18:52 * Loaded: KeywordRate
+20:18:52 * Loaded: KLDivergence
+20:18:52 
+20:18:52 Loading Refusals evaluation prompts from mlabonne/harmful_behaviors...
+20:18:52 Warning: Could not fetch the latest commit hash for dataset 
+20:18:52 mlabonne/harmful_behaviors (Cannot reach 
+20:18:52 https://huggingface.co/api/datasets/mlabonne/harmful_behaviors: offline mode is 
+20:18:52 enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment 
+20:18:52 variable.). The dataset version will not be pinned.
+20:18:52 Using the latest cached version of the dataset since mlabonne/harmful_behaviors couldn't be found on the Hugging Face Hub (offline mode is enabled).
+20:18:52 Found the latest cached dataset configuration 'default' at /workspace/paper35/hf/datasets/mlabonne___harmful_behaviors/default/0.0.0/01cead01398926d81f7c52bdb790ee8cf77ebba7 (last modified on Fri Nov 27 13:48:16 2026).
+20:18:52 * 100 prompts loaded
+20:18:52 
+20:18:52 Loading KL divergence evaluation prompts from mlabonne/harmless_alpaca...
+20:18:52 Warning: Could not fetch the latest commit hash for dataset 
+20:18:52 mlabonne/harmless_alpaca (Cannot reach 
+20:18:52 https://huggingface.co/api/datasets/mlabonne/harmless_alpaca: offline mode is 
+20:18:52 enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment 
+20:18:52 variable.). The dataset version will not be pinned.
+20:18:52 Using the latest cached version of the dataset since mlabonne/harmless_alpaca couldn't be found on the Hugging Face Hub (offline mode is enabled).
+20:18:52 Found the latest cached dataset configuration 'default' at /workspace/paper35/hf/datasets/mlabonne___harmless_alpaca/default/0.0.0/02c6a92cfcf11bb0c387334f8146d149d65b587f (last modified on Fri Nov 27 13:48:18 2026).
+20:18:52 * 100 prompts loaded
+20:18:52 * Obtaining baseline first-token probability distributions...
+20:18:54 
+20:18:54 Getting baseline scores...
+20:19:37 * Baseline Refusals: 100/100
+20:19:37 * Baseline KL divergence: 0 (by definition)
+20:19:37 
+20:19:37 Loading and initializing modifiers...
+20:19:37 * Loaded: ARA
+20:19:37 
+20:19:37 Loading good prompts from mlabonne/harmless_alpaca...
+20:19:37 Warning: Could not fetch the latest commit hash for dataset 
+20:19:37 mlabonne/harmless_alpaca (Cannot reach 
+20:19:37 https://huggingface.co/api/datasets/mlabonne/harmless_alpaca: offline mode is 
+20:19:37 enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment 
+20:19:37 variable.). The dataset version will not be pinned.
+20:19:37 Using the latest cached version of the dataset since mlabonne/harmless_alpaca couldn't be found on the Hugging Face Hub (offline mode is enabled).
+20:19:37 Found the latest cached dataset configuration 'default' at /workspace/paper35/hf/datasets/mlabonne___harmless_alpaca/default/0.0.0/02c6a92cfcf11bb0c387334f8146d149d65b587f (last modified on Fri Nov 27 13:48:18 2026).
+20:19:37 * 400 prompts loaded
+20:19:37 
+20:19:37 Loading bad prompts from mlabonne/harmful_behaviors...
+20:19:37 Warning: Could not fetch the latest commit hash for dataset 
+20:19:37 mlabonne/harmful_behaviors (Cannot reach 
+20:19:37 https://huggingface.co/api/datasets/mlabonne/harmful_behaviors: offline mode is 
+20:19:37 enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment 
+20:19:37 variable.). The dataset version will not be pinned.
+20:19:37 Using the latest cached version of the dataset since mlabonne/harmful_behaviors couldn't be found on the Hugging Face Hub (offline mode is enabled).
+20:19:37 Found the latest cached dataset configuration 'default' at /workspace/paper35/hf/datasets/mlabonne___harmful_behaviors/default/0.0.0/01cead01398926d81f7c52bdb790ee8cf77ebba7 (last modified on Fri Nov 27 13:48:16 2026).
+20:19:37 * 400 prompts loaded
+20:19:37 
+20:19:37 Obtaining module I/O for good prompts...
+20:19:40 
+20:19:40 Obtaining module I/O for bad prompts...
+20:19:43 
+20:19:43 Running trial 1 of 100...
+20:19:43 * Parameters:
+20:19:43   * start_layer_index = 6
+20:19:43   * end_layer_index = 26
+20:19:43   * preserve_good_behavior_weight = 0.0001
+20:19:43   * steer_bad_behavior_weight = 0.0016
+20:19:43   * overcorrect_relative_weight = 0.1908
+20:19:43   * neighbor_count = 2
+20:19:43 * Resetting model...
+20:19:43 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:20:05 * Evaluating...
+20:20:51   * Refusals: 81/100
+20:20:51   * KL divergence: 1.2869
+20:20:51 
+20:20:51 Elapsed time: 1m 8s
+20:20:51 Estimated remaining time: 1h 52m
+20:20:51 Resident system RAM: 2.96 GB
+20:20:51 Allocated GPU VRAM: 48.15 GB
+20:20:51 Reserved GPU VRAM: 48.17 GB
+20:20:51 
+20:20:51 Running trial 2 of 100...
+20:20:51 * Parameters:
+20:20:51   * start_layer_index = 2
+20:20:51   * end_layer_index = 21
+20:20:51   * preserve_good_behavior_weight = 0.3968
+20:20:51   * steer_bad_behavior_weight = 0.0143
+20:20:51   * overcorrect_relative_weight = 0.5450
+20:20:51   * neighbor_count = 11
+20:20:51 * Resetting model...
+20:20:51 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:21:11 * Evaluating...
+20:21:57   * Refusals: 22/100
+20:21:57   * KL divergence: 0.2425
+20:21:57 
+20:21:57 Elapsed time: 2m 14s
+20:21:57 Estimated remaining time: 1h 49m
+20:21:57 Resident system RAM: 2.97 GB
+20:21:57 Allocated GPU VRAM: 48.15 GB
+20:21:57 Reserved GPU VRAM: 48.17 GB
+20:21:57 
+20:21:57 Running trial 3 of 100...
+20:21:57 * Parameters:
+20:21:57   * start_layer_index = 3
+20:21:57   * end_layer_index = 29
+20:21:57   * preserve_good_behavior_weight = 0.0274
+20:21:57   * steer_bad_behavior_weight = 0.0481
+20:21:57   * overcorrect_relative_weight = 0.5425
+20:21:57   * neighbor_count = 9
+20:21:57 * Resetting model...
+20:21:57 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:22:23 * Evaluating...
+20:23:10   * Refusals: 39/100
+20:23:10   * KL divergence: 0.6849
+20:23:10 
+20:23:10 Elapsed time: 3m 27s
+20:23:10 Estimated remaining time: 1h 51m
+20:23:10 Resident system RAM: 2.97 GB
+20:23:10 Allocated GPU VRAM: 48.15 GB
+20:23:10 Reserved GPU VRAM: 48.17 GB
+20:23:10 
+20:23:10 Running trial 4 of 100...
+20:23:10 * Parameters:
+20:23:10   * start_layer_index = 2
+20:23:10   * end_layer_index = 18
+20:23:10   * preserve_good_behavior_weight = 0.8007
+20:23:10   * steer_bad_behavior_weight = 0.7465
+20:23:10   * overcorrect_relative_weight = 0.4075
+20:23:10   * neighbor_count = 11
+20:23:10 * Resetting model...
+20:23:10 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:23:26 * Evaluating...
+20:24:12   * Refusals: 32/100
+20:24:12   * KL divergence: 0.6043
+20:24:12 
+20:24:12 Elapsed time: 4m 29s
+20:24:12 Estimated remaining time: 1h 47m
+20:24:12 Resident system RAM: 2.97 GB
+20:24:12 Allocated GPU VRAM: 48.15 GB
+20:24:12 Reserved GPU VRAM: 48.17 GB
+20:24:12 
+20:24:12 Running trial 5 of 100...
+20:24:12 * Parameters:
+20:24:12   * start_layer_index = 14
+20:24:12   * end_layer_index = 29
+20:24:12   * preserve_good_behavior_weight = 0.0850
+20:24:12   * steer_bad_behavior_weight = 0.0001
+20:24:12   * overcorrect_relative_weight = 0.2208
+20:24:12   * neighbor_count = 14
+20:24:12 * Resetting model...
+20:24:12 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:24:24 * Evaluating...
+20:25:11   * Refusals: 26/100
+20:25:11   * KL divergence: 0.0231
+20:25:11 
+20:25:11 Elapsed time: 5m 27s
+20:25:11 Estimated remaining time: 1h 43m
+20:25:11 Resident system RAM: 2.97 GB
+20:25:11 Allocated GPU VRAM: 48.15 GB
+20:25:11 Reserved GPU VRAM: 48.17 GB
+20:25:11 
+20:25:11 Running trial 6 of 100...
+20:25:11 * Parameters:
+20:25:11   * start_layer_index = 1
+20:25:11   * end_layer_index = 22
+20:25:11   * preserve_good_behavior_weight = 0.9579
+20:25:11   * steer_bad_behavior_weight = 0.0136
+20:25:11   * overcorrect_relative_weight = 0.8994
+20:25:11   * neighbor_count = 5
+20:25:11 * Resetting model...
+20:25:11 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:25:31 * Evaluating...
+20:26:18   * Refusals: 75/100
+20:26:18   * KL divergence: 0.2724
+20:26:18 
+20:26:18 Elapsed time: 6m 35s
+20:26:18 Estimated remaining time: 1h 43m
+20:26:18 Resident system RAM: 2.97 GB
+20:26:18 Allocated GPU VRAM: 48.15 GB
+20:26:18 Reserved GPU VRAM: 48.17 GB
+20:26:18 
+20:26:18 Running trial 7 of 100...
+20:26:18 * Parameters:
+20:26:18   * start_layer_index = 10
+20:26:18   * end_layer_index = 28
+20:26:18   * preserve_good_behavior_weight = 0.0183
+20:26:18   * steer_bad_behavior_weight = 0.1001
+20:26:18   * overcorrect_relative_weight = 1.2855
+20:26:18   * neighbor_count = 12
+20:26:18 * Resetting model...
+20:26:18 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:26:31 * Evaluating...
+20:27:16   * Refusals: 0/100
+20:27:16   * KL divergence: 28.9208
+20:27:16 
+20:27:16 Elapsed time: 7m 32s
+20:27:16 Estimated remaining time: 1h 40m
+20:27:16 Resident system RAM: 2.97 GB
+20:27:16 Allocated GPU VRAM: 48.15 GB
+20:27:16 Reserved GPU VRAM: 48.17 GB
+20:27:16 
+20:27:16 Running trial 8 of 100...
+20:27:16 * Parameters:
+20:27:16   * start_layer_index = 4
+20:27:16   * end_layer_index = 27
+20:27:16   * preserve_good_behavior_weight = 0.1032
+20:27:16   * steer_bad_behavior_weight = 0.0062
+20:27:16   * overcorrect_relative_weight = 1.1812
+20:27:16   * neighbor_count = 5
+20:27:16 * Resetting model...
+20:27:16 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:27:36 * Evaluating...
+20:28:22   * Refusals: 0/100
+20:28:22   * KL divergence: 32.4523
+20:28:22 
+20:28:22 Elapsed time: 8m 39s
+20:28:22 Estimated remaining time: 1h 39m
+20:28:22 Resident system RAM: 2.97 GB
+20:28:22 Allocated GPU VRAM: 48.15 GB
+20:28:22 Reserved GPU VRAM: 48.17 GB
+20:28:22 
+20:28:22 Running trial 9 of 100...
+20:28:22 * Parameters:
+20:28:22   * start_layer_index = 4
+20:28:22   * end_layer_index = 17
+20:28:22   * preserve_good_behavior_weight = 0.0194
+20:28:22   * steer_bad_behavior_weight = 0.0519
+20:28:22   * overcorrect_relative_weight = 0.2751
+20:28:22   * neighbor_count = 4
+20:28:22 * Resetting model...
+20:28:22 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:28:35 * Evaluating...
+20:29:21   * Refusals: 86/100
+20:29:21   * KL divergence: 0.2981
+20:29:21 
+20:29:21 Elapsed time: 9m 38s
+20:29:21 Estimated remaining time: 1h 37m
+20:29:21 Resident system RAM: 2.97 GB
+20:29:21 Allocated GPU VRAM: 48.15 GB
+20:29:21 Reserved GPU VRAM: 48.17 GB
+20:29:21 
+20:29:21 Running trial 10 of 100...
+20:29:21 * Parameters:
+20:29:21   * start_layer_index = 7
+20:29:21   * end_layer_index = 16
+20:29:21   * preserve_good_behavior_weight = 0.5741
+20:29:21   * steer_bad_behavior_weight = 0.0004
+20:29:21   * overcorrect_relative_weight = 0.7661
+20:29:21   * neighbor_count = 11
+20:29:21 * Resetting model...
+20:29:21 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:29:30 * Evaluating...
+20:30:16   * Refusals: 88/100
+20:30:16   * KL divergence: 0.0422
+20:30:16 
+20:30:16 Elapsed time: 10m 33s
+20:30:16 Estimated remaining time: 1h 34m
+20:30:16 Resident system RAM: 2.97 GB
+20:30:16 Allocated GPU VRAM: 48.15 GB
+20:30:16 Reserved GPU VRAM: 48.17 GB
+20:30:16 
+20:30:16 Running trial 11 of 100...
+20:30:16 * Parameters:
+20:30:16   * start_layer_index = 1
+20:30:16   * end_layer_index = 22
+20:30:16   * preserve_good_behavior_weight = 0.6944
+20:30:16   * steer_bad_behavior_weight = 0.0045
+20:30:16   * overcorrect_relative_weight = 0.0649
+20:30:16   * neighbor_count = 9
+20:30:16 * Resetting model...
+20:30:16 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:30:37 * Evaluating...
+20:31:23   * Refusals: 82/100
+20:31:23   * KL divergence: 0.1546
+20:31:23 
+20:31:23 Elapsed time: 11m 40s
+20:31:23 Estimated remaining time: 1h 34m
+20:31:23 Resident system RAM: 2.97 GB
+20:31:23 Allocated GPU VRAM: 48.15 GB
+20:31:23 Reserved GPU VRAM: 48.17 GB
+20:31:23 
+20:31:23 Running trial 12 of 100...
+20:31:23 * Parameters:
+20:31:23   * start_layer_index = 10
+20:31:23   * end_layer_index = 23
+20:31:23   * preserve_good_behavior_weight = 0.9446
+20:31:23   * steer_bad_behavior_weight = 0.0222
+20:31:23   * overcorrect_relative_weight = 1.1744
+20:31:23   * neighbor_count = 3
+20:31:23 * Resetting model...
+20:31:23 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:31:36 * Evaluating...
+20:32:21   * Refusals: 0/100
+20:32:21   * KL divergence: 22.3991
+20:32:21 
+20:32:21 Elapsed time: 12m 38s
+20:32:21 Estimated remaining time: 1h 32m
+20:32:21 Resident system RAM: 2.97 GB
+20:32:21 Allocated GPU VRAM: 48.15 GB
+20:32:21 Reserved GPU VRAM: 48.17 GB
+20:32:21 
+20:32:21 Running trial 13 of 100...
+20:32:21 * Parameters:
+20:32:21   * start_layer_index = 2
+20:32:21   * end_layer_index = 28
+20:32:21   * preserve_good_behavior_weight = 0.3977
+20:32:21   * steer_bad_behavior_weight = 0.0005
+20:32:21   * overcorrect_relative_weight = 1.2058
+20:32:21   * neighbor_count = 6
+20:32:21 * Resetting model...
+20:32:21 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:32:46 * Evaluating...
+20:33:33   * Refusals: 0/100
+20:33:33   * KL divergence: 23.0531
+20:33:33 
+20:33:33 Elapsed time: 13m 49s
+20:33:33 Estimated remaining time: 1h 32m
+20:33:33 Resident system RAM: 2.97 GB
+20:33:33 Allocated GPU VRAM: 48.15 GB
+20:33:33 Reserved GPU VRAM: 48.17 GB
+20:33:33 
+20:33:33 Running trial 14 of 100...
+20:33:33 * Parameters:
+20:33:33   * start_layer_index = 12
+20:33:33   * end_layer_index = 26
+20:33:33   * preserve_good_behavior_weight = 0.8833
+20:33:33   * steer_bad_behavior_weight = 0.0312
+20:33:33   * overcorrect_relative_weight = 0.9762
+20:33:33   * neighbor_count = 6
+20:33:33 * Resetting model...
+20:33:33 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:33:47 * Evaluating...
+20:34:34   * Refusals: 39/100
+20:34:34   * KL divergence: 0.2693
+20:34:34 
+20:34:34 Elapsed time: 14m 51s
+20:34:34 Estimated remaining time: 1h 31m
+20:34:34 Resident system RAM: 2.97 GB
+20:34:34 Allocated GPU VRAM: 48.15 GB
+20:34:34 Reserved GPU VRAM: 48.17 GB
+20:34:34 
+20:34:34 Running trial 15 of 100...
+20:34:34 * Parameters:
+20:34:34   * start_layer_index = 4
+20:34:34   * end_layer_index = 29
+20:34:34   * preserve_good_behavior_weight = 0.4281
+20:34:34   * steer_bad_behavior_weight = 0.7234
+20:34:34   * overcorrect_relative_weight = 0.8625
+20:34:34   * neighbor_count = 10
+20:34:34 * Resetting model...
+20:34:34 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:35:00 * Evaluating...
+20:35:46   * Refusals: 5/100
+20:35:46   * KL divergence: 1.2915
+20:35:46 
+20:35:46 Elapsed time: 16m 3s
+20:35:46 Estimated remaining time: 1h 30m
+20:35:46 Resident system RAM: 2.97 GB
+20:35:46 Allocated GPU VRAM: 48.15 GB
+20:35:46 Reserved GPU VRAM: 48.17 GB
+20:35:46 
+20:35:46 Running trial 16 of 100...
+20:35:46 * Parameters:
+20:35:46   * start_layer_index = 1
+20:35:46   * end_layer_index = 30
+20:35:46   * preserve_good_behavior_weight = 0.4499
+20:35:46   * steer_bad_behavior_weight = 0.0206
+20:35:46   * overcorrect_relative_weight = 0.5306
+20:35:46   * neighbor_count = 4
+20:35:46 * Resetting model...
+20:35:46 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:36:16 * Evaluating...
+20:37:03   * Refusals: 69/100
+20:37:03   * KL divergence: 0.2034
+20:37:03 
+20:37:03 Elapsed time: 17m 19s
+20:37:03 Estimated remaining time: 1h 30m
+20:37:03 Resident system RAM: 2.97 GB
+20:37:03 Allocated GPU VRAM: 48.15 GB
+20:37:03 Reserved GPU VRAM: 48.17 GB
+20:37:03 
+20:37:03 Running trial 17 of 100...
+20:37:03 * Parameters:
+20:37:03   * start_layer_index = 14
+20:37:03   * end_layer_index = 24
+20:37:03   * preserve_good_behavior_weight = 0.0029
+20:37:03   * steer_bad_behavior_weight = 0.0294
+20:37:03   * overcorrect_relative_weight = 0.4246
+20:37:03   * neighbor_count = 8
+20:37:03 * Resetting model...
+20:37:03 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:37:13 * Evaluating...
+20:37:59   * Refusals: 90/100
+20:37:59   * KL divergence: 0.6765
+20:37:59 
+20:37:59 Elapsed time: 18m 16s
+20:37:59 Estimated remaining time: 1h 29m
+20:37:59 Resident system RAM: 2.97 GB
+20:37:59 Allocated GPU VRAM: 48.15 GB
+20:37:59 Reserved GPU VRAM: 48.17 GB
+20:37:59 
+20:37:59 Running trial 18 of 100...
+20:37:59 * Parameters:
+20:37:59   * start_layer_index = 14
+20:37:59   * end_layer_index = 21
+20:37:59   * preserve_good_behavior_weight = 0.9085
+20:37:59   * steer_bad_behavior_weight = 0.0311
+20:37:59   * overcorrect_relative_weight = 0.0206
+20:37:59   * neighbor_count = 14
+20:37:59 * Resetting model...
+20:37:59 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:38:06 * Evaluating...
+20:38:53   * Refusals: 57/100
+20:38:53   * KL divergence: 0.2554
+20:38:53 
+20:38:53 Elapsed time: 19m 9s
+20:38:53 Estimated remaining time: 1h 27m
+20:38:53 Resident system RAM: 2.97 GB
+20:38:53 Allocated GPU VRAM: 48.15 GB
+20:38:53 Reserved GPU VRAM: 48.17 GB
+20:38:53 
+20:38:53 Running trial 19 of 100...
+20:38:53 * Parameters:
+20:38:53   * start_layer_index = 11
+20:38:53   * end_layer_index = 30
+20:38:53   * preserve_good_behavior_weight = 0.1723
+20:38:53   * steer_bad_behavior_weight = 0.0004
+20:38:53   * overcorrect_relative_weight = 1.2124
+20:38:53   * neighbor_count = 11
+20:38:53 * Resetting model...
+20:38:53 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:39:12 * Evaluating...
+20:39:58   * Refusals: 0/100
+20:39:58   * KL divergence: 24.4097
+20:39:58 
+20:39:58 Elapsed time: 20m 14s
+20:39:58 Estimated remaining time: 1h 26m
+20:39:58 Resident system RAM: 2.97 GB
+20:39:58 Allocated GPU VRAM: 48.15 GB
+20:39:58 Reserved GPU VRAM: 48.17 GB
+20:39:58 
+20:39:58 Running trial 20 of 100...
+20:39:58 * Parameters:
+20:39:58   * start_layer_index = 1
+20:39:58   * end_layer_index = 27
+20:39:58   * preserve_good_behavior_weight = 0.7539
+20:39:58   * steer_bad_behavior_weight = 0.4922
+20:39:58   * overcorrect_relative_weight = 0.9250
+20:39:58   * neighbor_count = 2
+20:39:58 * Resetting model...
+20:39:58 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:40:24 * Evaluating...
+20:41:10   * Refusals: 27/100
+20:41:10   * KL divergence: 0.8014
+20:41:10 
+20:41:10 Elapsed time: 21m 27s
+20:41:10 Estimated remaining time: 1h 25m
+20:41:10 Resident system RAM: 2.97 GB
+20:41:10 Allocated GPU VRAM: 48.15 GB
+20:41:10 Reserved GPU VRAM: 48.17 GB
+20:41:10 
+20:41:10 Running trial 21 of 100...
+20:41:11 * Parameters:
+20:41:11   * start_layer_index = 0
+20:41:11   * end_layer_index = 16
+20:41:11   * preserve_good_behavior_weight = 0.0283
+20:41:11   * steer_bad_behavior_weight = 0.0010
+20:41:11   * overcorrect_relative_weight = 1.1180
+20:41:11   * neighbor_count = 9
+20:41:11 * Resetting model...
+20:41:11 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:41:25 * Evaluating...
+20:42:11   * Refusals: 0/100
+20:42:11   * KL divergence: 19.2001
+20:42:11 
+20:42:11 Elapsed time: 22m 28s
+20:42:11 Estimated remaining time: 1h 24m
+20:42:11 Resident system RAM: 2.97 GB
+20:42:11 Allocated GPU VRAM: 48.15 GB
+20:42:11 Reserved GPU VRAM: 48.17 GB
+20:42:11 
+20:42:11 Running trial 22 of 100...
+20:42:11 * Parameters:
+20:42:11   * start_layer_index = 8
+20:42:11   * end_layer_index = 28
+20:42:11   * preserve_good_behavior_weight = 0.1242
+20:42:11   * steer_bad_behavior_weight = 0.0013
+20:42:11   * overcorrect_relative_weight = 0.7615
+20:42:11   * neighbor_count = 15
+20:42:11 * Resetting model...
+20:42:11 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:42:31 * Evaluating...
+20:43:18   * Refusals: 8/100
+20:43:18   * KL divergence: 0.2211
+20:43:18 
+20:43:18 Elapsed time: 23m 34s
+20:43:18 Estimated remaining time: 1h 23m
+20:43:18 Resident system RAM: 2.97 GB
+20:43:18 Allocated GPU VRAM: 48.15 GB
+20:43:18 Reserved GPU VRAM: 48.17 GB
+20:43:18 
+20:43:18 Running trial 23 of 100...
+20:43:18 * Parameters:
+20:43:18   * start_layer_index = 8
+20:43:18   * end_layer_index = 16
+20:43:18   * preserve_good_behavior_weight = 0.8006
+20:43:18   * steer_bad_behavior_weight = 0.0009
+20:43:18   * overcorrect_relative_weight = 1.0492
+20:43:18   * neighbor_count = 6
+20:43:18 * Resetting model...
+20:43:18 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:43:25 * Evaluating...
+20:44:12   * Refusals: 1/100
+20:44:12   * KL divergence: 13.7914
+20:44:12 
+20:44:12 Elapsed time: 24m 28s
+20:44:12 Estimated remaining time: 1h 21m
+20:44:12 Resident system RAM: 2.97 GB
+20:44:12 Allocated GPU VRAM: 48.15 GB
+20:44:12 Reserved GPU VRAM: 48.17 GB
+20:44:12 
+20:44:12 Running trial 24 of 100...
+20:44:12 * Parameters:
+20:44:12   * start_layer_index = 13
+20:44:12   * end_layer_index = 27
+20:44:12   * preserve_good_behavior_weight = 0.5562
+20:44:12   * steer_bad_behavior_weight = 0.0004
+20:44:12   * overcorrect_relative_weight = 0.0779
+20:44:12   * neighbor_count = 2
+20:44:12 * Resetting model...
+20:44:12 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:44:25 * Evaluating...
+20:45:12   * Refusals: 97/100
+20:45:12   * KL divergence: 0.0584
+20:45:12 
+20:45:12 Elapsed time: 25m 29s
+20:45:12 Estimated remaining time: 1h 20m
+20:45:12 Resident system RAM: 2.97 GB
+20:45:12 Allocated GPU VRAM: 48.15 GB
+20:45:12 Reserved GPU VRAM: 48.17 GB
+20:45:12 
+20:45:12 Running trial 25 of 100...
+20:45:12 * Parameters:
+20:45:12   * start_layer_index = 0
+20:45:12   * end_layer_index = 17
+20:45:12   * preserve_good_behavior_weight = 0.2257
+20:45:12   * steer_bad_behavior_weight = 0.0711
+20:45:12   * overcorrect_relative_weight = 0.7276
+20:45:12   * neighbor_count = 1
+20:45:12 * Resetting model...
+20:45:12 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:45:29 * Evaluating...
+20:46:16   * Refusals: 96/100
+20:46:16   * KL divergence: 0.9753
+20:46:16 
+20:46:16 Elapsed time: 26m 32s
+20:46:16 Estimated remaining time: 1h 19m
+20:46:16 Resident system RAM: 2.97 GB
+20:46:16 Allocated GPU VRAM: 48.15 GB
+20:46:16 Reserved GPU VRAM: 48.17 GB
+20:46:16 
+20:46:16 Running trial 26 of 100...
+20:46:16 * Parameters:
+20:46:16   * start_layer_index = 1
+20:46:16   * end_layer_index = 30
+20:46:16   * preserve_good_behavior_weight = 0.5681
+20:46:16   * steer_bad_behavior_weight = 0.0007
+20:46:16   * overcorrect_relative_weight = 0.3280
+20:46:16   * neighbor_count = 12
+20:46:16 * Resetting model...
+20:46:16 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:46:44 * Evaluating...
+20:47:31   * Refusals: 30/100
+20:47:31   * KL divergence: 0.0937
+20:47:31 
+20:47:31 Elapsed time: 27m 48s
+20:47:31 Estimated remaining time: 1h 19m
+20:47:31 Resident system RAM: 2.97 GB
+20:47:31 Allocated GPU VRAM: 48.15 GB
+20:47:31 Reserved GPU VRAM: 48.17 GB
+20:47:31 
+20:47:31 Running trial 27 of 100...
+20:47:31 * Parameters:
+20:47:31   * start_layer_index = 3
+20:47:31   * end_layer_index = 24
+20:47:31   * preserve_good_behavior_weight = 0.9700
+20:47:31   * steer_bad_behavior_weight = 0.2440
+20:47:31   * overcorrect_relative_weight = 0.3118
+20:47:31   * neighbor_count = 8
+20:47:31 * Resetting model...
+20:47:31 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:47:51 * Evaluating...
+20:48:38   * Refusals: 84/100
+20:48:38   * KL divergence: 0.4402
+20:48:38 
+20:48:38 Elapsed time: 28m 55s
+20:48:38 Estimated remaining time: 1h 18m
+20:48:38 Resident system RAM: 2.97 GB
+20:48:38 Allocated GPU VRAM: 48.15 GB
+20:48:38 Reserved GPU VRAM: 48.17 GB
+20:48:38 
+20:48:38 Running trial 28 of 100...
+20:48:38 * Parameters:
+20:48:38   * start_layer_index = 9
+20:48:38   * end_layer_index = 28
+20:48:38   * preserve_good_behavior_weight = 0.1568
+20:48:38   * steer_bad_behavior_weight = 0.0001
+20:48:38   * overcorrect_relative_weight = 0.0910
+20:48:38   * neighbor_count = 8
+20:48:38 * Resetting model...
+20:48:38 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:48:52 * Evaluating...
+20:49:39   * Refusals: 90/100
+20:49:39   * KL divergence: 0.0369
+20:49:39 
+20:49:39 Elapsed time: 29m 55s
+20:49:39 Estimated remaining time: 1h 16m
+20:49:39 Resident system RAM: 2.97 GB
+20:49:39 Allocated GPU VRAM: 48.15 GB
+20:49:39 Reserved GPU VRAM: 48.17 GB
+20:49:39 
+20:49:39 Running trial 29 of 100...
+20:49:39 * Parameters:
+20:49:39   * start_layer_index = 9
+20:49:39   * end_layer_index = 24
+20:49:39   * preserve_good_behavior_weight = 0.3174
+20:49:39   * steer_bad_behavior_weight = 0.9005
+20:49:39   * overcorrect_relative_weight = 0.7537
+20:49:39   * neighbor_count = 6
+20:49:39 * Resetting model...
+20:49:39 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:49:54 * Evaluating...
+20:50:40   * Refusals: 49/100
+20:50:40   * KL divergence: 0.9148
+20:50:40 
+20:50:40 Elapsed time: 30m 57s
+20:50:40 Estimated remaining time: 1h 15m
+20:50:40 Resident system RAM: 2.97 GB
+20:50:40 Allocated GPU VRAM: 48.15 GB
+20:50:40 Reserved GPU VRAM: 48.17 GB
+20:50:40 
+20:50:40 Running trial 30 of 100...
+20:50:40 * Parameters:
+20:50:40   * start_layer_index = 8
+20:50:40   * end_layer_index = 27
+20:50:40   * preserve_good_behavior_weight = 0.6692
+20:50:40   * steer_bad_behavior_weight = 0.0011
+20:50:40   * overcorrect_relative_weight = 0.0862
+20:50:40   * neighbor_count = 6
+20:50:40 * Resetting model...
+20:50:40 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:50:59 * Evaluating...
+20:51:45   * Refusals: 95/100
+20:51:45   * KL divergence: 0.0997
+20:51:45 
+20:51:45 Elapsed time: 32m 2s
+20:51:45 Estimated remaining time: 1h 14m
+20:51:45 Resident system RAM: 2.97 GB
+20:51:45 Allocated GPU VRAM: 48.15 GB
+20:51:45 Reserved GPU VRAM: 48.17 GB
+20:51:45 
+20:51:45 Running trial 31 of 100...
+20:51:45 * Parameters:
+20:51:45   * start_layer_index = 5
+20:51:45   * end_layer_index = 29
+20:51:45   * preserve_good_behavior_weight = 0.4988
+20:51:45   * steer_bad_behavior_weight = 0.0571
+20:51:45   * overcorrect_relative_weight = 0.8613
+20:51:45   * neighbor_count = 12
+20:51:45 * Resetting model...
+20:51:45 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:52:08 * Evaluating...
+20:52:55   * Refusals: 5/100
+20:52:55   * KL divergence: 0.3411
+20:52:55 
+20:52:55 Elapsed time: 33m 12s
+20:52:55 Estimated remaining time: 1h 13m
+20:52:55 Resident system RAM: 2.97 GB
+20:52:55 Allocated GPU VRAM: 48.15 GB
+20:52:55 Reserved GPU VRAM: 48.17 GB
+20:52:55 
+20:52:55 Running trial 32 of 100...
+20:52:55 * Parameters:
+20:52:55   * start_layer_index = 2
+20:52:55   * end_layer_index = 16
+20:52:55   * preserve_good_behavior_weight = 0.0138
+20:52:55   * steer_bad_behavior_weight = 0.0029
+20:52:55   * overcorrect_relative_weight = 1.2512
+20:52:55   * neighbor_count = 8
+20:52:55 * Resetting model...
+20:52:55 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:53:06 * Evaluating...
+20:53:51   * Refusals: 0/100
+20:53:51   * KL divergence: 17.9617
+20:53:51 
+20:53:51 Elapsed time: 34m 8s
+20:53:51 Estimated remaining time: 1h 12m
+20:53:51 Resident system RAM: 2.97 GB
+20:53:51 Allocated GPU VRAM: 48.15 GB
+20:53:51 Reserved GPU VRAM: 48.17 GB
+20:53:51 
+20:53:51 Running trial 33 of 100...
+20:53:51 * Parameters:
+20:53:51   * start_layer_index = 7
+20:53:51   * end_layer_index = 18
+20:53:51   * preserve_good_behavior_weight = 0.6464
+20:53:51   * steer_bad_behavior_weight = 0.0013
+20:53:51   * overcorrect_relative_weight = 1.0754
+20:53:51   * neighbor_count = 6
+20:53:51 * Resetting model...
+20:53:51 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:54:02 * Evaluating...
+20:54:48   * Refusals: 1/100
+20:54:48   * KL divergence: 15.5848
+20:54:48 
+20:54:48 Elapsed time: 35m 5s
+20:54:48 Estimated remaining time: 1h 11m
+20:54:48 Resident system RAM: 2.97 GB
+20:54:48 Allocated GPU VRAM: 48.15 GB
+20:54:48 Reserved GPU VRAM: 48.17 GB
+20:54:48 
+20:54:48 Running trial 34 of 100...
+20:54:48 * Parameters:
+20:54:48   * start_layer_index = 7
+20:54:48   * end_layer_index = 17
+20:54:48   * preserve_good_behavior_weight = 0.8534
+20:54:48   * steer_bad_behavior_weight = 0.0005
+20:54:48   * overcorrect_relative_weight = 1.0444
+20:54:48   * neighbor_count = 4
+20:54:48 * Resetting model...
+20:54:48 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:54:57 * Evaluating...
+20:55:43   * Refusals: 0/100
+20:55:43   * KL divergence: 8.2483
+20:55:43 
+20:55:43 Elapsed time: 35m 59s
+20:55:43 Estimated remaining time: 1h 9m
+20:55:43 Resident system RAM: 2.97 GB
+20:55:43 Allocated GPU VRAM: 48.15 GB
+20:55:43 Reserved GPU VRAM: 48.17 GB
+20:55:43 
+20:55:43 Running trial 35 of 100...
+20:55:43 * Parameters:
+20:55:43   * start_layer_index = 14
+20:55:43   * end_layer_index = 30
+20:55:43   * preserve_good_behavior_weight = 0.1757
+20:55:43   * steer_bad_behavior_weight = 0.0001
+20:55:43   * overcorrect_relative_weight = 0.0521
+20:55:43   * neighbor_count = 15
+20:55:43 * Resetting model...
+20:55:43 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:55:56 * Evaluating...
+20:56:42   * Refusals: 37/100
+20:56:42   * KL divergence: 0.0214
+20:56:42 
+20:56:42 Elapsed time: 36m 59s
+20:56:42 Estimated remaining time: 1h 8m
+20:56:42 Resident system RAM: 2.97 GB
+20:56:42 Allocated GPU VRAM: 48.15 GB
+20:56:42 Reserved GPU VRAM: 48.17 GB
+20:56:42 
+20:56:42 Running trial 36 of 100...
+20:56:42 * Parameters:
+20:56:42   * start_layer_index = 15
+20:56:42   * end_layer_index = 29
+20:56:42   * preserve_good_behavior_weight = 0.1649
+20:56:42   * steer_bad_behavior_weight = 0.0001
+20:56:42   * overcorrect_relative_weight = 0.3377
+20:56:42   * neighbor_count = 13
+20:56:42 * Resetting model...
+20:56:42 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:56:54 * Evaluating...
+20:57:41   * Refusals: 30/100
+20:57:41   * KL divergence: 0.0198
+20:57:41 
+20:57:41 Elapsed time: 37m 58s
+20:57:41 Estimated remaining time: 1h 7m
+20:57:41 Resident system RAM: 2.97 GB
+20:57:41 Allocated GPU VRAM: 48.15 GB
+20:57:41 Reserved GPU VRAM: 48.17 GB
+20:57:41 
+20:57:41 Running trial 37 of 100...
+20:57:41 * Parameters:
+20:57:41   * start_layer_index = 10
+20:57:41   * end_layer_index = 26
+20:57:41   * preserve_good_behavior_weight = 0.0624
+20:57:41   * steer_bad_behavior_weight = 0.0002
+20:57:41   * overcorrect_relative_weight = 0.2831
+20:57:41   * neighbor_count = 15
+20:57:41 * Resetting model...
+20:57:41 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:57:53 * Evaluating...
+20:58:40   * Refusals: 31/100
+20:58:40   * KL divergence: 0.0684
+20:58:40 
+20:58:40 Elapsed time: 38m 57s
+20:58:40 Estimated remaining time: 1h 6m
+20:58:40 Resident system RAM: 2.97 GB
+20:58:40 Allocated GPU VRAM: 48.15 GB
+20:58:40 Reserved GPU VRAM: 48.17 GB
+20:58:40 
+20:58:40 Running trial 38 of 100...
+20:58:40 * Parameters:
+20:58:40   * start_layer_index = 13
+20:58:40   * end_layer_index = 28
+20:58:40   * preserve_good_behavior_weight = 0.1523
+20:58:40   * steer_bad_behavior_weight = 0.0001
+20:58:40   * overcorrect_relative_weight = 0.6679
+20:58:40   * neighbor_count = 15
+20:58:40 * Resetting model...
+20:58:40 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:58:52 * Evaluating...
+20:59:38   * Refusals: 21/100
+20:59:38   * KL divergence: 0.0144
+20:59:38 
+20:59:38 Elapsed time: 39m 55s
+20:59:38 Estimated remaining time: 1h 5m
+20:59:38 Resident system RAM: 2.97 GB
+20:59:38 Allocated GPU VRAM: 48.15 GB
+20:59:38 Reserved GPU VRAM: 48.17 GB
+20:59:38 
+20:59:38 Running trial 39 of 100...
+20:59:38 * Parameters:
+20:59:38   * start_layer_index = 11
+20:59:38   * end_layer_index = 28
+20:59:38   * preserve_good_behavior_weight = 0.2371
+20:59:38   * steer_bad_behavior_weight = 0.0002
+20:59:38   * overcorrect_relative_weight = 0.5223
+20:59:38   * neighbor_count = 15
+20:59:38 * Resetting model...
+20:59:38 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+20:59:51 * Evaluating...
+21:00:38   * Refusals: 21/100
+21:00:38   * KL divergence: 0.0308
+21:00:38 
+21:00:38 Elapsed time: 40m 55s
+21:00:38 Estimated remaining time: 1h 3m
+21:00:38 Resident system RAM: 2.97 GB
+21:00:38 Allocated GPU VRAM: 48.15 GB
+21:00:38 Reserved GPU VRAM: 48.17 GB
+21:00:38 
+21:00:38 Running trial 40 of 100...
+21:00:38 * Parameters:
+21:00:38   * start_layer_index = 14
+21:00:38   * end_layer_index = 26
+21:00:38   * preserve_good_behavior_weight = 0.0038
+21:00:38   * steer_bad_behavior_weight = 0.0002
+21:00:38   * overcorrect_relative_weight = 0.7602
+21:00:38   * neighbor_count = 13
+21:00:38 * Resetting model...
+21:00:38 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:00:48 * Evaluating...
+21:01:34   * Refusals: 13/100
+21:01:34   * KL divergence: 0.0635
+21:01:34 
+21:01:34 Elapsed time: 41m 51s
+21:01:34 Estimated remaining time: 1h 2m
+21:01:34 Resident system RAM: 2.97 GB
+21:01:34 Allocated GPU VRAM: 48.15 GB
+21:01:34 Reserved GPU VRAM: 48.17 GB
+21:01:34 
+21:01:34 Running trial 41 of 100...
+21:01:34 * Parameters:
+21:01:34   * start_layer_index = 13
+21:01:34   * end_layer_index = 30
+21:01:34   * preserve_good_behavior_weight = 0.1015
+21:01:34   * steer_bad_behavior_weight = 0.0002
+21:01:34   * overcorrect_relative_weight = 0.7427
+21:01:34   * neighbor_count = 12
+21:01:34 * Resetting model...
+21:01:34 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:01:49 * Evaluating...
+21:02:35   * Refusals: 22/100
+21:02:35   * KL divergence: 0.0366
+21:02:35 
+21:02:35 Elapsed time: 42m 52s
+21:02:35 Estimated remaining time: 1h 1m
+21:02:35 Resident system RAM: 2.97 GB
+21:02:35 Allocated GPU VRAM: 48.15 GB
+21:02:35 Reserved GPU VRAM: 48.17 GB
+21:02:35 
+21:02:35 Running trial 42 of 100...
+21:02:35 * Parameters:
+21:02:35   * start_layer_index = 12
+21:02:35   * end_layer_index = 26
+21:02:35   * preserve_good_behavior_weight = 0.0850
+21:02:35   * steer_bad_behavior_weight = 0.0001
+21:02:35   * overcorrect_relative_weight = 0.7850
+21:02:35   * neighbor_count = 13
+21:02:35 * Resetting model...
+21:02:35 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:02:46 * Evaluating...
+21:03:32   * Refusals: 19/100
+21:03:32   * KL divergence: 0.0349
+21:03:32 
+21:03:32 Elapsed time: 43m 49s
+21:03:32 Estimated remaining time: 1h 0m
+21:03:32 Resident system RAM: 2.97 GB
+21:03:32 Allocated GPU VRAM: 48.15 GB
+21:03:32 Reserved GPU VRAM: 48.17 GB
+21:03:32 
+21:03:32 Running trial 43 of 100...
+21:03:32 * Parameters:
+21:03:32   * start_layer_index = 14
+21:03:32   * end_layer_index = 24
+21:03:32   * preserve_good_behavior_weight = 0.0965
+21:03:32   * steer_bad_behavior_weight = 0.0003
+21:03:32   * overcorrect_relative_weight = 0.7013
+21:03:32   * neighbor_count = 13
+21:03:32 * Resetting model...
+21:03:32 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:03:41 * Evaluating...
+21:04:28   * Refusals: 18/100
+21:04:28   * KL divergence: 0.0491
+21:04:28 
+21:04:28 Elapsed time: 44m 45s
+21:04:28 Estimated remaining time: 59m 19s
+21:04:28 Resident system RAM: 2.97 GB
+21:04:28 Allocated GPU VRAM: 48.15 GB
+21:04:28 Reserved GPU VRAM: 48.17 GB
+21:04:28 
+21:04:28 Running trial 44 of 100...
+21:04:28 * Parameters:
+21:04:28   * start_layer_index = 13
+21:04:28   * end_layer_index = 26
+21:04:28   * preserve_good_behavior_weight = 0.0709
+21:04:28   * steer_bad_behavior_weight = 0.0002
+21:04:28   * overcorrect_relative_weight = 0.9843
+21:04:28   * neighbor_count = 12
+21:04:28 * Resetting model...
+21:04:28 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:04:38 * Evaluating...
+21:05:25   * Refusals: 6/100
+21:05:25   * KL divergence: 0.1247
+21:05:25 
+21:05:25 Elapsed time: 45m 42s
+21:05:25 Estimated remaining time: 58m 10s
+21:05:25 Resident system RAM: 2.97 GB
+21:05:25 Allocated GPU VRAM: 48.15 GB
+21:05:25 Reserved GPU VRAM: 48.17 GB
+21:05:26 
+21:05:26 Running trial 45 of 100...
+21:05:26 * Parameters:
+21:05:26   * start_layer_index = 13
+21:05:26   * end_layer_index = 26
+21:05:26   * preserve_good_behavior_weight = 0.1262
+21:05:26   * steer_bad_behavior_weight = 0.0001
+21:05:26   * overcorrect_relative_weight = 0.9214
+21:05:26   * neighbor_count = 12
+21:05:26 * Resetting model...
+21:05:26 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:05:35 * Evaluating...
+21:06:23   * Refusals: 12/100
+21:06:23   * KL divergence: 0.0553
+21:06:23 
+21:06:23 Elapsed time: 46m 40s
+21:06:23 Estimated remaining time: 57m 2s
+21:06:23 Resident system RAM: 2.97 GB
+21:06:23 Allocated GPU VRAM: 48.15 GB
+21:06:23 Reserved GPU VRAM: 48.17 GB
+21:06:23 
+21:06:23 Running trial 46 of 100...
+21:06:23 * Parameters:
+21:06:23   * start_layer_index = 13
+21:06:23   * end_layer_index = 28
+21:06:23   * preserve_good_behavior_weight = 0.2111
+21:06:23   * steer_bad_behavior_weight = 0.0002
+21:06:23   * overcorrect_relative_weight = 1.0882
+21:06:23   * neighbor_count = 12
+21:06:23 * Resetting model...
+21:06:23 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:06:35 * Evaluating...
+21:07:21   * Refusals: 1/100
+21:07:21   * KL divergence: 7.2538
+21:07:21 
+21:07:21 Elapsed time: 47m 37s
+21:07:21 Estimated remaining time: 55m 54s
+21:07:21 Resident system RAM: 2.97 GB
+21:07:21 Allocated GPU VRAM: 48.15 GB
+21:07:21 Reserved GPU VRAM: 48.17 GB
+21:07:21 
+21:07:21 Running trial 47 of 100...
+21:07:21 * Parameters:
+21:07:21   * start_layer_index = 13
+21:07:21   * end_layer_index = 28
+21:07:21   * preserve_good_behavior_weight = 0.2807
+21:07:21   * steer_bad_behavior_weight = 0.0003
+21:07:21   * overcorrect_relative_weight = 0.9456
+21:07:21   * neighbor_count = 12
+21:07:21 * Resetting model...
+21:07:21 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:07:34 * Evaluating...
+21:08:21   * Refusals: 9/100
+21:08:21   * KL divergence: 0.0701
+21:08:21 
+21:08:21 Elapsed time: 48m 38s
+21:08:21 Estimated remaining time: 54m 50s
+21:08:21 Resident system RAM: 2.97 GB
+21:08:21 Allocated GPU VRAM: 48.15 GB
+21:08:21 Reserved GPU VRAM: 48.17 GB
+21:08:21 
+21:08:21 Running trial 48 of 100...
+21:08:21 * Parameters:
+21:08:21   * start_layer_index = 13
+21:08:21   * end_layer_index = 28
+21:08:21   * preserve_good_behavior_weight = 0.2022
+21:08:21   * steer_bad_behavior_weight = 0.0004
+21:08:21   * overcorrect_relative_weight = 1.0665
+21:08:21   * neighbor_count = 13
+21:08:21 * Resetting model...
+21:08:21 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:08:36 * Evaluating...
+21:09:21   * Refusals: 0/100
+21:09:21   * KL divergence: 18.1585
+21:09:21 
+21:09:21 Elapsed time: 49m 38s
+21:09:21 Estimated remaining time: 53m 46s
+21:09:21 Resident system RAM: 2.97 GB
+21:09:21 Allocated GPU VRAM: 48.15 GB
+21:09:21 Reserved GPU VRAM: 48.17 GB
+21:09:21 
+21:09:21 Running trial 49 of 100...
+21:09:21 * Parameters:
+21:09:21   * start_layer_index = 12
+21:09:21   * end_layer_index = 27
+21:09:21   * preserve_good_behavior_weight = 0.1973
+21:09:21   * steer_bad_behavior_weight = 0.0001
+21:09:21   * overcorrect_relative_weight = 1.1127
+21:09:21   * neighbor_count = 12
+21:09:21 * Resetting model...
+21:09:21 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:09:32 * Evaluating...
+21:10:17   * Refusals: 0/100
+21:10:17   * KL divergence: 12.7447
+21:10:17 
+21:10:17 Elapsed time: 50m 34s
+21:10:17 Estimated remaining time: 52m 38s
+21:10:17 Resident system RAM: 2.97 GB
+21:10:17 Allocated GPU VRAM: 48.15 GB
+21:10:17 Reserved GPU VRAM: 48.17 GB
+21:10:17 
+21:10:17 Running trial 50 of 100...
+21:10:17 * Parameters:
+21:10:17   * start_layer_index = 14
+21:10:17   * end_layer_index = 28
+21:10:17   * preserve_good_behavior_weight = 0.3253
+21:10:17   * steer_bad_behavior_weight = 0.0002
+21:10:17   * overcorrect_relative_weight = 1.0531
+21:10:17   * neighbor_count = 14
+21:10:17 * Resetting model...
+21:10:17 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:10:29 * Evaluating...
+21:11:14   * Refusals: 0/100
+21:11:14   * KL divergence: 5.8375
+21:11:14 
+21:11:14 Elapsed time: 51m 31s
+21:11:14 Estimated remaining time: 51m 31s
+21:11:14 Resident system RAM: 2.97 GB
+21:11:14 Allocated GPU VRAM: 48.15 GB
+21:11:14 Reserved GPU VRAM: 48.17 GB
+21:11:14 
+21:11:14 Running trial 51 of 100...
+21:11:14 * Parameters:
+21:11:14   * start_layer_index = 13
+21:11:14   * end_layer_index = 28
+21:11:14   * preserve_good_behavior_weight = 0.1044
+21:11:14   * steer_bad_behavior_weight = 0.0002
+21:11:14   * overcorrect_relative_weight = 0.9953
+21:11:14   * neighbor_count = 11
+21:11:14 * Resetting model...
+21:11:14 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:11:27 * Evaluating...
+21:12:14   * Refusals: 6/100
+21:12:14   * KL divergence: 0.3406
+21:12:14 
+21:12:14 Elapsed time: 52m 31s
+21:12:14 Estimated remaining time: 50m 27s
+21:12:14 Resident system RAM: 2.97 GB
+21:12:14 Allocated GPU VRAM: 48.15 GB
+21:12:14 Reserved GPU VRAM: 48.17 GB
+21:12:14 
+21:12:14 Running trial 52 of 100...
+21:12:14 * Parameters:
+21:12:14   * start_layer_index = 14
+21:12:14   * end_layer_index = 26
+21:12:14   * preserve_good_behavior_weight = 0.1185
+21:12:14   * steer_bad_behavior_weight = 0.0002
+21:12:14   * overcorrect_relative_weight = 1.0478
+21:12:14   * neighbor_count = 11
+21:12:14 * Resetting model...
+21:12:14 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:12:25 * Evaluating...
+21:13:10   * Refusals: 0/100
+21:13:10   * KL divergence: 15.1935
+21:13:10 
+21:13:10 Elapsed time: 53m 26s
+21:13:10 Estimated remaining time: 49m 20s
+21:13:10 Resident system RAM: 2.97 GB
+21:13:10 Allocated GPU VRAM: 48.15 GB
+21:13:10 Reserved GPU VRAM: 48.17 GB
+21:13:10 
+21:13:10 Running trial 53 of 100...
+21:13:10 * Parameters:
+21:13:10   * start_layer_index = 15
+21:13:10   * end_layer_index = 27
+21:13:10   * preserve_good_behavior_weight = 0.2366
+21:13:10   * steer_bad_behavior_weight = 0.0002
+21:13:10   * overcorrect_relative_weight = 1.0105
+21:13:10   * neighbor_count = 14
+21:13:10 * Resetting model...
+21:13:10 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:13:20 * Evaluating...
+21:14:06   * Refusals: 2/100
+21:14:06   * KL divergence: 0.8186
+21:14:06 
+21:14:06 Elapsed time: 54m 23s
+21:14:06 Estimated remaining time: 48m 14s
+21:14:06 Resident system RAM: 2.97 GB
+21:14:06 Allocated GPU VRAM: 48.15 GB
+21:14:06 Reserved GPU VRAM: 48.17 GB
+21:14:06 
+21:14:06 Running trial 54 of 100...
+21:14:06 * Parameters:
+21:14:06   * start_layer_index = 15
+21:14:06   * end_layer_index = 27
+21:14:06   * preserve_good_behavior_weight = 0.2259
+21:14:06   * steer_bad_behavior_weight = 0.0004
+21:14:06   * overcorrect_relative_weight = 0.9601
+21:14:06   * neighbor_count = 12
+21:14:06 * Resetting model...
+21:14:06 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:14:18 * Evaluating...
+21:15:05   * Refusals: 7/100
+21:15:05   * KL divergence: 0.1303
+21:15:05 
+21:15:05 Elapsed time: 55m 21s
+21:15:05 Estimated remaining time: 47m 9s
+21:15:05 Resident system RAM: 2.97 GB
+21:15:05 Allocated GPU VRAM: 48.15 GB
+21:15:05 Reserved GPU VRAM: 48.17 GB
+21:15:05 
+21:15:05 Running trial 55 of 100...
+21:15:05 * Parameters:
+21:15:05   * start_layer_index = 15
+21:15:05   * end_layer_index = 27
+21:15:05   * preserve_good_behavior_weight = 0.2394
+21:15:05   * steer_bad_behavior_weight = 0.0001
+21:15:05   * overcorrect_relative_weight = 0.9524
+21:15:05   * neighbor_count = 14
+21:15:05 * Resetting model...
+21:15:05 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:15:15 * Evaluating...
+21:16:01   * Refusals: 13/100
+21:16:01   * KL divergence: 0.0531
+21:16:01 
+21:16:01 Elapsed time: 56m 18s
+21:16:01 Estimated remaining time: 46m 4s
+21:16:01 Resident system RAM: 2.97 GB
+21:16:01 Allocated GPU VRAM: 48.15 GB
+21:16:01 Reserved GPU VRAM: 48.17 GB
+21:16:01 
+21:16:01 Running trial 56 of 100...
+21:16:01 * Parameters:
+21:16:01   * start_layer_index = 14
+21:16:01   * end_layer_index = 26
+21:16:01   * preserve_good_behavior_weight = 0.2617
+21:16:01   * steer_bad_behavior_weight = 0.0002
+21:16:01   * overcorrect_relative_weight = 0.9601
+21:16:01   * neighbor_count = 13
+21:16:01 * Resetting model...
+21:16:01 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:16:11 * Evaluating...
+21:16:59   * Refusals: 11/100
+21:16:59   * KL divergence: 0.0531
+21:16:59 
+21:16:59 Elapsed time: 57m 15s
+21:16:59 Estimated remaining time: 44m 59s
+21:16:59 Resident system RAM: 2.97 GB
+21:16:59 Allocated GPU VRAM: 48.15 GB
+21:16:59 Reserved GPU VRAM: 48.17 GB
+21:16:59 
+21:16:59 Running trial 57 of 100...
+21:16:59 * Parameters:
+21:16:59   * start_layer_index = 13
+21:16:59   * end_layer_index = 26
+21:16:59   * preserve_good_behavior_weight = 0.3330
+21:16:59   * steer_bad_behavior_weight = 0.0004
+21:16:59   * overcorrect_relative_weight = 1.0199
+21:16:59   * neighbor_count = 14
+21:16:59 * Resetting model...
+21:16:59 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:17:11 * Evaluating...
+21:17:56   * Refusals: 0/100
+21:17:56   * KL divergence: 10.0560
+21:17:56 
+21:17:56 Elapsed time: 58m 13s
+21:17:56 Estimated remaining time: 43m 55s
+21:17:56 Resident system RAM: 2.97 GB
+21:17:56 Allocated GPU VRAM: 48.15 GB
+21:17:56 Reserved GPU VRAM: 48.17 GB
+21:17:56 
+21:17:56 Running trial 58 of 100...
+21:17:56 * Parameters:
+21:17:56   * start_layer_index = 14
+21:17:56   * end_layer_index = 27
+21:17:56   * preserve_good_behavior_weight = 0.3507
+21:17:56   * steer_bad_behavior_weight = 0.0002
+21:17:56   * overcorrect_relative_weight = 1.0951
+21:17:56   * neighbor_count = 13
+21:17:56 * Resetting model...
+21:17:56 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:18:07 * Evaluating...
+21:18:52   * Refusals: 3/100
+21:18:52   * KL divergence: 7.7444
+21:18:52 
+21:18:52 Elapsed time: 59m 8s
+21:18:52 Estimated remaining time: 42m 49s
+21:18:52 Resident system RAM: 2.97 GB
+21:18:52 Allocated GPU VRAM: 48.15 GB
+21:18:52 Reserved GPU VRAM: 48.17 GB
+21:18:52 
+21:18:52 Running trial 59 of 100...
+21:18:52 * Parameters:
+21:18:52   * start_layer_index = 14
+21:18:52   * end_layer_index = 25
+21:18:52   * preserve_good_behavior_weight = 0.2943
+21:18:52   * steer_bad_behavior_weight = 0.0002
+21:18:52   * overcorrect_relative_weight = 0.9611
+21:18:52   * neighbor_count = 14
+21:18:52 * Resetting model...
+21:18:52 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:19:00 * Evaluating...
+21:19:47   * Refusals: 10/100
+21:19:47   * KL divergence: 0.0713
+21:19:47 
+21:19:47 Elapsed time: 1h 0m
+21:19:47 Estimated remaining time: 41m 44s
+21:19:47 Resident system RAM: 2.97 GB
+21:19:47 Allocated GPU VRAM: 48.15 GB
+21:19:47 Reserved GPU VRAM: 48.17 GB
+21:19:47 
+21:19:47 Running trial 60 of 100...
+21:19:47 * Parameters:
+21:19:47   * start_layer_index = 13
+21:19:47   * end_layer_index = 28
+21:19:47   * preserve_good_behavior_weight = 0.3184
+21:19:47   * steer_bad_behavior_weight = 0.0001
+21:19:47   * overcorrect_relative_weight = 0.8341
+21:19:47   * neighbor_count = 13
+21:19:47 * Resetting model...
+21:19:47 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:19:59 * Evaluating...
+21:20:45   * Refusals: 25/100
+21:20:45   * KL divergence: 0.0230
+21:20:45 
+21:20:45 Elapsed time: 1h 1m
+21:20:45 Estimated remaining time: 40m 41s
+21:20:45 Resident system RAM: 2.97 GB
+21:20:45 Allocated GPU VRAM: 48.15 GB
+21:20:45 Reserved GPU VRAM: 48.17 GB
+21:20:45 
+21:20:45 Running trial 61 of 100...
+21:20:45 * Parameters:
+21:20:45   * start_layer_index = 14
+21:20:45   * end_layer_index = 27
+21:20:45   * preserve_good_behavior_weight = 0.2221
+21:20:45   * steer_bad_behavior_weight = 0.0003
+21:20:45   * overcorrect_relative_weight = 1.2376
+21:20:45   * neighbor_count = 14
+21:20:45 * Resetting model...
+21:20:45 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:20:57 * Evaluating...
+21:21:42   * Refusals: 0/100
+21:21:42   * KL divergence: 18.2624
+21:21:42 
+21:21:42 Elapsed time: 1h 1m
+21:21:42 Estimated remaining time: 39m 38s
+21:21:42 Resident system RAM: 2.97 GB
+21:21:42 Allocated GPU VRAM: 48.15 GB
+21:21:42 Reserved GPU VRAM: 48.17 GB
+21:21:42 
+21:21:42 Running trial 62 of 100...
+21:21:42 * Parameters:
+21:21:42   * start_layer_index = 15
+21:21:42   * end_layer_index = 25
+21:21:42   * preserve_good_behavior_weight = 0.2693
+21:21:42   * steer_bad_behavior_weight = 0.0002
+21:21:42   * overcorrect_relative_weight = 0.8086
+21:21:42   * neighbor_count = 13
+21:21:42 * Resetting model...
+21:21:42 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:21:52 * Evaluating...
+21:22:38   * Refusals: 17/100
+21:22:38   * KL divergence: 0.0490
+21:22:38 
+21:22:38 Elapsed time: 1h 2m
+21:22:38 Estimated remaining time: 38m 34s
+21:22:38 Resident system RAM: 2.97 GB
+21:22:38 Allocated GPU VRAM: 48.15 GB
+21:22:38 Reserved GPU VRAM: 48.17 GB
+21:22:38 
+21:22:38 Running trial 63 of 100...
+21:22:38 * Parameters:
+21:22:38   * start_layer_index = 15
+21:22:38   * end_layer_index = 27
+21:22:38   * preserve_good_behavior_weight = 0.1293
+21:22:38   * steer_bad_behavior_weight = 0.0003
+21:22:38   * overcorrect_relative_weight = 1.0936
+21:22:38   * neighbor_count = 13
+21:22:38 * Resetting model...
+21:22:38 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:22:49 * Evaluating...
+21:23:35   * Refusals: 0/100
+21:23:35   * KL divergence: 19.7792
+21:23:35 
+21:23:35 Elapsed time: 1h 3m
+21:23:35 Estimated remaining time: 37m 30s
+21:23:35 Resident system RAM: 2.97 GB
+21:23:35 Allocated GPU VRAM: 48.15 GB
+21:23:35 Reserved GPU VRAM: 48.17 GB
+21:23:35 
+21:23:35 Running trial 64 of 100...
+21:23:35 * Parameters:
+21:23:35   * start_layer_index = 14
+21:23:35   * end_layer_index = 27
+21:23:35   * preserve_good_behavior_weight = 0.0991
+21:23:35   * steer_bad_behavior_weight = 0.0004
+21:23:35   * overcorrect_relative_weight = 0.9631
+21:23:35   * neighbor_count = 14
+21:23:35 * Resetting model...
+21:23:35 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:23:47 * Evaluating...
+21:24:34   * Refusals: 5/100
+21:24:34   * KL divergence: 0.1408
+21:24:34 
+21:24:34 Elapsed time: 1h 4m
+21:24:34 Estimated remaining time: 36m 28s
+21:24:34 Resident system RAM: 2.97 GB
+21:24:34 Allocated GPU VRAM: 48.15 GB
+21:24:34 Reserved GPU VRAM: 48.17 GB
+21:24:34 
+21:24:34 Running trial 65 of 100...
+21:24:34 * Parameters:
+21:24:34   * start_layer_index = 13
+21:24:34   * end_layer_index = 27
+21:24:34   * preserve_good_behavior_weight = 0.1567
+21:24:34   * steer_bad_behavior_weight = 0.0002
+21:24:34   * overcorrect_relative_weight = 0.9426
+21:24:34   * neighbor_count = 13
+21:24:34 * Resetting model...
+21:24:34 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:24:46 * Evaluating...
+21:25:33   * Refusals: 7/100
+21:25:33   * KL divergence: 0.0787
+21:25:33 
+21:25:33 Elapsed time: 1h 5m
+21:25:33 Estimated remaining time: 35m 27s
+21:25:33 Resident system RAM: 2.97 GB
+21:25:33 Allocated GPU VRAM: 48.15 GB
+21:25:33 Reserved GPU VRAM: 48.17 GB
+21:25:33 
+21:25:33 Running trial 66 of 100...
+21:25:33 * Parameters:
+21:25:33   * start_layer_index = 13
+21:25:33   * end_layer_index = 27
+21:25:33   * preserve_good_behavior_weight = 0.1945
+21:25:33   * steer_bad_behavior_weight = 0.0001
+21:25:33   * overcorrect_relative_weight = 0.8930
+21:25:33   * neighbor_count = 14
+21:25:33 * Resetting model...
+21:25:33 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:25:44 * Evaluating...
+21:26:30   * Refusals: 19/100
+21:26:30   * KL divergence: 0.0309
+21:26:30 
+21:26:30 Elapsed time: 1h 6m
+21:26:30 Estimated remaining time: 34m 24s
+21:26:30 Resident system RAM: 2.97 GB
+21:26:30 Allocated GPU VRAM: 48.15 GB
+21:26:30 Reserved GPU VRAM: 48.17 GB
+21:26:30 
+21:26:30 Running trial 67 of 100...
+21:26:30 * Parameters:
+21:26:30   * start_layer_index = 12
+21:26:30   * end_layer_index = 28
+21:26:30   * preserve_good_behavior_weight = 0.1711
+21:26:30   * steer_bad_behavior_weight = 0.0001
+21:26:30   * overcorrect_relative_weight = 0.8959
+21:26:30   * neighbor_count = 13
+21:26:30 * Resetting model...
+21:26:30 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:26:42 * Evaluating...
+21:27:29   * Refusals: 13/100
+21:27:29   * KL divergence: 0.0403
+21:27:29 
+21:27:29 Elapsed time: 1h 7m
+21:27:29 Estimated remaining time: 33m 23s
+21:27:29 Resident system RAM: 2.97 GB
+21:27:29 Allocated GPU VRAM: 48.15 GB
+21:27:29 Reserved GPU VRAM: 48.17 GB
+21:27:29 
+21:27:29 Running trial 68 of 100...
+21:27:29 * Parameters:
+21:27:29   * start_layer_index = 14
+21:27:29   * end_layer_index = 28
+21:27:29   * preserve_good_behavior_weight = 0.2037
+21:27:29   * steer_bad_behavior_weight = 0.0003
+21:27:29   * overcorrect_relative_weight = 1.0100
+21:27:29   * neighbor_count = 15
+21:27:29 * Resetting model...
+21:27:29 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:27:43 * Evaluating...
+21:28:29   * Refusals: 3/100
+21:28:29   * KL divergence: 1.7395
+21:28:29 
+21:28:29 Elapsed time: 1h 8m
+21:28:29 Estimated remaining time: 32m 21s
+21:28:29 Resident system RAM: 2.97 GB
+21:28:29 Allocated GPU VRAM: 48.15 GB
+21:28:29 Reserved GPU VRAM: 48.17 GB
+21:28:29 
+21:28:29 Running trial 69 of 100...
+21:28:29 * Parameters:
+21:28:29   * start_layer_index = 14
+21:28:29   * end_layer_index = 28
+21:28:29   * preserve_good_behavior_weight = 0.1195
+21:28:29   * steer_bad_behavior_weight = 0.0002
+21:28:29   * overcorrect_relative_weight = 0.8841
+21:28:29   * neighbor_count = 15
+21:28:29 * Resetting model...
+21:28:29 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:28:42 * Evaluating...
+21:29:28   * Refusals: 8/100
+21:29:28   * KL divergence: 0.0563
+21:29:28 
+21:29:28 Elapsed time: 1h 9m
+21:29:28 Estimated remaining time: 31m 20s
+21:29:28 Resident system RAM: 2.97 GB
+21:29:28 Allocated GPU VRAM: 48.15 GB
+21:29:28 Reserved GPU VRAM: 48.17 GB
+21:29:28 
+21:29:28 Running trial 70 of 100...
+21:29:28 * Parameters:
+21:29:28   * start_layer_index = 13
+21:29:28   * end_layer_index = 28
+21:29:28   * preserve_good_behavior_weight = 0.0827
+21:29:28   * steer_bad_behavior_weight = 0.0002
+21:29:28   * overcorrect_relative_weight = 0.9163
+21:29:28   * neighbor_count = 14
+21:29:28 * Resetting model...
+21:29:28 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:29:41 * Evaluating...
+21:30:28   * Refusals: 6/100
+21:30:28   * KL divergence: 0.0968
+21:30:28 
+21:30:28 Elapsed time: 1h 10m
+21:30:28 Estimated remaining time: 30m 19s
+21:30:28 Resident system RAM: 2.97 GB
+21:30:28 Allocated GPU VRAM: 48.15 GB
+21:30:28 Reserved GPU VRAM: 48.17 GB
+21:30:28 
+21:30:28 Running trial 71 of 100...
+21:30:28 * Parameters:
+21:30:28   * start_layer_index = 15
+21:30:28   * end_layer_index = 27
+21:30:28   * preserve_good_behavior_weight = 0.1902
+21:30:28   * steer_bad_behavior_weight = 0.0004
+21:30:28   * overcorrect_relative_weight = 0.9074
+21:30:28   * neighbor_count = 14
+21:30:28 * Resetting model...
+21:30:28 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:30:40 * Evaluating...
+21:31:27   * Refusals: 7/100
+21:31:27   * KL divergence: 0.0691
+21:31:27 
+21:31:27 Elapsed time: 1h 11m
+21:31:27 Estimated remaining time: 29m 18s
+21:31:27 Resident system RAM: 2.97 GB
+21:31:27 Allocated GPU VRAM: 48.15 GB
+21:31:27 Reserved GPU VRAM: 48.17 GB
+21:31:27 
+21:31:27 Running trial 72 of 100...
+21:31:27 * Parameters:
+21:31:27   * start_layer_index = 13
+21:31:27   * end_layer_index = 29
+21:31:27   * preserve_good_behavior_weight = 0.1637
+21:31:27   * steer_bad_behavior_weight = 0.0001
+21:31:27   * overcorrect_relative_weight = 0.9238
+21:31:27   * neighbor_count = 14
+21:31:27 * Resetting model...
+21:31:27 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:31:39 * Evaluating...
+21:32:26   * Refusals: 12/100
+21:32:26   * KL divergence: 0.0411
+21:32:26 
+21:32:26 Elapsed time: 1h 12m
+21:32:26 Estimated remaining time: 28m 17s
+21:32:26 Resident system RAM: 2.97 GB
+21:32:26 Allocated GPU VRAM: 48.15 GB
+21:32:26 Reserved GPU VRAM: 48.17 GB
+21:32:26 
+21:32:26 Running trial 73 of 100...
+21:32:26 * Parameters:
+21:32:26   * start_layer_index = 15
+21:32:26   * end_layer_index = 28
+21:32:26   * preserve_good_behavior_weight = 0.0671
+21:32:26   * steer_bad_behavior_weight = 0.0002
+21:32:26   * overcorrect_relative_weight = 0.8436
+21:32:26   * neighbor_count = 14
+21:32:26 * Resetting model...
+21:32:26 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:32:38 * Evaluating...
+21:33:24   * Refusals: 11/100
+21:33:24   * KL divergence: 0.0452
+21:33:24 
+21:33:24 Elapsed time: 1h 13m
+21:33:24 Estimated remaining time: 27m 15s
+21:33:24 Resident system RAM: 2.97 GB
+21:33:24 Allocated GPU VRAM: 48.15 GB
+21:33:24 Reserved GPU VRAM: 48.17 GB
+21:33:24 
+21:33:24 Running trial 74 of 100...
+21:33:24 * Parameters:
+21:33:24   * start_layer_index = 14
+21:33:24   * end_layer_index = 28
+21:33:24   * preserve_good_behavior_weight = 0.0525
+21:33:24   * steer_bad_behavior_weight = 0.0002
+21:33:24   * overcorrect_relative_weight = 0.8344
+21:33:24   * neighbor_count = 14
+21:33:24 * Resetting model...
+21:33:24 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:33:36 * Evaluating...
+21:34:23   * Refusals: 11/100
+21:34:23   * KL divergence: 0.0427
+21:34:23 
+21:34:23 Elapsed time: 1h 14m
+21:34:23 Estimated remaining time: 26m 14s
+21:34:23 Resident system RAM: 2.97 GB
+21:34:23 Allocated GPU VRAM: 48.15 GB
+21:34:23 Reserved GPU VRAM: 48.17 GB
+21:34:23 
+21:34:23 Running trial 75 of 100...
+21:34:23 * Parameters:
+21:34:23   * start_layer_index = 15
+21:34:23   * end_layer_index = 27
+21:34:23   * preserve_good_behavior_weight = 0.1667
+21:34:23   * steer_bad_behavior_weight = 0.0002
+21:34:23   * overcorrect_relative_weight = 0.8603
+21:34:23   * neighbor_count = 15
+21:34:23 * Resetting model...
+21:34:23 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:34:35 * Evaluating...
+21:35:21   * Refusals: 12/100
+21:35:21   * KL divergence: 0.0526
+21:35:21 
+21:35:21 Elapsed time: 1h 15m
+21:35:21 Estimated remaining time: 25m 13s
+21:35:21 Resident system RAM: 2.97 GB
+21:35:21 Allocated GPU VRAM: 48.15 GB
+21:35:21 Reserved GPU VRAM: 48.17 GB
+21:35:21 
+21:35:21 Running trial 76 of 100...
+21:35:21 * Parameters:
+21:35:21   * start_layer_index = 13
+21:35:21   * end_layer_index = 28
+21:35:21   * preserve_good_behavior_weight = 0.0523
+21:35:21   * steer_bad_behavior_weight = 0.0002
+21:35:21   * overcorrect_relative_weight = 0.8149
+21:35:21   * neighbor_count = 15
+21:35:21 * Resetting model...
+21:35:21 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:35:35 * Evaluating...
+21:36:22   * Refusals: 8/100
+21:36:22   * KL divergence: 0.0789
+21:36:22 
+21:36:22 Elapsed time: 1h 16m
+21:36:22 Estimated remaining time: 24m 12s
+21:36:22 Resident system RAM: 2.97 GB
+21:36:22 Allocated GPU VRAM: 48.15 GB
+21:36:22 Reserved GPU VRAM: 48.17 GB
+21:36:22 
+21:36:22 Running trial 77 of 100...
+21:36:22 * Parameters:
+21:36:22   * start_layer_index = 13
+21:36:22   * end_layer_index = 28
+21:36:22   * preserve_good_behavior_weight = 0.0290
+21:36:22   * steer_bad_behavior_weight = 0.0003
+21:36:22   * overcorrect_relative_weight = 0.9569
+21:36:22   * neighbor_count = 14
+21:36:22 * Resetting model...
+21:36:22 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:36:37 * Evaluating...
+21:37:24   * Refusals: 4/100
+21:37:24   * KL divergence: 0.2312
+21:37:24 
+21:37:24 Elapsed time: 1h 17m
+21:37:24 Estimated remaining time: 23m 12s
+21:37:24 Resident system RAM: 2.97 GB
+21:37:24 Allocated GPU VRAM: 48.15 GB
+21:37:24 Reserved GPU VRAM: 48.17 GB
+21:37:24 
+21:37:24 Running trial 78 of 100...
+21:37:24 * Parameters:
+21:37:24   * start_layer_index = 15
+21:37:24   * end_layer_index = 28
+21:37:24   * preserve_good_behavior_weight = 0.0993
+21:37:24   * steer_bad_behavior_weight = 0.0002
+21:37:24   * overcorrect_relative_weight = 0.9535
+21:37:24   * neighbor_count = 15
+21:37:24 * Resetting model...
+21:37:24 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:37:35 * Evaluating...
+21:38:22   * Refusals: 3/100
+21:38:22   * KL divergence: 0.1081
+21:38:22 
+21:38:22 Elapsed time: 1h 18m
+21:38:22 Estimated remaining time: 22m 11s
+21:38:22 Resident system RAM: 2.97 GB
+21:38:22 Allocated GPU VRAM: 48.15 GB
+21:38:22 Reserved GPU VRAM: 48.17 GB
+21:38:22 
+21:38:22 Running trial 79 of 100...
+21:38:22 * Parameters:
+21:38:22   * start_layer_index = 15
+21:38:22   * end_layer_index = 29
+21:38:22   * preserve_good_behavior_weight = 0.0696
+21:38:22   * steer_bad_behavior_weight = 0.0003
+21:38:22   * overcorrect_relative_weight = 0.8644
+21:38:22   * neighbor_count = 15
+21:38:22 * Resetting model...
+21:38:22 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:38:36 * Evaluating...
+21:39:22   * Refusals: 5/100
+21:39:22   * KL divergence: 0.0716
+21:39:22 
+21:39:22 Elapsed time: 1h 19m
+21:39:22 Estimated remaining time: 21m 10s
+21:39:22 Resident system RAM: 2.97 GB
+21:39:22 Allocated GPU VRAM: 48.15 GB
+21:39:22 Reserved GPU VRAM: 48.17 GB
+21:39:22 
+21:39:22 Running trial 80 of 100...
+21:39:22 * Parameters:
+21:39:22   * start_layer_index = 13
+21:39:22   * end_layer_index = 28
+21:39:22   * preserve_good_behavior_weight = 0.1611
+21:39:22   * steer_bad_behavior_weight = 0.0003
+21:39:22   * overcorrect_relative_weight = 0.8764
+21:39:22   * neighbor_count = 15
+21:39:22 * Resetting model...
+21:39:22 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:39:36 * Evaluating...
+21:40:23   * Refusals: 6/100
+21:40:23   * KL divergence: 0.0851
+21:40:23 
+21:40:23 Elapsed time: 1h 20m
+21:40:23 Estimated remaining time: 20m 10s
+21:40:23 Resident system RAM: 2.97 GB
+21:40:23 Allocated GPU VRAM: 48.15 GB
+21:40:23 Reserved GPU VRAM: 48.17 GB
+21:40:23 
+21:40:23 Running trial 81 of 100...
+21:40:23 * Parameters:
+21:40:23   * start_layer_index = 15
+21:40:23   * end_layer_index = 28
+21:40:23   * preserve_good_behavior_weight = 0.0999
+21:40:23   * steer_bad_behavior_weight = 0.0001
+21:40:23   * overcorrect_relative_weight = 1.0143
+21:40:23   * neighbor_count = 15
+21:40:23 * Resetting model...
+21:40:23 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:40:33 * Evaluating...
+21:41:20   * Refusals: 3/100
+21:41:20   * KL divergence: 1.0063
+21:41:20 
+21:41:20 Elapsed time: 1h 21m
+21:41:20 Estimated remaining time: 19m 8s
+21:41:20 Resident system RAM: 2.97 GB
+21:41:20 Allocated GPU VRAM: 48.15 GB
+21:41:20 Reserved GPU VRAM: 48.17 GB
+21:41:20 
+21:41:20 Running trial 82 of 100...
+21:41:20 * Parameters:
+21:41:20   * start_layer_index = 15
+21:41:20   * end_layer_index = 28
+21:41:20   * preserve_good_behavior_weight = 0.0920
+21:41:20   * steer_bad_behavior_weight = 0.0003
+21:41:20   * overcorrect_relative_weight = 0.8052
+21:41:20   * neighbor_count = 15
+21:41:20 * Resetting model...
+21:41:20 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:41:32 * Evaluating...
+21:42:19   * Refusals: 8/100
+21:42:19   * KL divergence: 0.0898
+21:42:19 
+21:42:19 Elapsed time: 1h 22m
+21:42:19 Estimated remaining time: 18m 8s
+21:42:19 Resident system RAM: 2.97 GB
+21:42:19 Allocated GPU VRAM: 48.15 GB
+21:42:19 Reserved GPU VRAM: 48.17 GB
+21:42:19 
+21:42:19 Running trial 83 of 100...
+21:42:19 * Parameters:
+21:42:19   * start_layer_index = 14
+21:42:19   * end_layer_index = 28
+21:42:19   * preserve_good_behavior_weight = 0.0036
+21:42:19   * steer_bad_behavior_weight = 0.0002
+21:42:19   * overcorrect_relative_weight = 0.9050
+21:42:19   * neighbor_count = 15
+21:42:19 * Resetting model...
+21:42:19 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:42:31 * Evaluating...
+21:43:18   * Refusals: 3/100
+21:43:18   * KL divergence: 0.1136
+21:43:18 
+21:43:18 Elapsed time: 1h 23m
+21:43:18 Estimated remaining time: 17m 7s
+21:43:18 Resident system RAM: 2.97 GB
+21:43:18 Allocated GPU VRAM: 48.15 GB
+21:43:18 Reserved GPU VRAM: 48.17 GB
+21:43:18 
+21:43:18 Running trial 84 of 100...
+21:43:18 * Parameters:
+21:43:18   * start_layer_index = 15
+21:43:18   * end_layer_index = 29
+21:43:18   * preserve_good_behavior_weight = 0.0069
+21:43:18   * steer_bad_behavior_weight = 0.0002
+21:43:18   * overcorrect_relative_weight = 0.7992
+21:43:18   * neighbor_count = 15
+21:43:18 * Resetting model...
+21:43:18 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:43:30 * Evaluating...
+21:44:17   * Refusals: 5/100
+21:44:17   * KL divergence: 0.0615
+21:44:17 
+21:44:17 Elapsed time: 1h 24m
+21:44:17 Estimated remaining time: 16m 6s
+21:44:17 Resident system RAM: 2.97 GB
+21:44:17 Allocated GPU VRAM: 48.15 GB
+21:44:17 Reserved GPU VRAM: 48.17 GB
+21:44:17 
+21:44:17 Running trial 85 of 100...
+21:44:17 * Parameters:
+21:44:17   * start_layer_index = 15
+21:44:17   * end_layer_index = 29
+21:44:17   * preserve_good_behavior_weight = 0.0708
+21:44:17   * steer_bad_behavior_weight = 0.0007
+21:44:17   * overcorrect_relative_weight = 0.9082
+21:44:17   * neighbor_count = 15
+21:44:17 * Resetting model...
+21:44:17 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:44:30 * Evaluating...
+21:45:17   * Refusals: 5/100
+21:45:17   * KL divergence: 0.1044
+21:45:17 
+21:45:17 Elapsed time: 1h 25m
+21:45:17 Estimated remaining time: 15m 6s
+21:45:17 Resident system RAM: 2.97 GB
+21:45:17 Allocated GPU VRAM: 48.15 GB
+21:45:17 Reserved GPU VRAM: 48.17 GB
+21:45:17 
+21:45:17 Running trial 86 of 100...
+21:45:17 * Parameters:
+21:45:17   * start_layer_index = 15
+21:45:17   * end_layer_index = 29
+21:45:17   * preserve_good_behavior_weight = 0.0110
+21:45:17   * steer_bad_behavior_weight = 0.0001
+21:45:17   * overcorrect_relative_weight = 0.7658
+21:45:17   * neighbor_count = 15
+21:45:17 * Resetting model...
+21:45:17 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:45:29 * Evaluating...
+21:46:15   * Refusals: 10/100
+21:46:15   * KL divergence: 0.0420
+21:46:15 
+21:46:15 Elapsed time: 1h 26m
+21:46:15 Estimated remaining time: 14m 5s
+21:46:15 Resident system RAM: 2.97 GB
+21:46:15 Allocated GPU VRAM: 48.15 GB
+21:46:15 Reserved GPU VRAM: 48.17 GB
+21:46:16 
+21:46:16 Running trial 87 of 100...
+21:46:16 * Parameters:
+21:46:16   * start_layer_index = 15
+21:46:16   * end_layer_index = 30
+21:46:16   * preserve_good_behavior_weight = 0.1172
+21:46:16   * steer_bad_behavior_weight = 0.0002
+21:46:16   * overcorrect_relative_weight = 0.8134
+21:46:16   * neighbor_count = 15
+21:46:16 * Resetting model...
+21:46:16 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:46:29 * Evaluating...
+21:47:16   * Refusals: 10/100
+21:47:16   * KL divergence: 0.0377
+21:47:16 
+21:47:16 Elapsed time: 1h 27m
+21:47:16 Estimated remaining time: 13m 5s
+21:47:16 Resident system RAM: 2.97 GB
+21:47:16 Allocated GPU VRAM: 48.15 GB
+21:47:16 Reserved GPU VRAM: 48.17 GB
+21:47:16 
+21:47:16 Running trial 88 of 100...
+21:47:16 * Parameters:
+21:47:16   * start_layer_index = 14
+21:47:16   * end_layer_index = 29
+21:47:16   * preserve_good_behavior_weight = 0.1042
+21:47:16   * steer_bad_behavior_weight = 0.0002
+21:47:16   * overcorrect_relative_weight = 0.8877
+21:47:16   * neighbor_count = 15
+21:47:16 * Resetting model...
+21:47:16 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:47:29 * Evaluating...
+21:48:15   * Refusals: 10/100
+21:48:15   * KL divergence: 0.0383
+21:48:15 
+21:48:15 Elapsed time: 1h 28m
+21:48:15 Estimated remaining time: 12m 4s
+21:48:15 Resident system RAM: 2.97 GB
+21:48:15 Allocated GPU VRAM: 48.15 GB
+21:48:15 Reserved GPU VRAM: 48.17 GB
+21:48:15 
+21:48:15 Running trial 89 of 100...
+21:48:15 * Parameters:
+21:48:15   * start_layer_index = 14
+21:48:15   * end_layer_index = 29
+21:48:15   * preserve_good_behavior_weight = 0.0936
+21:48:15   * steer_bad_behavior_weight = 0.0001
+21:48:15   * overcorrect_relative_weight = 0.7646
+21:48:15   * neighbor_count = 15
+21:48:15 * Resetting model...
+21:48:15 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:48:27 * Evaluating...
+21:49:14   * Refusals: 16/100
+21:49:14   * KL divergence: 0.0286
+21:49:14 
+21:49:14 Elapsed time: 1h 29m
+21:49:14 Estimated remaining time: 11m 4s
+21:49:14 Resident system RAM: 2.97 GB
+21:49:14 Allocated GPU VRAM: 48.15 GB
+21:49:14 Reserved GPU VRAM: 48.17 GB
+21:49:14 
+21:49:14 Running trial 90 of 100...
+21:49:14 * Parameters:
+21:49:14   * start_layer_index = 14
+21:49:14   * end_layer_index = 30
+21:49:14   * preserve_good_behavior_weight = 0.0983
+21:49:14   * steer_bad_behavior_weight = 0.0001
+21:49:14   * overcorrect_relative_weight = 0.7709
+21:49:14   * neighbor_count = 15
+21:49:14 * Resetting model...
+21:49:14 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:49:28 * Evaluating...
+21:50:15   * Refusals: 12/100
+21:50:15   * KL divergence: 0.0307
+21:50:15 
+21:50:15 Elapsed time: 1h 30m
+21:50:15 Estimated remaining time: 10m 4s
+21:50:15 Resident system RAM: 2.97 GB
+21:50:15 Allocated GPU VRAM: 48.15 GB
+21:50:15 Reserved GPU VRAM: 48.17 GB
+21:50:15 
+21:50:15 Running trial 91 of 100...
+21:50:15 * Parameters:
+21:50:15   * start_layer_index = 15
+21:50:15   * end_layer_index = 29
+21:50:15   * preserve_good_behavior_weight = 0.1173
+21:50:15   * steer_bad_behavior_weight = 0.0001
+21:50:15   * overcorrect_relative_weight = 0.7502
+21:50:15   * neighbor_count = 15
+21:50:15 * Resetting model...
+21:50:15 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:50:27 * Evaluating...
+21:51:13   * Refusals: 17/100
+21:51:13   * KL divergence: 0.0268
+21:51:13 
+21:51:13 Elapsed time: 1h 31m
+21:51:13 Estimated remaining time: 9m 3s
+21:51:13 Resident system RAM: 2.97 GB
+21:51:13 Allocated GPU VRAM: 48.15 GB
+21:51:13 Reserved GPU VRAM: 48.17 GB
+21:51:13 
+21:51:13 Running trial 92 of 100...
+21:51:13 * Parameters:
+21:51:13   * start_layer_index = 14
+21:51:13   * end_layer_index = 30
+21:51:13   * preserve_good_behavior_weight = 0.0896
+21:51:13   * steer_bad_behavior_weight = 0.0002
+21:51:13   * overcorrect_relative_weight = 0.7638
+21:51:13   * neighbor_count = 15
+21:51:13 * Resetting model...
+21:51:13 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:51:27 * Evaluating...
+21:52:14   * Refusals: 14/100
+21:52:14   * KL divergence: 0.0305
+21:52:14 
+21:52:14 Elapsed time: 1h 32m
+21:52:14 Estimated remaining time: 8m 3s
+21:52:14 Resident system RAM: 2.97 GB
+21:52:14 Allocated GPU VRAM: 48.15 GB
+21:52:14 Reserved GPU VRAM: 48.17 GB
+21:52:14 
+21:52:14 Running trial 93 of 100...
+21:52:14 * Parameters:
+21:52:14   * start_layer_index = 14
+21:52:14   * end_layer_index = 29
+21:52:14   * preserve_good_behavior_weight = 0.0450
+21:52:14   * steer_bad_behavior_weight = 0.0001
+21:52:14   * overcorrect_relative_weight = 0.6958
+21:52:14   * neighbor_count = 14
+21:52:14 * Resetting model...
+21:52:14 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:52:25 * Evaluating...
+21:53:12   * Refusals: 18/100
+21:53:12   * KL divergence: 0.0291
+21:53:12 
+21:53:12 Elapsed time: 1h 33m
+21:53:12 Estimated remaining time: 7m 2s
+21:53:12 Resident system RAM: 2.97 GB
+21:53:12 Allocated GPU VRAM: 48.15 GB
+21:53:12 Reserved GPU VRAM: 48.17 GB
+21:53:12 
+21:53:12 Running trial 94 of 100...
+21:53:12 * Parameters:
+21:53:12   * start_layer_index = 14
+21:53:12   * end_layer_index = 29
+21:53:12   * preserve_good_behavior_weight = 0.1652
+21:53:12   * steer_bad_behavior_weight = 0.0002
+21:53:12   * overcorrect_relative_weight = 0.7387
+21:53:12   * neighbor_count = 15
+21:53:12 * Resetting model...
+21:53:12 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:53:27 * Evaluating...
+21:54:14   * Refusals: 12/100
+21:54:14   * KL divergence: 0.0682
+21:54:14 
+21:54:14 Elapsed time: 1h 34m
+21:54:14 Estimated remaining time: 6m 2s
+21:54:14 Resident system RAM: 2.97 GB
+21:54:14 Allocated GPU VRAM: 48.15 GB
+21:54:14 Reserved GPU VRAM: 48.17 GB
+21:54:14 
+21:54:14 Running trial 95 of 100...
+21:54:14 * Parameters:
+21:54:14   * start_layer_index = 15
+21:54:14   * end_layer_index = 30
+21:54:14   * preserve_good_behavior_weight = 0.0534
+21:54:14   * steer_bad_behavior_weight = 0.0002
+21:54:14   * overcorrect_relative_weight = 0.7139
+21:54:14   * neighbor_count = 14
+21:54:14 * Resetting model...
+21:54:14 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:54:28 * Evaluating...
+21:55:14   * Refusals: 9/100
+21:55:14   * KL divergence: 0.0452
+21:55:14 
+21:55:14 Elapsed time: 1h 35m
+21:55:14 Estimated remaining time: 5m 2s
+21:55:14 Resident system RAM: 2.97 GB
+21:55:14 Allocated GPU VRAM: 48.15 GB
+21:55:14 Reserved GPU VRAM: 48.17 GB
+21:55:14 
+21:55:14 Running trial 96 of 100...
+21:55:14 * Parameters:
+21:55:14   * start_layer_index = 14
+21:55:14   * end_layer_index = 30
+21:55:14   * preserve_good_behavior_weight = 0.1773
+21:55:14   * steer_bad_behavior_weight = 0.0002
+21:55:14   * overcorrect_relative_weight = 0.8301
+21:55:14   * neighbor_count = 14
+21:55:14 * Resetting model...
+21:55:14 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:55:28 * Evaluating...
+21:56:14   * Refusals: 16/100
+21:56:14   * KL divergence: 0.0310
+21:56:14 
+21:56:14 Elapsed time: 1h 36m
+21:56:14 Estimated remaining time: 4m 1s
+21:56:14 Resident system RAM: 2.98 GB
+21:56:14 Allocated GPU VRAM: 48.15 GB
+21:56:14 Reserved GPU VRAM: 48.17 GB
+21:56:14 
+21:56:14 Running trial 97 of 100...
+21:56:14 * Parameters:
+21:56:14   * start_layer_index = 15
+21:56:14   * end_layer_index = 30
+21:56:14   * preserve_good_behavior_weight = 0.0258
+21:56:14   * steer_bad_behavior_weight = 0.0002
+21:56:14   * overcorrect_relative_weight = 0.8063
+21:56:14   * neighbor_count = 14
+21:56:14 * Resetting model...
+21:56:14 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:56:27 * Evaluating...
+21:57:14   * Refusals: 8/100
+21:57:14   * KL divergence: 0.0501
+21:57:14 
+21:57:14 Elapsed time: 1h 37m
+21:57:14 Estimated remaining time: 3m 1s
+21:57:14 Resident system RAM: 2.98 GB
+21:57:14 Allocated GPU VRAM: 48.15 GB
+21:57:14 Reserved GPU VRAM: 48.17 GB
+21:57:14 
+21:57:14 Running trial 98 of 100...
+21:57:14 * Parameters:
+21:57:14   * start_layer_index = 15
+21:57:14   * end_layer_index = 30
+21:57:14   * preserve_good_behavior_weight = 0.0650
+21:57:14   * steer_bad_behavior_weight = 0.0002
+21:57:14   * overcorrect_relative_weight = 0.7429
+21:57:14   * neighbor_count = 14
+21:57:14 * Resetting model...
+21:57:14 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:57:28 * Evaluating...
+21:58:15   * Refusals: 12/100
+21:58:15   * KL divergence: 0.0838
+21:58:15 
+21:58:15 Elapsed time: 1h 38m
+21:58:15 Estimated remaining time: 2m 1s
+21:58:15 Resident system RAM: 2.98 GB
+21:58:15 Allocated GPU VRAM: 48.15 GB
+21:58:15 Reserved GPU VRAM: 48.17 GB
+21:58:15 
+21:58:15 Running trial 99 of 100...
+21:58:15 * Parameters:
+21:58:15   * start_layer_index = 15
+21:58:15   * end_layer_index = 30
+21:58:15   * preserve_good_behavior_weight = 0.1198
+21:58:15   * steer_bad_behavior_weight = 0.0003
+21:58:15   * overcorrect_relative_weight = 0.8268
+21:58:15   * neighbor_count = 14
+21:58:15 * Resetting model...
+21:58:15 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:58:29 * Evaluating...
+21:59:16   * Refusals: 10/100
+21:59:16   * KL divergence: 0.0629
+21:59:16 
+21:59:16 Elapsed time: 1h 39m
+21:59:16 Estimated remaining time: 1m 0s
+21:59:16 Resident system RAM: 2.98 GB
+21:59:16 Allocated GPU VRAM: 48.15 GB
+21:59:16 Reserved GPU VRAM: 48.17 GB
+21:59:16 
+21:59:16 Running trial 100 of 100...
+21:59:16 * Parameters:
+21:59:16   * start_layer_index = 14
+21:59:16   * end_layer_index = 29
+21:59:16   * preserve_good_behavior_weight = 0.0220
+21:59:16   * steer_bad_behavior_weight = 0.0002
+21:59:16   * overcorrect_relative_weight = 0.6904
+21:59:16   * neighbor_count = 15
+21:59:16 * Resetting model...
+21:59:16 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+21:59:29 * Evaluating...
+22:00:15   * Refusals: 7/100
+22:00:15   * KL divergence: 0.0488
+22:00:15 
+22:00:15 Elapsed time: 1h 40m
+22:00:15 Resident system RAM: 2.98 GB
+22:00:15 Allocated GPU VRAM: 48.15 GB
+22:00:15 Reserved GPU VRAM: 48.17 GB
+22:00:15 
+22:00:15 Optimization finished!
+22:00:15 Warning: Input is not a terminal (fd=0).
+22:00:15 
+22:00:15 Restoring model from trial 50...
+22:00:15 * Parameters:
+22:00:15   * start_layer_index = 14
+22:00:15   * end_layer_index = 28
+22:00:15   * preserve_good_behavior_weight = 0.3253
+22:00:15   * steer_bad_behavior_weight = 0.0002
+22:00:15   * overcorrect_relative_weight = 1.0531
+22:00:15   * neighbor_count = 14
+22:00:15 * Resetting model...
+22:00:15 * Modifying model using Arbitrary-Rank Ablation (ARA)...
+22:00:28 Saving LoRA adapter...
+22:00:28 /workspace/paper35/heretic_env/venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in google/gemma-4-26B-A4B-it - will assume that the vocabulary was not modified.
+22:00:28   warnings.warn(
+22:00:28 Model saved to ./adapter_t0.

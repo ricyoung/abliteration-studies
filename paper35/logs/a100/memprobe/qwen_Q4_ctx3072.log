@@ -1,0 +1,13 @@
+0.00.027.209 I srv  llama_server: initializing ...
+0.00.027.223 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.027.315 I srv  init_listene: The UI is disabled
+0.00.027.315 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.027.401 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.031.141 I srv    load_model: loading model 'gguf/qwen38/mpoa-Q4_K_M.gguf'
+0.04.093.915 I cmn          init: llama threadpool init, n_threads = 4
+0.04.288.205 I srv    load_model: initializing, n_slots = 16, n_ctx_slot = 3072, kv_unified = 'false'
+0.04.288.444 W srv          init: --cache-idle-slots requires --cache-ram, disabling
+0.04.295.339 W srv          init: chat template supports preserving reasoning, it is enabled by default (may use more tokens, disable via --no-reasoning-preserve)
+0.04.295.417 I srv  server_run_i: model loaded
+0.04.295.436 I srv  server_on_li: listening on http://127.0.0.1:18140
+0.09.073.795 I srv    operator(): operator(): cleaning up before exit...

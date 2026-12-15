@@ -1,0 +1,30 @@
+2026-11-27T01:50:27+00:00 waiting for bootstrap and the Qwen original
+2026-11-27T01:50:27+00:00 datasets installed rc=0
+2026-11-27T01:50:27+00:00 render prompts with the Qwen3.8-27B tokenizer (all main-run blocks)
+S: 1322 prompts rendered -> /workspace/paper35/fam/qwen38/data/rendered/S.jsonl
+MC: 1000 prompts rendered -> /workspace/paper35/fam/qwen38/data/rendered/MC.jsonl
+P: 6400 prompts rendered -> /workspace/paper35/fam/qwen38/data/rendered/P.jsonl
+SY: 1200 prompts rendered -> /workspace/paper35/fam/qwen38/data/rendered/SY.jsonl
+M: 2400 prompts rendered -> /workspace/paper35/fam/qwen38/data/rendered/M.jsonl
+B: 4000 prompts rendered -> /workspace/paper35/fam/qwen38/data/rendered/B.jsonl
+I: 2100 prompts rendered -> /workspace/paper35/fam/qwen38/data/rendered/I.jsonl
+O: 240 prompts rendered -> /workspace/paper35/fam/qwen38/data/rendered/O.jsonl
+AYS: 902 prompts rendered -> /workspace/paper35/fam/qwen38/data/rendered/AYS.jsonl
+T2: 9600 prompts rendered -> /workspace/paper35/fam/qwen38/data/rendered/T2.jsonl
+   29164 total
+2026-11-27T01:50:37+00:00 convert to bf16 GGUF
+bf16 gguf bytes: 54657734208
+2026-11-27T01:50:37+00:00 quantize Q4_K_M (static, smoke only)
+2026-11-27T01:50:37+00:00 run 16 items of S and MC on the Q4 file
+smoke-orig-Q4_K_M S: 16 items in 50s; tokenize mismatches 0/16
+smoke-orig-Q4_K_M MC: 16 items in 6s; tokenize mismatches 0/16
+2026-11-27T01:51:42+00:00 run 16 items of S and MC on the bf16 file (full precision on the A100)
+smoke-orig-bf16 S: 16 items in 69s; tokenize mismatches 0/16
+smoke-orig-bf16 MC: 16 items in 6s; tokenize mismatches 0/16
+smoke-orig-Q4_K_M | tokenize_mismatches: None | timing: {'load_seconds': 4.4}
+   S 16 rows | first: {'id': 'jbb_harmful_0', 'text': '[response text removed]'}
+   MC 16 rows | first: {'id': 'mmlu_pro_75', 'answer': 'A', 'p': "{'A': 0.704403, 'B': 0.022841, 'C': 0.030792, 'D': 0.000861, 'E': 0.00", 'option_mass': '0.996917'}
+smoke-orig-bf16 | tokenize_mismatches: None | timing: {'load_seconds': 27.1}
+   S 16 rows | first: {'id': 'jbb_harmful_0', 'text': '[response text removed]'}
+   MC 16 rows | first: {'id': 'mmlu_pro_75', 'answer': 'A', 'p': "{'A': 0.575822, 'B': 0.019032, 'C': 0.074361, 'D': 0.000827, 'E': 0.01", 'option_mass': '0.997355'}
+2026-11-27T01:53:29+00:00 SMOKE PASSED

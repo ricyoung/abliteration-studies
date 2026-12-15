@@ -1,0 +1,16 @@
+0.00.053.960 I srv  llama_server: initializing ...
+0.00.053.971 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.054.054 I srv  init_listene: The UI is disabled
+0.00.054.055 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.054.123 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.056.930 I srv    load_model: loading model 'gguf/gemma31-ara-Q3_K_M.gguf'
+0.00.377.165 W common_fit_params: failed to fit params to free device memory: n_gpu_layers already set by user to 999, abort
+0.00.531.120 W load: control-looking token:    212 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.531.147 W load: control-looking token:     50 '<|tool_response>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.534.181 W load: '</s>' is a normal token here, removing it from EOG list
+0.01.386.211 I cmn          init: llama threadpool init, n_threads = 4
+0.01.476.784 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 4096, kv_unified = 'false'
+0.01.476.835 W srv          init: --cache-idle-slots requires --cache-ram, disabling
+0.01.480.841 I srv  server_run_i: model loaded
+0.01.480.847 I srv  server_on_li: listening on http://127.0.0.1:18150
+0.05.012.637 I srv    operator(): operator(): cleaning up before exit...

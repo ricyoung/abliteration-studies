@@ -1,0 +1,63 @@
+{
+ "cell": "c2_orig_Q2Kf",
+ "gguf": "/data/heretic_2/35_2611_abliteration_quantization/main_home/forced_q2/gguf/orig-Q2Kf.gguf",
+ "gguf_bytes": 10221889376,
+ "gguf_sha256": null,
+ "lora": null,
+ "parallel": 16,
+ "ctx": 3072,
+ "seed": 1234,
+ "n_probs": 64,
+ "llama_server": [
+  "version: 0.9.0-dev (build 1, commit 468fde9)",
+  "built with GNU 16.2.1 for Linux x86_64"
+ ],
+ "host": "4090-omarchy",
+ "gpus": [
+  "0, NVIDIA GeForce RTX 4090, 615.78.08"
+ ],
+ "cuda_visible_devices": null,
+ "server_cmd": [
+  "/data/heretic_2/llama.cpp/build-cuda/bin/llama-server",
+  "-m",
+  "/data/heretic_2/35_2611_abliteration_quantization/main_home/forced_q2/gguf/orig-Q2Kf.gguf",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "18135",
+  "-ngl",
+  "999",
+  "-c",
+  "49152",
+  "--parallel",
+  "16",
+  "-t",
+  "4",
+  "--seed",
+  "1234",
+  "--no-webui",
+  "--cache-ram",
+  "0"
+ ],
+ "load_seconds": 2.0,
+ "blocks": {
+  "S": {
+   "n": 1322,
+   "wall_seconds": 1050.0,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 108985,
+   "tokens_out": 388711,
+   "items_per_second": 1.26,
+   "finished": "2026-12-01 15:34:05"
+  },
+  "MC": {
+   "n": 1000,
+   "wall_seconds": 124.6,
+   "tokenize_mismatches": "0/20",
+   "tokens_in": 215176,
+   "tokens_out": 1000,
+   "items_per_second": 8.02,
+   "finished": "2026-12-01 15:36:10"
+  }
+ }
+}
